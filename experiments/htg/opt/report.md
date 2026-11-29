@@ -1,6 +1,6 @@
 # Benchmark report
 
-2026-11-29 13:17 — experiments/htg/opt/results.csv
+2026-11-29 13:25 — experiments/htg/opt/results.csv
 
 443 problems compared over asp, abs-asp, abs-lmcut, lmcut, abs-powerlifted, powerlifted, lmcut-symmetry-pruning, rnd-g
 
