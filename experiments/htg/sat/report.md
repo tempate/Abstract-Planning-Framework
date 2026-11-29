@@ -1,6 +1,6 @@
 # Benchmark report
 
-2026-11-27 09:06 — experiments/htg/sat/results.csv
+2026-11-29 13:14 — experiments/htg/sat/results.csv
 
 443 problems compared over asp, abs-asp, abs-lama, lama, lama-symmetry-pruning, abs-powerlifted, powerlifted, rnd-g
 

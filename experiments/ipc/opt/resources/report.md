@@ -1,19 +1,19 @@
 # Benchmark report
 
-2026-11-28 09:19 — experiments/ipc/opt/resources/results.csv
+2026-11-29 13:15 — experiments/ipc/opt/resources/results.csv
 
-363 problems compared over asp, abs-asp, abs-lmcut, lmcut, lmcut-symmetry-pruning, rnd-g; 20 dropped as unfinished
+383 problems compared over asp, abs-asp, abs-lmcut, lmcut, lmcut-symmetry-pruning, rnd-g
 
 ## Coverage
 
 ```
 Metric                                  ASP         ASPᵅ       LMcutᵅ        LMcut       LMcut+        rnd-g
 ------------------------------------------------------------------------------------------------------------
-Plans found                     122 (33.6%)  120 (33.1%)  132 (36.4%)  199 (54.8%)  176 (48.5%)  153 (42.1%)
-Timeouts                        241 (66.4%)  243 (66.9%)  231 (63.6%)  162 (44.6%)  185 (51.0%)  105 (28.9%)
-Out of memory                      0 (0.0%)     0 (0.0%)     0 (0.0%)     0 (0.0%)     0 (0.0%)  104 (28.7%)
-Others                             0 (0.0%)     0 (0.0%)     0 (0.0%)     2 (0.6%)     2 (0.6%)     1 (0.3%)
-Total problems                          363          363          363          363          363          363
+Plans found                     125 (32.6%)  121 (31.6%)  130 (33.9%)  199 (52.0%)  176 (46.0%)  153 (39.9%)
+Timeouts                        258 (67.4%)  262 (68.4%)  250 (65.3%)  182 (47.5%)  205 (53.5%)  119 (31.1%)
+Out of memory                      0 (0.0%)     0 (0.0%)     3 (0.8%)     0 (0.0%)     0 (0.0%)  110 (28.7%)
+Others                             0 (0.0%)     0 (0.0%)     0 (0.0%)     2 (0.5%)     2 (0.5%)     1 (0.3%)
+Total problems                          383          383          383          383          383          383
 ```
 
 ## Head to head, over the problems both solved
@@ -21,15 +21,15 @@ Total problems                          363          363          363          3
 ```
 Metric                                  ASP         ASPᵅ       LMcutᵅ        LMcut
 ----------------------------------------------------------------------------------
-Plans found by both                     117          117          124          124
-Faster                           92 (78.6%)   25 (21.4%)   23 (18.5%)  101 (81.5%)
-Found when the other did not              5            3            8           75
-Median runtime                       7.13 s      11.51 s       7.21 s       2.77 s
-Total runtime                    8,344.08 s   9,154.02 s  10,661.86 s   9,176.80 s
+Plans found by both                     117          117          122          122
+Faster                           92 (78.6%)   25 (21.4%)   21 (17.2%)  101 (82.8%)
+Found when the other did not              8            4            8           77
+Median runtime                       7.13 s      11.51 s       7.05 s       2.73 s
+Total runtime                    8,344.08 s   9,154.02 s  10,315.19 s   6,113.27 s
 Shorter plan                       0 (0.0%)     0 (0.0%)     0 (0.0%)     0 (0.0%)
-Same plan length               117 (100.0%) 117 (100.0%) 124 (100.0%) 124 (100.0%)
+Same plan length               117 (100.0%) 117 (100.0%) 122 (100.0%) 122 (100.0%)
 Median plan length                        9            9           11           11
-Total plan length                     1,240        1,240        1,539        1,539
+Total plan length                     1,240        1,240        1,459        1,459
 ```
 
 ## Where the timeouts died
@@ -37,10 +37,10 @@ Total plan length                     1,240        1,240        1,539        1,5
 ```
 Killed during                          ASPᵅ       LMcutᵅ
 --------------------------------------------------------
-Abstract search                   130 (53%)     31 (13%)
-Guided concrete search               8 (3%)     35 (15%)
-Unguided concrete search          105 (43%)    165 (71%)
-Total                                   243          231
+Abstract search                   147 (56%)     31 (12%)
+Guided concrete search              14 (5%)     43 (17%)
+Unguided concrete search          101 (39%)    176 (70%)
+Total                                   262          250
 ```
 
 ## How the successes were solved
@@ -48,10 +48,10 @@ Total                                   243          231
 ```
 Solved by                              ASPᵅ       LMcutᵅ
 --------------------------------------------------------
-Refined directly                   65 (54%)     71 (54%)
-Refined, some actions off          15 (12%)     22 (17%)
-Solved above the abstract plan     40 (33%)     39 (30%)
-Total                                   120          132
+Refined directly                   66 (55%)     69 (53%)
+Refined, some actions off          15 (12%)     21 (16%)
+Solved above the abstract plan     40 (33%)     40 (31%)
+Total                                   121          130
 ```
 
 ## Deletes relaxed by the refined plans
@@ -60,11 +60,11 @@ Total                                   120          132
 Deletes relaxed                        ASPᵅ       LMcutᵅ
 --------------------------------------------------------
 None                                 0 (0%)       0 (0%)
-1 to 4                             46 (57%)     59 (63%)
-5 to 9                             34 (42%)     32 (34%)
+1 to 4                             47 (58%)     56 (62%)
+5 to 9                             34 (42%)     32 (36%)
 10 to 19                             0 (0%)       0 (0%)
 20 or more                           0 (0%)       2 (2%)
-Total                                    80           93
+Total                                    81           90
 ```
 
 ## Plans found by domain
@@ -73,18 +73,19 @@ Total                                    80           93
 Domain (problems)                  ASP      ASPᵅ    LMcutᵅ     LMcut    LMcut+     rnd-g
 ----------------------------------------------------------------------------------------
 data-network-opt18-strips (20)        16        15        15        20        20        14
-elevators-opt08-strips (30)          9         8         9        25        20        13
-elevators-opt11-strips (20)          7         6         7        20        17        11
+elevators-opt08-strips (30)         11         8        10        25        20        13
+elevators-opt11-strips (20)          8         6         7        20        17        11
 freecell (73)                       10        10         9        26        15        15
 mprime (29)                         29        29        24        23        22        18
 mystery (26)                        17        17        17        16        16        15
-nomystery-opt11-strips (20)         10         8        12        18        15        16
+nomystery-opt11-strips (20)         10         8         9        18        15        16
 openstacks-opt08-strips (30)         2         2         2         9        10         8
 openstacks-opt11-strips (20)         0         0         0         4         5         3
+openstacks-opt14-strips (20)         0         0         0         0         0         0
 tpp (24)                             5         5         5         7         8         6
 transport-opt08-strips (30)          9        10        15        13        12        14
 transport-opt11-strips (20)          4         5         9         9         8        11
-transport-opt14-strips (20)          3         4         7         8         7         8
+transport-opt14-strips (20)          3         5         7         8         7         8
 visitall-opt11-strips (1)            1         1         1         1         1         1
-Total (363)                        122       120       132       199       176       153
+Total (383)                        125       121       130       199       176       153
 ```

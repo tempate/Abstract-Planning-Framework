@@ -1,6 +1,6 @@
 # Benchmark report
 
-2026-11-28 09:19 — experiments/ipc/opt/symmetries/results.csv
+2026-11-29 13:14 — experiments/ipc/opt/symmetries/results.csv
 
 661 problems compared over asp, abs-asp, abs-lmcut, lmcut, lmcut-symmetry-pruning, rnd-g
 
@@ -9,8 +9,8 @@
 ```
 Metric                                  ASP         ASPᵅ       LMcutᵅ        LMcut       LMcut+        rnd-g
 ------------------------------------------------------------------------------------------------------------
-Plans found                     168 (25.4%)  170 (25.7%)  239 (36.2%)  291 (44.0%)  333 (50.4%)  213 (32.2%)
-Timeouts                        491 (74.3%)  490 (74.1%)  420 (63.5%)  368 (55.7%)  325 (49.2%)  268 (40.5%)
+Plans found                     169 (25.6%)  170 (25.7%)  239 (36.2%)  291 (44.0%)  333 (50.4%)  213 (32.2%)
+Timeouts                        490 (74.1%)  490 (74.1%)  420 (63.5%)  368 (55.7%)  325 (49.2%)  268 (40.5%)
 Out of memory                      1 (0.2%)     0 (0.0%)     0 (0.0%)     0 (0.0%)     1 (0.2%)  171 (25.9%)
 Others                             1 (0.2%)     1 (0.2%)     2 (0.3%)     2 (0.3%)     2 (0.3%)     9 (1.4%)
 Total problems                          661          661          661          661          661          661
@@ -23,7 +23,7 @@ Metric                                  ASP         ASPᵅ       LMcutᵅ       
 ----------------------------------------------------------------------------------
 Plans found by both                     163          163          234          234
 Faster                          132 (81.0%)   31 (19.0%)    23 (9.8%)  211 (90.2%)
-Found when the other did not              5            7            5           57
+Found when the other did not              6            7            5           57
 Median runtime                       5.14 s       6.73 s       5.53 s       2.85 s
 Total runtime                   15,181.02 s  14,941.15 s  22,357.86 s  18,395.07 s
 Shorter plan                       0 (0.0%)     0 (0.0%)     0 (0.0%)     0 (0.0%)
@@ -95,7 +95,7 @@ openstacks-opt11-strips (20)         0         0         0         4         5  
 openstacks-opt14-strips (14)         0         0         0         0         0         0
 parcprinter-08-strips (10)           2         2         7         7         7         3
 parcprinter-opt11-strips (6)         1         1         5         5         5         2
-pipesworld-notankage (36)           10        10        12        14        15        12
+pipesworld-notankage (36)           11        10        12        14        15        12
 pipesworld-tankage (47)              8         9         9         9        13        10
 quantum-layout-opt23-strips (7)         4         4         4         4         4         0
 satellite (34)                       5         5         7        10        11         5
@@ -108,5 +108,5 @@ visitall-opt11-strips (1)            1         1         1         1         1  
 woodworking-opt08-strips (15)         3         3         8         8         7         3
 woodworking-opt11-strips (11)         2         2         6         6         6         2
 zenotravel (13)                      4         3         4         6         7         4
-Total (661)                        168       170       239       291       333       213
+Total (661)                        169       170       239       291       333       213
 ```
