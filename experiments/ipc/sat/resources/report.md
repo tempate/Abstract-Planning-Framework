@@ -1,6 +1,6 @@
 # Benchmark report
 
-2026-11-29 13:14 — experiments/ipc/sat/resources/results.csv
+2026-11-29 13:17 — experiments/ipc/sat/resources/results.csv
 
 331 problems compared over asp, abs-asp, abs-lama, lama, lama-symmetry-pruning, rnd-g
 

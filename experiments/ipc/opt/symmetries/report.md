@@ -1,6 +1,6 @@
 # Benchmark report
 
-2026-11-29 13:14 — experiments/ipc/opt/symmetries/results.csv
+2026-11-29 13:17 — experiments/ipc/opt/symmetries/results.csv
 
 661 problems compared over asp, abs-asp, abs-lmcut, lmcut, lmcut-symmetry-pruning, rnd-g
 

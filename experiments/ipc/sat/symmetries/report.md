@@ -1,6 +1,6 @@
 # Benchmark report
 
-2026-11-29 13:15 — experiments/ipc/sat/symmetries/results.csv
+2026-11-29 13:17 — experiments/ipc/sat/symmetries/results.csv
 
 677 problems compared over asp, abs-asp, abs-lama, lama, lama-symmetry-pruning, rnd-g
 
@@ -59,12 +59,12 @@ Total                                   187          466
 ```
 Deletes relaxed                        ASPᵅ        LAMAᵅ
 --------------------------------------------------------
-None                               57 (31%)    135 (30%)
-1 to 4                             72 (39%)    209 (46%)
+None                               57 (31%)    135 (29%)
+1 to 4                             72 (39%)    218 (47%)
 5 to 9                             25 (14%)      35 (8%)
 10 to 19                            10 (5%)     44 (10%)
-20 or more                         20 (11%)      27 (6%)
-Total                                   184          450
+20 or more                         20 (11%)      28 (6%)
+Total                                   184          460
 ```
 
 ## Plans found by domain
