@@ -11,9 +11,19 @@ from experiments.run import ABSTRACTION_PREFIX
 
 # The modes each track counts, in the order of the paper's figures: each planner before its symmetry pruning and its
 # abstraction, Powerlifted before Fast Downward, and rnd-g, which faces Fast Downward's abstraction, right before it.
-# A set without a mode's results shows --.
+# The abstraction of Fast Downward's symmetry pruning comes last. A set without a mode's results shows --.
 MODES = {
-    "sat": ("asp", "abs-asp", "powerlifted", "abs-powerlifted", "lama", "lama-symmetry-pruning", "rnd-g", "abs-lama"),
+    "sat": (
+        "asp",
+        "abs-asp",
+        "powerlifted",
+        "abs-powerlifted",
+        "lama",
+        "lama-symmetry-pruning",
+        "rnd-g",
+        "abs-lama",
+        "abs-lama-symmetry-pruning",
+    ),
     "opt": (
         "asp",
         "abs-asp",
@@ -23,6 +33,7 @@ MODES = {
         "lmcut-symmetry-pruning",
         "rnd-g",
         "abs-lmcut",
+        "abs-lmcut-symmetry-pruning",
     ),
 }
 # The group of the tables' FD columns, LAMA-first or LM-cut by track, which rnd-g joins.
@@ -31,8 +42,8 @@ FAST_DOWNWARD = "fd"
 DOMAIN_TABLE = "tab:ipc-domains"
 # The modes the per-domain table shows, in the order of MODES. Powerlifted does not run on IPC.
 DOMAIN_MODES = {
-    "sat": ("asp", "abs-asp", "lama", "lama-symmetry-pruning", "rnd-g", "abs-lama"),
-    "opt": ("asp", "abs-asp", "lmcut", "lmcut-symmetry-pruning", "rnd-g", "abs-lmcut"),
+    "sat": ("asp", "abs-asp", "lama", "lama-symmetry-pruning", "rnd-g", "abs-lama", "abs-lama-symmetry-pruning"),
+    "opt": ("asp", "abs-asp", "lmcut", "lmcut-symmetry-pruning", "rnd-g", "abs-lmcut", "abs-lmcut-symmetry-pruning"),
 }
 # Each summary table, by its label, with the benchmark set each of its sections shows, by the section's title.
 SUMMARY_TABLES = {"tab:ipc-summary": {"Symmetries": "IPC Symmetries", "Resources": "IPC Resources"}}
