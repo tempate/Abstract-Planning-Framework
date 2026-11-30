@@ -49,6 +49,8 @@ DOMAIN_MODES = {
 SUMMARY_TABLES = {"tab:ipc-summary": {"Symmetries": "IPC Symmetries", "Resources": "IPC Resources"}}
 # The HTG table, a row per domain and a total, and a block of columns per track.
 HTG_TABLE = "tab:htg"
+# The HTG domains whose full names would widen the HTG table, by the shorter label its rows give them.
+HTG_SHORT_NAMES = {"organic-synthesis": "organic-syn.", "pipesworld-tankage": "pipesworld-tank."}
 
 
 def main():
@@ -188,9 +190,10 @@ def update_htg_table(tex, counts):
         problems = {track[name][0] for track in tracks.values()}
         if len(problems) > 1:
             raise SystemExit(f"The HTG tracks ran different problems in {name}")
-        rows[name] = [str(problems.pop())]
+        label = HTG_SHORT_NAMES.get(name, name)
+        rows[label] = [str(problems.pop())]
         for kind, track in tracks.items():
-            rows[name] += _bold_groups(MODES[kind], track[name][1:])
+            rows[label] += _bold_groups(MODES[kind], track[name][1:])
 
     start = tex.rindex(r"\begin{table", 0, tex.index(rf"\label{{{HTG_TABLE}}}"))
     # The table runs the full text width as a tabular*.
