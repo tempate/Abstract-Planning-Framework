@@ -40,7 +40,10 @@ PAPER_COLUMNS = (
     (r"\textsc{FD}", {"sat": ("lama", "abs-lama"), "opt": ("lmcut", "abs-lmcut")}, OWN_ABSTRACTION),
     (
         r"\textsc{FD}$^+$",
-        {"sat": ("lama-symmetry-pruning", "abs-lama"), "opt": ("lmcut-symmetry-pruning", "abs-lmcut")},
+        {
+            "sat": ("lama-symmetry-pruning", "abs-lama-symmetry-pruning"),
+            "opt": ("lmcut-symmetry-pruning", "abs-lmcut-symmetry-pruning"),
+        },
         OWN_ABSTRACTION,
     ),
     (r"\HM", {"sat": ("rnd-g", "abs-lama"), "opt": ("rnd-g", "abs-lmcut")}, r"\textsc{FD}\textsuperscript{$\alpha$}"),

@@ -9,9 +9,9 @@ from experiments.figure import DEFAULT_PAPER, SOURCES, TRACK_NAMES, htg_domain, 
 from experiments.report import solved
 from experiments.run import ABSTRACTION_PREFIX
 
-# The modes each track counts, in the order of the paper's figures: each planner before its symmetry pruning and its
-# abstraction, Powerlifted before Fast Downward, and rnd-g, which faces Fast Downward's abstraction, right before it.
-# The abstraction of Fast Downward's symmetry pruning comes last. A set without a mode's results shows --.
+# The modes each track counts, a group of columns per planner, each planner before its abstraction: ASP, Powerlifted,
+# Fast Downward with rnd-g between it and its abstraction, then Fast Downward's symmetry pruning. A set without a
+# mode's results shows --.
 MODES = {
     "sat": (
         "asp",
@@ -19,9 +19,9 @@ MODES = {
         "powerlifted",
         "abs-powerlifted",
         "lama",
-        "lama-symmetry-pruning",
         "rnd-g",
         "abs-lama",
+        "lama-symmetry-pruning",
         "abs-lama-symmetry-pruning",
     ),
     "opt": (
@@ -30,9 +30,9 @@ MODES = {
         "powerlifted",
         "abs-powerlifted",
         "lmcut",
-        "lmcut-symmetry-pruning",
         "rnd-g",
         "abs-lmcut",
+        "lmcut-symmetry-pruning",
         "abs-lmcut-symmetry-pruning",
     ),
 }
@@ -42,8 +42,8 @@ FAST_DOWNWARD = "fd"
 DOMAIN_TABLE = "tab:ipc-domains"
 # The modes the per-domain table shows, in the order of MODES. Powerlifted does not run on IPC.
 DOMAIN_MODES = {
-    "sat": ("asp", "abs-asp", "lama", "lama-symmetry-pruning", "rnd-g", "abs-lama", "abs-lama-symmetry-pruning"),
-    "opt": ("asp", "abs-asp", "lmcut", "lmcut-symmetry-pruning", "rnd-g", "abs-lmcut", "abs-lmcut-symmetry-pruning"),
+    "sat": ("asp", "abs-asp", "lama", "rnd-g", "abs-lama", "lama-symmetry-pruning", "abs-lama-symmetry-pruning"),
+    "opt": ("asp", "abs-asp", "lmcut", "rnd-g", "abs-lmcut", "lmcut-symmetry-pruning", "abs-lmcut-symmetry-pruning"),
 }
 # Each summary table, by its label, with the benchmark set each of its sections shows, by the section's title.
 SUMMARY_TABLES = {"tab:ipc-summary": {"Symmetries": "IPC Symmetries", "Resources": "IPC Resources"}}
@@ -230,8 +230,8 @@ def _bold_groups(modes, solved_counts):
 
 
 def _planner(mode):
-    """The group whose best count is bold, the planner a mode runs, which its pruning and abstraction share."""
-    planner = mode.removeprefix(ABSTRACTION_PREFIX).removesuffix("-symmetry-pruning")
+    """The group whose best count is bold, the planner a mode runs, which its abstraction shares."""
+    planner = mode.removeprefix(ABSTRACTION_PREFIX)
     # rnd-g has no abstraction of its own, so it competes in the group of Fast Downward, which it sits in.
     return FAST_DOWNWARD if planner in ("lama", "lmcut", "rnd-g") else planner
 
