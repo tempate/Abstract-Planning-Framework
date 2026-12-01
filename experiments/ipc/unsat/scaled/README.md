@@ -32,6 +32,6 @@ python -m experiments.submit --track unsat --classes all
 python -m experiments.ipc.unsat.scaled.generate
 python -m experiments.submit --track scaled --classes largest
 
-# 3. Median time against class size
-python -m experiments.ipc.unsat.scaled.figure --out scaled.png
+# 3. Median time and coverage against class size
+python -m experiments.ipc.unsat.scaled.figure --out scaled.png --coverage-out scaled-coverage.png
 ```

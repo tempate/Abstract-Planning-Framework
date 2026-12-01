@@ -16,7 +16,7 @@ MODES = (
 AXIS = (
     r"scale only axis, width=0.8\columnwidth, height=0.5\columnwidth, xmin=1.8, xmax=1150,"
     " xtick={2,10,100,1000}, xticklabels={2,10,100,1000}, minor tick length=0pt,"
-    " xlabel={Size of the symmetric class},"
+    " xlabel={Size of $K$},"
     " axis line style={black!50}, tick style={black!50}, xtick pos=bottom, ytick pos=left,"
     r" tick label style={font=\footnotesize}, label style={font=\footnotesize},"
     r" legend style={font=\footnotesize, draw=none, fill=none, at={(0.5,1.03)}, anchor=south,"
@@ -96,7 +96,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--results", default=TRACKS["scaled/symmetries"].results_file, type=Path)
     parser.add_argument("--paper", default=DEFAULT_PAPER, help="The paper's main.tex, whose preamble the figure uses")
-    parser.add_argument("--out", default="scaled.png", help="PNG file to write")
+    parser.add_argument("--out", default="scaled.png", help="PNG file to write the time plot to")
+    parser.add_argument("--coverage-out", default="scaled-coverage.png", help="PNG file to write the coverage plot to")
     parser.add_argument("--tex", type=Path, help="Also write the plot as TikZ, for the paper's figure")
     args = parser.parse_args()
 
@@ -104,13 +105,10 @@ def main():
     if args.tex:
         args.tex.write_text(plot + "\n")
 
-    # Each panel is a column wide, like the paper's.
-    panels = [
-        r"\begin{minipage}{\columnwidth}\centering " + panel + r"\end{minipage}"
-        for panel in (plot, coverage(args.results))
-    ]
-    _render(args.paper, panels, Path(args.out))
-    print(f"Wrote {args.out}")
+    # The renderer sets two panels side by side, and each figure has one, a column wide like the paper's.
+    for panel, out in ((plot, args.out), (coverage(args.results), args.coverage_out)):
+        _render(args.paper, [r"\begin{minipage}{\columnwidth}\centering " + panel + r"\end{minipage}", ""], Path(out))
+        print(f"Wrote {out}")
 
 
 if __name__ == "__main__":
