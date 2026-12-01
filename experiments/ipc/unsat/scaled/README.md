@@ -1,6 +1,6 @@
 # Scaled track
 
-Unsolvable problems whose largest symmetric class grows up to 1000 objects, to see how M&S and M&Sᵅ scale with the class. The base problems are those of `unsat/symmetries` (unsolve-ipc-2016) that both prove unsolvable at their original size.
+Unsolvable problems whose largest symmetric class grows up to 1000 objects, to see how M&S and M&Sᵅ scale with the class. The base problems are those of `unsat/symmetries` (unsolve-ipc-2016) that both prove unsolvable at their original size. `scaled-blind` does the same for Blind, Blind+ and Blindᵅ, over the problems all three prove.
 
 ## Example
 
@@ -21,17 +21,21 @@ Collapsing the grown class gives the same abstract task as collapsing the origin
 
 ## Commands
 
-`experiments/benchmarks/scaled/<domain>/size-N/` is generated, not tracked. Generate it in every checkout before submitting the track.
+`experiments/benchmarks/scaled/<domain>/size-N/` and `scaled-blind/` are generated, not tracked. Generate them in every checkout before submitting the track.
 
 ```bash
-# 1. Find the classes of unsolve-ipc-2016, then run both modes on every class of each problem
+# 1. Find the classes of unsolve-ipc-2016, then run every mode on every class of each problem
 python -m experiments.scan --track unsat/symmetries --submit   # then --collect
 python -m experiments.submit --track unsat --classes all
 
-# 2. Grow the problems both modes prove unsolvable, from experiments/ipc/unsat/symmetries/{results.csv,classes.txt}
+# 2. Grow the problems every mode of the track proves unsolvable, from experiments/ipc/unsat/symmetries/{results.csv,classes.txt}
 python -m experiments.ipc.unsat.scaled.generate
 python -m experiments.submit --track scaled --classes largest
+python -m experiments.ipc.unsat.scaled.generate --track scaled-blind/symmetries
+python -m experiments.submit --track scaled-blind --classes largest
 
 # 3. Median time and coverage against class size
 python -m experiments.ipc.unsat.scaled.figure --out scaled.png --coverage-out scaled-coverage.png
+python -m experiments.ipc.unsat.scaled.figure --results experiments/ipc/unsat/scaled-blind/results.csv \
+  --out scaled-blind.png --coverage-out scaled-blind-coverage.png
 ```

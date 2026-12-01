@@ -60,6 +60,15 @@ LMCUT_SYMMETRY_PRUNING = Search(
     unsolvable_exit_codes=(_TRANSLATE_UNSOLVABLE, _SEARCH_UNSOLVABLE, _SEARCH_UNSOLVED_INCOMPLETE),
 )
 
+# Decision: a complete search proves a task without a plan unsolvable.
+BLIND = Search(options=("--search", "astar(blind())"))
+# The same, with orbit space search pruning every state symmetric to one already generated.
+BLIND_SYMMETRY_PRUNING = Search(
+    options=("--search", "astar(blind(),symmetries=structural_symmetries(search_symmetries=oss,time_bound=0))"),
+    script=STRUCTURAL_SYMMETRIES_SCRIPT,
+    unsolvable_exit_codes=(_TRANSLATE_UNSOLVABLE, _SEARCH_UNSOLVABLE, _SEARCH_UNSOLVED_INCOMPLETE),
+)
+
 
 def pddl_to_sas(base_dir, domain_path, problem_path, label):
     """Translate a concrete or abstract PDDL task and return its SAS file."""
@@ -130,6 +139,11 @@ def find_pddl_plan(base_dir, domain_path, problem_path, label, search):
     ]
 
     return _find_plan(command, label, plan_path, search.unsolvable_exit_codes)
+
+
+def has_pddl_plan(base_dir, domain_path, problem_path, label, search):
+    """Whether a complete search finds a plan for one PDDL task."""
+    return find_pddl_plan(base_dir, domain_path, problem_path, label, search) is not None
 
 
 def find_sas_plan(base_dir, sas_path, label, search):

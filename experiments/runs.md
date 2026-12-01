@@ -1,6 +1,6 @@
 # What ran where
 
-`results.csv` records no commit, so each row below goes back to the PR whose merge last changed its status or runtime. State of main at #253 on 2026-12-01.
+`results.csv` records no commit, so each row below goes back to the PR whose merge last changed its status or runtime. State of main at #256 on 2026-12-01.
 
 On the 177 HTG problems Fast Downward cannot ground, the ASP, LAMA with symmetry pruning and LMcut with symmetry pruning rows are copies of LAMA's and LMcut's, not runs. Fast Downward has not moved since #12, so its rows hold on any commit. Broadwell is the default partition since 2026-11-25, so every row that ran on sunnycove is stale.
 
@@ -83,5 +83,11 @@ On the 177 HTG problems Fast Downward cannot ground, the ASP, LAMA with symmetry
 |---|---|---|---|---|---|---|---|
 | unsat | M&Sᵅ | ✅ **current** | 382 | all | #253 | broadwell | |
 | | M&S | ✅ **current** | 110 | | #253 | broadwell | |
+| | Blindᵅ | ✅ **current** | 382 | all | #256 | broadwell | |
+| | Blind | ✅ **current** | 110 | | #256 | broadwell | |
+| | Blind+ | ✅ **current** | 110 | | #256 | broadwell | |
 | scaled | M&Sᵅ | ✅ **current** | 325 | largest | #253 | broadwell | |
 | | M&S | ✅ **current** | 325 | | #253 | broadwell | |
+| scaled-blind | Blindᵅ | ✅ **current** | 132 | largest | #256 | broadwell | |
+| | Blind | ✅ **current** | 132 | | #256 | broadwell | |
+| | Blind+ | ✅ **current** | 132 | | #256 | broadwell | |
