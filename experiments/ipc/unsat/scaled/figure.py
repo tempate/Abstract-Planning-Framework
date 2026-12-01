@@ -1,4 +1,4 @@
-"""Draw the scaled track's median time against class size, over every problem, for the paper and as a PNG."""
+"""Draw the scaled track's median time and coverage against class size, over every problem, for the paper and as a PNG."""
 
 import argparse
 import collections
@@ -12,6 +12,15 @@ from experiments.tracks import TRACKS
 MODES = (
     ("ms", "conc", "mark=*", r"M\&S"),
     ("abs-ms", "abst", "mark=square*", r"M\&S$^\alpha$"),
+)
+AXIS = (
+    r"scale only axis, width=0.8\columnwidth, height=0.5\columnwidth, xmin=1.8, xmax=1150,"
+    " xtick={2,10,100,1000}, xticklabels={2,10,100,1000}, minor tick length=0pt,"
+    " xlabel={Size of $K$},"
+    " axis line style={black!50}, tick style={black!50}, xtick pos=bottom, ytick pos=left,"
+    r" tick label style={font=\footnotesize}, label style={font=\footnotesize},"
+    r" legend style={font=\footnotesize, draw=none, fill=none, at={(0.5,1.03)}, anchor=south,"
+    " /tikz/every even column/.append style={column sep=10pt}}, legend columns=2, legend cell align=left"
 )
 
 
@@ -38,30 +47,14 @@ def figure(results_file):
     ]
 
     for mode, color, mark, label in MODES:
-        # Problems start at their own class size, so some sizes hold only a few of them,
-        # and the median skips the sizes that hold fewer than half.
-        by_size = collections.defaultdict(list)
-        for sizes in times[mode].values():
-            for size, seconds in sizes.items():
-                by_size[size].append(seconds)
-
-        enough = len(times[mode]) / 2
-        median = " ".join(
-            f"({size},{statistics.median(v):.2f})" for size, v in sorted(by_size.items()) if len(v) >= enough
-        )
+        median = " ".join(f"({size},{statistics.median(v):.2f})" for size, v in _by_size(times[mode]))
 
         lines.append(rf"\addplot[{color}, very thick, {mark}, mark size=1.4pt] coordinates {{{median}}};")
         lines.append(rf"\addlegendentry{{{label}}}")
 
     options = (
-        r"scale only axis, width=0.8\columnwidth, height=0.5\columnwidth, xmin=1.8, xmax=1150, ymin=1, ymax=9000,"
-        " xtick={2,10,100,1000}, xticklabels={2,10,100,1000},"
-        f" ytick={{1,10,100,1000,{UNSOLVED:.0f}}}, yticklabels={{1,10,100,1000,fail}}, minor tick length=0pt,"
-        " xlabel={Size of the symmetric class}, ylabel={Time (s)},"
-        " axis line style={black!50}, tick style={black!50}, xtick pos=bottom, ytick pos=left,"
-        r" tick label style={font=\footnotesize}, label style={font=\footnotesize},"
-        r" legend style={font=\footnotesize, draw=none, fill=none, at={(0.5,1.03)}, anchor=south,"
-        " /tikz/every even column/.append style={column sep=10pt}}, legend columns=2, legend cell align=left"
+        f"{AXIS}, ymin=1, ymax=9000, ylabel={{Time (s)}},"
+        f" ytick={{1,10,100,1000,{UNSOLVED:.0f}}}, yticklabels={{1,10,100,1000,fail}}"
     )
 
     body = "\n".join(lines)
@@ -70,11 +63,41 @@ def figure(results_file):
     )
 
 
+def coverage(results_file):
+    """The share of the problems at each class size that each mode proves unsolvable."""
+    times = series(results_file)
+
+    lines = []
+    for mode, color, mark, label in MODES:
+        share = " ".join(
+            f"({size},{100 * sum(seconds < UNSOLVED for seconds in v) / len(v):.1f})"
+            for size, v in _by_size(times[mode])
+        )
+        lines.append(rf"\addplot[{color}, very thick, {mark}, mark size=1.4pt] coordinates {{{share}}};")
+        lines.append(rf"\addlegendentry{{{label}}}")
+
+    options = f"{AXIS}, ymin=0, ymax=105, ytick={{0,25,50,75,100}}, ylabel={{Problems proved (\\%)}}"
+    body = "\n".join(lines)
+    return f"\\begin{{tikzpicture}}\n\\begin{{semilogxaxis}}[{options}]\n{body}\n\\end{{semilogxaxis}}\n\\end{{tikzpicture}}"
+
+
+def _by_size(times):
+    # Problems start at their own class size, so some sizes hold only a few of them,
+    # and both plots skip the sizes that hold fewer than half.
+    by_size = collections.defaultdict(list)
+    for sizes in times.values():
+        for size, seconds in sizes.items():
+            by_size[size].append(seconds)
+
+    return [(size, v) for size, v in sorted(by_size.items()) if len(v) >= len(times) / 2]
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--results", default=TRACKS["scaled/symmetries"].results_file, type=Path)
     parser.add_argument("--paper", default=DEFAULT_PAPER, help="The paper's main.tex, whose preamble the figure uses")
-    parser.add_argument("--out", default="scaled.png", help="PNG file to write")
+    parser.add_argument("--out", default="scaled.png", help="PNG file to write the time plot to")
+    parser.add_argument("--coverage-out", default="scaled-coverage.png", help="PNG file to write the coverage plot to")
     parser.add_argument("--tex", type=Path, help="Also write the plot as TikZ, for the paper's figure")
     args = parser.parse_args()
 
@@ -82,9 +105,10 @@ def main():
     if args.tex:
         args.tex.write_text(plot + "\n")
 
-    # The renderer sets two panels side by side, and this figure has one, a column wide like the paper's.
-    _render(args.paper, [r"\begin{minipage}{\columnwidth}\centering " + plot + r"\end{minipage}", ""], Path(args.out))
-    print(f"Wrote {args.out}")
+    # The renderer sets two panels side by side, and each figure has one, a column wide like the paper's.
+    for panel, out in ((plot, args.out), (coverage(args.results), args.coverage_out)):
+        _render(args.paper, [r"\begin{minipage}{\columnwidth}\centering " + panel + r"\end{minipage}", ""], Path(out))
+        print(f"Wrote {out}")
 
 
 if __name__ == "__main__":

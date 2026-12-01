@@ -24,14 +24,14 @@ Collapsing the grown class gives the same abstract task as collapsing the origin
 `experiments/benchmarks/scaled/<domain>/size-N/` is generated, not tracked. Generate it in every checkout before submitting the track.
 
 ```bash
-# 1. Find the classes of unsolve-ipc-2016, then run both modes on the largest class of each problem
+# 1. Find the classes of unsolve-ipc-2016, then run both modes on every class of each problem
 python -m experiments.scan --track unsat/symmetries --submit   # then --collect
-python -m experiments.submit --track unsat --classes largest
+python -m experiments.submit --track unsat --classes all
 
 # 2. Grow the problems both modes prove unsolvable, from experiments/ipc/unsat/symmetries/{results.csv,classes.txt}
 python -m experiments.ipc.unsat.scaled.generate
 python -m experiments.submit --track scaled --classes largest
 
-# 3. Median time against class size
-python -m experiments.ipc.unsat.scaled.figure --out scaled.png
+# 3. Median time and coverage against class size
+python -m experiments.ipc.unsat.scaled.figure --out scaled.png --coverage-out scaled-coverage.png
 ```
