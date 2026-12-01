@@ -12,6 +12,9 @@ from experiments.tracks import TRACKS
 MODES = (
     ("ms", "conc", "mark=*", r"M\&S"),
     ("abs-ms", "abst", "mark=square*", r"M\&S$^\alpha$"),
+    ("blind", "conc", "mark=*", "Blind"),
+    ("blind-symmetry-pruning", "ext0", "mark=diamond*", "Blind$^+$"),
+    ("abs-blind", "abst", "mark=square*", r"Blind$^\alpha$"),
 )
 AXIS = (
     r"scale only axis, width=0.8\columnwidth, height=0.5\columnwidth, xmin=1.8, xmax=1150,"
@@ -20,7 +23,7 @@ AXIS = (
     " axis line style={black!50}, tick style={black!50}, xtick pos=bottom, ytick pos=left,"
     r" tick label style={font=\footnotesize}, label style={font=\footnotesize},"
     r" legend style={font=\footnotesize, draw=none, fill=none, at={(0.5,1.03)}, anchor=south,"
-    " /tikz/every even column/.append style={column sep=10pt}}, legend columns=2, legend cell align=left"
+    " /tikz/every even column/.append style={column sep=10pt}}, legend columns=3, legend cell align=left"
 )
 
 
@@ -46,7 +49,7 @@ def figure(results_file):
         rf"\node[font=\scriptsize, text=black!50, anchor=south east] at (axis cs:1150,{TIME_LIMIT}) {{time limit}};",
     ]
 
-    for mode, color, mark, label in MODES:
+    for mode, color, mark, label in _present(times):
         median = " ".join(f"({size},{statistics.median(v):.2f})" for size, v in _by_size(times[mode]))
 
         lines.append(rf"\addplot[{color}, very thick, {mark}, mark size=1.4pt] coordinates {{{median}}};")
@@ -68,7 +71,7 @@ def coverage(results_file):
     times = series(results_file)
 
     lines = []
-    for mode, color, mark, label in MODES:
+    for mode, color, mark, label in _present(times):
         share = " ".join(
             f"({size},{100 * sum(seconds < UNSOLVED for seconds in v) / len(v):.1f})"
             for size, v in _by_size(times[mode])
@@ -79,6 +82,11 @@ def coverage(results_file):
     options = f"{AXIS}, ymin=0, ymax=105, ytick={{0,25,50,75,100}}, ylabel={{Problems proved (\\%)}}"
     body = "\n".join(lines)
     return f"\\begin{{tikzpicture}}\n\\begin{{semilogxaxis}}[{options}]\n{body}\n\\end{{semilogxaxis}}\n\\end{{tikzpicture}}"
+
+
+def _present(times):
+    # A track runs either the M&S or the blind modes.
+    return [entry for entry in MODES if entry[0] in times]
 
 
 def _by_size(times):
