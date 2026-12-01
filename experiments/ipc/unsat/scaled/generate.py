@@ -98,13 +98,13 @@ def _closing(text, start):
 
 
 def proved_by_both(results_file):
-    """The (domain, problem) pairs every mode of the base track proves unsolvable."""
+    """The (domain, problem) pairs every mode of the scaled track proves unsolvable at their own size."""
     proved = defaultdict(set)
     with results_file.open(encoding="utf-8", newline="") as stream:
         for row in csv.DictReader(stream):
             if solved(row):
                 proved[(row["domain"], row["problem"])].add(row["mode"])
-    return sorted(key for key, modes in proved.items() if modes >= set(BASE_TRACK.modes))
+    return sorted(key for key, modes in proved.items() if modes >= set(TRACKS["scaled/symmetries"].modes))
 
 
 def largest_classes(classes_file):

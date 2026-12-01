@@ -22,6 +22,8 @@ SOLVER_LABELS = {
     "lmcut-symmetry-pruning": "LMcut+",
     "rnd-g": "rnd-g",
     "ms": "M&S",
+    "blind": "Blind",
+    "blind-symmetry-pruning": "Blind+",
 }
 # Each abstraction is named after the solver of its abstract task, marked with an alpha.
 MODE_LABELS = {**SOLVER_LABELS, **{f"{ABSTRACTION_PREFIX}{mode}": f"{label}ᵅ" for mode, label in SOLVER_LABELS.items()}}

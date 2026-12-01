@@ -37,6 +37,9 @@ MODES = (
     "rnd-g",
     "abs-ms",
     "ms",
+    "abs-blind",
+    "blind",
+    "blind-symmetry-pruning",
 )
 ABSTRACTION_PREFIX = "abs-"
 OPTIMIZING_MODES = ("asp", "abs-asp", "abs-powerlifted", "powerlifted", "rnd-g")

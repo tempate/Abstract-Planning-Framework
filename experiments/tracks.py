@@ -167,7 +167,7 @@ TRACKS = {
             directory=EXPERIMENTS / "ipc" / "unsat" / "symmetries",
             suite=unsat.SUITE,
             benchmarks_dir=BENCHMARKS / "unsolve-ipc-2016",
-            modes=("abs-ms", "ms"),
+            modes=("abs-ms", "ms", "abs-blind", "blind", "blind-symmetry-pruning"),
             driver="scripts.unsolvability",
         ),
         # Those problems with their largest class grown, to see how each mode scales with it.
