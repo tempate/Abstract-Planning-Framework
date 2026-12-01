@@ -1,6 +1,6 @@
 # What ran where
 
-`results.csv` records no commit, so each row below goes back to the PR whose merge last changed its status or runtime. State of main at #253 on 2026-12-01.
+`results.csv` records no commit, so each row below goes back to the PR whose merge last changed its status or runtime. State of main at #256 on 2026-12-01.
 
 On the 177 HTG problems Fast Downward cannot ground, the ASP, LAMA with symmetry pruning and LMcut with symmetry pruning rows are copies of LAMA's and LMcut's, not runs. Fast Downward has not moved since #12, so its rows hold on any commit. Broadwell is the default partition since 2026-11-25, so every row that ran on sunnycove is stale.
 
