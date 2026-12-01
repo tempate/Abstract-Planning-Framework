@@ -9,20 +9,31 @@ from experiments.figure import DEFAULT_PAPER, SOURCES, TRACK_NAMES, htg_domain, 
 from experiments.report import solved
 from experiments.run import ABSTRACTION_PREFIX
 
-# The modes each track counts, in the order of the paper's figures: each planner before its symmetry pruning and its
-# abstraction, Powerlifted before Fast Downward, and rnd-g, which faces Fast Downward's abstraction, right before it.
-# A set without a mode's results shows --.
+# The modes each track counts, a group of columns per planner, each planner before its abstraction: ASP, Powerlifted,
+# Fast Downward with rnd-g between it and its abstraction, then Fast Downward's symmetry pruning. A set without a
+# mode's results shows --.
 MODES = {
-    "sat": ("asp", "abs-asp", "powerlifted", "abs-powerlifted", "lama", "lama-symmetry-pruning", "rnd-g", "abs-lama"),
+    "sat": (
+        "asp",
+        "abs-asp",
+        "powerlifted",
+        "abs-powerlifted",
+        "lama",
+        "rnd-g",
+        "abs-lama",
+        "lama-symmetry-pruning",
+        "abs-lama-symmetry-pruning",
+    ),
     "opt": (
         "asp",
         "abs-asp",
         "powerlifted",
         "abs-powerlifted",
         "lmcut",
-        "lmcut-symmetry-pruning",
         "rnd-g",
         "abs-lmcut",
+        "lmcut-symmetry-pruning",
+        "abs-lmcut-symmetry-pruning",
     ),
 }
 # The group of the tables' FD columns, LAMA-first or LM-cut by track, which rnd-g joins.
@@ -31,13 +42,15 @@ FAST_DOWNWARD = "fd"
 DOMAIN_TABLE = "tab:ipc-domains"
 # The modes the per-domain table shows, in the order of MODES. Powerlifted does not run on IPC.
 DOMAIN_MODES = {
-    "sat": ("asp", "abs-asp", "lama", "lama-symmetry-pruning", "rnd-g", "abs-lama"),
-    "opt": ("asp", "abs-asp", "lmcut", "lmcut-symmetry-pruning", "rnd-g", "abs-lmcut"),
+    "sat": ("asp", "abs-asp", "lama", "rnd-g", "abs-lama", "lama-symmetry-pruning", "abs-lama-symmetry-pruning"),
+    "opt": ("asp", "abs-asp", "lmcut", "rnd-g", "abs-lmcut", "lmcut-symmetry-pruning", "abs-lmcut-symmetry-pruning"),
 }
 # Each summary table, by its label, with the benchmark set each of its sections shows, by the section's title.
 SUMMARY_TABLES = {"tab:ipc-summary": {"Symmetries": "IPC Symmetries", "Resources": "IPC Resources"}}
 # The HTG table, a row per domain and a total, and a block of columns per track.
 HTG_TABLE = "tab:htg"
+# The HTG domains whose full names would widen the HTG table, by the shorter label its rows give them.
+HTG_SHORT_NAMES = {"organic-synthesis": "organic-syn.", "pipesworld-tankage": "pipesworld-tank."}
 
 
 def main():
@@ -177,9 +190,10 @@ def update_htg_table(tex, counts):
         problems = {track[name][0] for track in tracks.values()}
         if len(problems) > 1:
             raise SystemExit(f"The HTG tracks ran different problems in {name}")
-        rows[name] = [str(problems.pop())]
+        label = HTG_SHORT_NAMES.get(name, name)
+        rows[label] = [str(problems.pop())]
         for kind, track in tracks.items():
-            rows[name] += _bold_groups(MODES[kind], track[name][1:])
+            rows[label] += _bold_groups(MODES[kind], track[name][1:])
 
     start = tex.rindex(r"\begin{table", 0, tex.index(rf"\label{{{HTG_TABLE}}}"))
     # The table runs the full text width as a tabular*.
@@ -219,8 +233,8 @@ def _bold_groups(modes, solved_counts):
 
 
 def _planner(mode):
-    """The group whose best count is bold, the planner a mode runs, which its pruning and abstraction share."""
-    planner = mode.removeprefix(ABSTRACTION_PREFIX).removesuffix("-symmetry-pruning")
+    """The group whose best count is bold, the planner a mode runs, which its abstraction shares."""
+    planner = mode.removeprefix(ABSTRACTION_PREFIX)
     # rnd-g has no abstraction of its own, so it competes in the group of Fast Downward, which it sits in.
     return FAST_DOWNWARD if planner in ("lama", "lmcut", "rnd-g") else planner
 
