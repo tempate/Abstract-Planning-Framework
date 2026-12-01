@@ -88,3 +88,6 @@ On the 177 HTG problems Fast Downward cannot ground, the ASP, LAMA with symmetry
 | | Blind+ | ✅ **current** | 110 | | #256 | broadwell | |
 | scaled | M&Sᵅ | ✅ **current** | 325 | largest | #253 | broadwell | |
 | | M&S | ✅ **current** | 325 | | #253 | broadwell | |
+| scaled-blind | Blindᵅ | ✅ **current** | 132 | largest | #256 | broadwell | |
+| | Blind | ✅ **current** | 132 | | #256 | broadwell | |
+| | Blind+ | ✅ **current** | 132 | | #256 | broadwell | |
