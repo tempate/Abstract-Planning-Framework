@@ -1,4 +1,4 @@
-"""Grow the largest class of every problem both M&S and M&S-alpha prove unsolvable, by copying one of its objects.
+"""Grow the largest class of every problem a scaled track's modes all prove unsolvable, by copying one of its objects.
 
 Each copy gets every initial-state and goal atom of the object it copies, and a
 copy of every domain action that names it, so it is interchangeable with that
@@ -7,11 +7,12 @@ collapsing the original one, so a problem M&S-alpha proves unsolvable stays
 unsolvable at every size.
 """
 
+import argparse
 import csv
 import re
 from collections import defaultdict
 
-from experiments.ipc.unsat.scaled.suite import BENCHMARKS_DIR, SIZES
+from experiments.ipc.unsat.scaled.suite import SIZES
 from experiments.report import solved
 from experiments.tracks import TRACKS
 from scripts.utils.arguments import find_domain
@@ -97,14 +98,14 @@ def _closing(text, start):
     raise ValueError(f"Unbalanced parentheses from position {start}")
 
 
-def proved_by_both(results_file):
-    """The (domain, problem) pairs every mode of the scaled track proves unsolvable at their own size."""
+def proved_by_all(results_file, modes):
+    """The (domain, problem) pairs every one of the modes proves unsolvable at their own size."""
     proved = defaultdict(set)
     with results_file.open(encoding="utf-8", newline="") as stream:
         for row in csv.DictReader(stream):
             if solved(row):
                 proved[(row["domain"], row["problem"])].add(row["mode"])
-    return sorted(key for key, modes in proved.items() if modes >= set(TRACKS["scaled/symmetries"].modes))
+    return sorted(key for key, proved_modes in proved.items() if proved_modes >= set(modes))
 
 
 def largest_classes(classes_file):
@@ -122,7 +123,7 @@ def largest_classes(classes_file):
     return largest
 
 
-def generate(domain_name, problem_name, objects):
+def generate(domain_name, problem_name, objects, benchmarks_dir):
     """Write the problem at its own class size and at every larger size of SIZES."""
     problem = BASE_TRACK.benchmarks_dir / domain_name / problem_name
     domain = find_domain(problem)
@@ -131,7 +132,7 @@ def generate(domain_name, problem_name, objects):
 
     class_size = len(objects)
     for size in [class_size] + [size for size in SIZES if size > class_size]:
-        directory = BENCHMARKS_DIR / domain_name / f"size-{size}"
+        directory = benchmarks_dir / domain_name / f"size-{size}"
         directory.mkdir(parents=True, exist_ok=True)
 
         copies = size - class_size
@@ -140,12 +141,18 @@ def generate(domain_name, problem_name, objects):
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    parser.add_argument(
+        "--track", choices=("scaled/symmetries", "scaled-blind/symmetries"), default="scaled/symmetries"
+    )
+    track = TRACKS[parser.parse_args().track]
+
     largest = largest_classes(BASE_TRACK.classes_file)
     # PDDL Symmetries proves some problems unsolvable before it finds a class, which leaves none to grow.
-    problems = [key for key in proved_by_both(BASE_TRACK.results_file) if key in largest]
+    problems = [key for key in proved_by_all(BASE_TRACK.results_file, track.modes) if key in largest]
     for domain_name, problem_name in problems:
-        generate(domain_name, problem_name, largest[(domain_name, problem_name)])
-    print(f"Grew {len(problems)} problems into {BENCHMARKS_DIR}")
+        generate(domain_name, problem_name, largest[(domain_name, problem_name)], track.benchmarks_dir)
+    print(f"Grew {len(problems)} problems into {track.benchmarks_dir}")
 
 
 if __name__ == "__main__":

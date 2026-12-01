@@ -12,3 +12,4 @@ lib/downward-partial-grounding/
 
 experiments/ipc/*/resources/problems.log
 /experiments/benchmarks/scaled/
+/experiments/benchmarks/scaled-blind/

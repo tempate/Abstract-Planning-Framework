@@ -197,6 +197,15 @@ TRACKS = {
             modes=("abs-ms", "ms"),
             driver="scripts.unsolvability",
         ),
+        # The problems every blind mode proves, grown the same way, for the blind modes.
+        Track(
+            name="scaled-blind/symmetries",
+            directory=EXPERIMENTS / "ipc" / "unsat" / "scaled-blind",
+            suite=scaled.suite(scaled.BLIND_BENCHMARKS_DIR),
+            benchmarks_dir=scaled.BLIND_BENCHMARKS_DIR,
+            modes=("abs-blind", "blind", "blind-symmetry-pruning"),
+            driver="scripts.unsolvability",
+        ),
     )
 }
 DEFAULT_TRACK = "sat/symmetries"
