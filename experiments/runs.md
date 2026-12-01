@@ -14,6 +14,7 @@ On the 177 HTG problems Fast Downward cannot ground, the ASP, LAMA with symmetry
 |---|---|
 | all | every class `classes.txt` lists |
 | best | one class per problem, the best of an earlier run |
+| largest | one class per problem, its largest |
 
 ## HTG
 
@@ -75,3 +76,12 @@ On the 177 HTG problems Fast Downward cannot ground, the ASP, LAMA with symmetry
 | | LMcut with symmetry pruning | ✅ **current** | 383 | | #225 | broadwell | |
 | | LMcut with symmetry pruningᵅ | ✅ **current** | 608 | all | #252 | broadwell | |
 | | rnd-g | ✅ **current** | 383 | | #226 | broadwell | |
+
+## IPC unsolvability
+
+| Track | Mode | Status | Jobs | Classes (all / best) | Code | Partition | Lacks |
+|---|---|---|---|---|---|---|---|
+| unsat | M&Sᵅ | ✅ **current** | 382 | all | #253 | broadwell | |
+| | M&S | ✅ **current** | 110 | | #253 | broadwell | |
+| scaled | M&Sᵅ | ✅ **current** | 325 | largest | #253 | broadwell | |
+| | M&S | ✅ **current** | 325 | | #253 | broadwell | |

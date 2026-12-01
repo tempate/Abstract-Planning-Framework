@@ -109,7 +109,7 @@ python -m experiments.figure sat --base origin/main --out before-after.png
 - `--track opt-htg` submits `experiments/htg/opt/` over the same benchmarks,
   with `labyrinth/OPT` in place of `labyrinth/SAT`, and the opt track's modes.
   Both HTG tracks also run `powerlifted` and `abs-powerlifted`.
-- `--track unsat --classes largest` submits `experiments/ipc/unsat/symmetries/` over
+- `--track unsat --classes all` submits `experiments/ipc/unsat/symmetries/` over
   unsolve-ipc-2016 through `scripts.unsolvability`, which reports a solvability verdict
   instead of a plan. `ms` and `abs-ms` both search with MS-unsat, Torralba and Hoffmann's
   merge-and-shrink entry to the Unsolvability IPC 2016, which `scripts.setup` installs.
