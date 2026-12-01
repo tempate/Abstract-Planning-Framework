@@ -1,0 +1,385 @@
+# Every class each problem can collapse: problem, ID, type, size, objects.
+# Regenerate with:
+#   python -m experiments.scan --track unsat/symmetries --classes
+bag-barman/prob03.pddl	cocktail-2-a44d65	cocktail	2	cocktail1 cocktail2
+bag-barman/prob06.pddl	cocktail-2-2b92a8	cocktail	2	cocktail1 cocktail3
+bag-barman/prob09.pddl	cocktail-2-6214ad	cocktail	2	cocktail3 cocktail5
+bag-barman/prob11.pddl	cocktail-3-bbee67	cocktail	3	cocktail1 cocktail2 cocktail3
+bag-barman/prob12.pddl	cocktail-2-2b92a8	cocktail	2	cocktail1 cocktail3
+bag-barman/prob13.pddl	cocktail-2-da6891	cocktail	2	cocktail1 cocktail5
+bag-barman/prob14.pddl	cocktail-2-cd83e2	cocktail	2	cocktail3 cocktail6
+bag-barman/prob14.pddl	cocktail-2-da6891	cocktail	2	cocktail1 cocktail5
+bag-barman/prob15.pddl	cocktail-2-a44d65	cocktail	2	cocktail1 cocktail2
+bag-barman/prob16.pddl	cocktail-2-99584d	cocktail	2	cocktail5 cocktail6
+bag-barman/prob16.pddl	cocktail-2-f9d40a	cocktail	2	cocktail2 cocktail4
+bag-barman/prob17.pddl	cocktail-2-a44d65	cocktail	2	cocktail1 cocktail2
+bag-barman/prob18.pddl	cocktail-2-6d45e4	cocktail	2	cocktail4 cocktail7
+bag-barman/prob19.pddl	cocktail-2-998155	cocktail	2	cocktail2 cocktail5
+bag-barman/prob20.pddl	cocktail-2-8ce0c9	cocktail	2	cocktail6 cocktail7
+bag-barman/prob20.pddl	cocktail-3-367b82	cocktail	3	cocktail1 cocktail2 cocktail4
+bag-gripper/prob02.pddl	room-4-f6671f	room	4	roomc roomd roome roomf
+bag-gripper/prob05.pddl	room-2-3274f2	room	2	roomc roomd
+bag-gripper/prob06.pddl	room-3-f57e6d	room	3	roomd roome roomf
+bag-gripper/prob09.pddl	room-4-f6671f	room	4	roomc roomd roome roomf
+bag-gripper/prob12.pddl	room-2-3274f2	room	2	roomc roomd
+bag-gripper/prob13.pddl	room-3-f57e6d	room	3	roomd roome roomf
+bag-gripper/prob16.pddl	room-4-f6671f	room	4	roomc roomd roome roomf
+bag-gripper/prob19.pddl	room-2-3274f2	room	2	roomc roomd
+bag-gripper/prob20.pddl	room-3-f57e6d	room	3	roomd roome roomf
+bag-gripper/prob22.pddl	room-4-f6671f	room	4	roomc roomd roome roomf
+bag-gripper/prob25.pddl	room-3-f57e6d	room	3	roomd roome roomf
+cave-diving/prob01.pddl	diver-2-e2b17a	diver	2	d0 d1
+cave-diving/prob02.pddl	diver-2-e2b17a	diver	2	d0 d1
+cave-diving/prob03.pddl	diver-2-e2b17a	diver	2	d0 d1
+cave-diving/prob04.pddl	diver-2-e2b17a	diver	2	d0 d1
+cave-diving/prob05.pddl	diver-2-e2b17a	diver	2	d0 d1
+cave-diving/prob06.pddl	diver-4-e0e139	diver	4	d0 d1 d2 d3
+cave-diving/prob06.pddl	location-2-b9a072	location	2	l2 l3
+cave-diving/prob07.pddl	diver-4-e0e139	diver	4	d0 d1 d2 d3
+cave-diving/prob08.pddl	diver-4-e0e139	diver	4	d0 d1 d2 d3
+cave-diving/prob08.pddl	location-2-b9a072	location	2	l2 l3
+cave-diving/prob09.pddl	diver-4-e0e139	diver	4	d0 d1 d2 d3
+cave-diving/prob09.pddl	location-2-b9a072	location	2	l2 l3
+cave-diving/prob10.pddl	diver-4-e0e139	diver	4	d0 d1 d2 d3
+cave-diving/prob11.pddl	diver-4-e0e139	diver	4	d0 d1 d2 d3
+cave-diving/prob12.pddl	diver-4-e0e139	diver	4	d0 d1 d2 d3
+cave-diving/prob13.pddl	diver-4-e0e139	diver	4	d0 d1 d2 d3
+cave-diving/prob14.pddl	diver-4-e0e139	diver	4	d0 d1 d2 d3
+cave-diving/prob15.pddl	diver-4-e0e139	diver	4	d0 d1 d2 d3
+cave-diving/prob16.pddl	diver-12-7a961e	diver	12	d0 d1 d10 d11 d2 d3 d4 d5 d6 d7 d8 d9
+cave-diving/prob16.pddl	location-2-c58e36	location	2	l5 l6
+cave-diving/prob17.pddl	diver-12-7a961e	diver	12	d0 d1 d10 d11 d2 d3 d4 d5 d6 d7 d8 d9
+cave-diving/prob17.pddl	location-2-fec05e	location	2	l3 l4
+cave-diving/prob18.pddl	diver-12-7a961e	diver	12	d0 d1 d10 d11 d2 d3 d4 d5 d6 d7 d8 d9
+cave-diving/prob18.pddl	location-2-fec05e	location	2	l3 l4
+cave-diving/prob19.pddl	diver-12-7a961e	diver	12	d0 d1 d10 d11 d2 d3 d4 d5 d6 d7 d8 d9
+cave-diving/prob20.pddl	diver-12-7a961e	diver	12	d0 d1 d10 d11 d2 d3 d4 d5 d6 d7 d8 d9
+cave-diving/prob20.pddl	location-2-c58e36	location	2	l5 l6
+cave-diving/prob21.pddl	diver-8-f9d6ab	diver	8	d0 d1 d2 d3 d4 d5 d6 d7
+cave-diving/prob22.pddl	diver-8-f9d6ab	diver	8	d0 d1 d2 d3 d4 d5 d6 d7
+cave-diving/prob23.pddl	diver-8-f9d6ab	diver	8	d0 d1 d2 d3 d4 d5 d6 d7
+cave-diving/prob24.pddl	diver-8-f9d6ab	diver	8	d0 d1 d2 d3 d4 d5 d6 d7
+cave-diving/prob25.pddl	diver-8-f9d6ab	diver	8	d0 d1 d2 d3 d4 d5 d6 d7
+document-transfer/prob01.pddl	document-2-68c50e	document	2	document14 document16
+document-transfer/prob01.pddl	document-2-ae10c3	document	2	document29 document31
+document-transfer/prob01.pddl	document-2-d8d7aa	document	2	document5 document6
+document-transfer/prob01.pddl	document-2-f42fb6	document	2	fuel1 fuel2
+document-transfer/prob01.pddl	document-3-351f8c	document	3	document13 document7 document9
+document-transfer/prob01.pddl	document-3-370349	document	3	document15 document17 document18
+document-transfer/prob01.pddl	document-3-9bf569	document	3	document27 document28 document30
+document-transfer/prob01.pddl	document-3-a40ace	document	3	document24 document25 document26
+document-transfer/prob01.pddl	document-4-825839	document	4	document1 document2 document3 document4
+document-transfer/prob01.pddl	document-4-dd65dc	document	4	document10 document11 document12 document8
+document-transfer/prob01.pddl	document-4-ea6dde	document	4	document19 document20 document21 document23
+document-transfer/prob02.pddl	document-2-042be7	document	2	document2 document3
+document-transfer/prob02.pddl	document-2-2e840f	document	2	document1 document4
+document-transfer/prob02.pddl	document-2-f3c5c1	document	2	document5 document8
+document-transfer/prob02.pddl	document-3-04236a	document	3	fuel1 fuel2 fuel3
+document-transfer/prob02.pddl	document-3-eb0a6f	document	3	document6 document7 document9
+document-transfer/prob03.pddl	document-2-15738f	document	2	document10 document12
+document-transfer/prob03.pddl	document-2-dbeb61	document	2	document24 document27
+document-transfer/prob03.pddl	document-2-f42fb6	document	2	fuel1 fuel2
+document-transfer/prob03.pddl	document-3-1556e7	document	3	document7 document8 document9
+document-transfer/prob03.pddl	document-3-84e4b2	document	3	document16 document18 document20
+document-transfer/prob03.pddl	document-3-c9ed71	document	3	document11 document13 document14
+document-transfer/prob03.pddl	document-4-6c137c	document	4	document15 document17 document19 document21
+document-transfer/prob03.pddl	document-4-825839	document	4	document1 document2 document3 document4
+document-transfer/prob03.pddl	document-8-c36b9c	document	8	document22 document23 document25 document26 document28 document29 document30 document31
+document-transfer/prob04.pddl	document-2-14bb76	document	2	document26 document29
+document-transfer/prob04.pddl	document-2-2f6779	document	2	document14 document15
+document-transfer/prob04.pddl	document-2-8c5555	document	2	document2 document5
+document-transfer/prob04.pddl	document-2-f82393	document	2	document12 document13
+document-transfer/prob04.pddl	document-3-c35be2	document	3	document17 document18 document19
+document-transfer/prob04.pddl	document-3-fdbbe8	document	3	document25 document27 document28
+document-transfer/prob04.pddl	document-4-3aacf2	document	4	document20 document21 document23 document24
+document-transfer/prob04.pddl	document-4-fe2cfb	document	4	document10 document11 document8 document9
+document-transfer/prob04.pddl	document-5-75719f	document	5	document1 document3 document4 document6 document7
+document-transfer/prob05.pddl	document-2-035d4d	document	2	document8 document9
+document-transfer/prob05.pddl	document-2-6aad57	document	2	document1 document2
+document-transfer/prob05.pddl	document-2-c094b8	document	2	document10 document11
+document-transfer/prob05.pddl	document-2-f42fb6	document	2	fuel1 fuel2
+document-transfer/prob05.pddl	document-3-7c0731	document	3	document3 document4 document5
+document-transfer/prob05.pddl	document-4-00cd8e	document	4	document14 document15 document16 document18
+document-transfer/prob06.pddl	document-2-770704	document	2	document4 document5
+document-transfer/prob06.pddl	document-2-f42fb6	document	2	fuel1 fuel2
+document-transfer/prob06.pddl	document-2-f9ab91	document	2	document7 document8
+document-transfer/prob06.pddl	document-3-1d1ac0	document	3	document1 document2 document3
+document-transfer/prob07.pddl	document-2-f42fb6	document	2	fuel1 fuel2
+document-transfer/prob07.pddl	document-4-825839	document	4	document1 document2 document3 document4
+document-transfer/prob07.pddl	document-5-e422ea	document	5	document10 document11 document7 document8 document9
+document-transfer/prob07.pddl	document-7-1c707f	document	7	document28 document29 document30 document31 document32 document33 document34
+document-transfer/prob07.pddl	document-7-822157	document	7	document21 document22 document23 document24 document25 document26 document27
+document-transfer/prob07.pddl	document-9-e07666	document	9	document12 document13 document14 document15 document16 document17 document18 document19 document20
+document-transfer/prob08.pddl	document-2-042be7	document	2	document2 document3
+document-transfer/prob08.pddl	document-2-c95bf1	document	2	document13 document16
+document-transfer/prob08.pddl	document-2-f42fb6	document	2	fuel1 fuel2
+document-transfer/prob08.pddl	document-3-0935fc	document	3	document1 document4 document5
+document-transfer/prob08.pddl	document-3-0ae8b8	document	3	document19 document21 document22
+document-transfer/prob08.pddl	document-3-275c31	document	3	document14 document15 document17
+document-transfer/prob08.pddl	document-3-87f158	document	3	document18 document20 document23
+document-transfer/prob08.pddl	document-3-b8cf9d	document	3	document12 document8 document9
+document-transfer/prob08.pddl	document-4-bb8d1f	document	4	document24 document25 document26 document27
+document-transfer/prob08.pddl	document-4-d4dfb0	document	4	document10 document11 document6 document7
+document-transfer/prob09.pddl	document-2-090292	document	2	document15 document16
+document-transfer/prob09.pddl	document-2-b1dfbb	document	2	document10 document9
+document-transfer/prob09.pddl	document-2-f42fb6	document	2	fuel1 fuel2
+document-transfer/prob09.pddl	document-2-f9ab91	document	2	document7 document8
+document-transfer/prob09.pddl	document-3-75b8bb	document	3	document20 document21 document22
+document-transfer/prob09.pddl	document-3-7c0731	document	3	document3 document4 document5
+document-transfer/prob09.pddl	document-3-c35be2	document	3	document17 document18 document19
+document-transfer/prob09.pddl	document-4-8b3d84	document	4	document11 document12 document13 document14
+document-transfer/prob09.pddl	document-4-c22cea	document	4	document23 document24 document25 document26
+document-transfer/prob10.pddl	document-2-d8d7aa	document	2	document5 document6
+document-transfer/prob10.pddl	document-2-f9ab91	document	2	document7 document8
+document-transfer/prob10.pddl	document-3-04236a	document	3	fuel1 fuel2 fuel3
+document-transfer/prob10.pddl	document-3-0563e5	document	3	document14 document15 document16
+document-transfer/prob10.pddl	document-3-66a0be	document	3	document10 document11 document12
+document-transfer/prob10.pddl	document-3-69038f	document	3	document27 document31 document32
+document-transfer/prob10.pddl	document-3-a40ace	document	3	document24 document25 document26
+document-transfer/prob10.pddl	document-3-c35be2	document	3	document17 document18 document19
+document-transfer/prob10.pddl	document-4-825839	document	4	document1 document2 document3 document4
+document-transfer/prob10.pddl	document-4-915a2e	document	4	document28 document29 document30 document33
+document-transfer/prob11.pddl	document-2-397c28	document	2	document12 document8
+document-transfer/prob11.pddl	document-2-6a07ed	document	2	document16 document17
+document-transfer/prob11.pddl	document-2-728db0	document	2	document15 document18
+document-transfer/prob11.pddl	document-2-dbeb61	document	2	document24 document27
+document-transfer/prob11.pddl	document-3-07e002	document	3	document45 document46 document47
+document-transfer/prob11.pddl	document-3-59fcb3	document	3	document25 document26 document28
+document-transfer/prob11.pddl	document-3-6d8bd7	document	3	document30 document32 document37
+document-transfer/prob11.pddl	document-3-760010	document	3	document2 document3 document7
+document-transfer/prob11.pddl	document-4-c4060e	document	4	document19 document20 document21 document22
+document-transfer/prob11.pddl	document-4-e1a311	document	4	document1 document4 document5 document6
+document-transfer/prob11.pddl	document-5-f48527	document	5	document10 document11 document13 document14 document9
+document-transfer/prob11.pddl	document-6-3f2f46	document	6	document39 document40 document41 document42 document43 document44
+document-transfer/prob11.pddl	document-7-c3cf77	document	7	document29 document31 document33 document34 document35 document36 document38
+document-transfer/prob12.pddl	document-2-4e3940	document	2	document26 document28
+document-transfer/prob12.pddl	document-2-5c75fc	document	2	document11 document12
+document-transfer/prob12.pddl	document-2-770704	document	2	document4 document5
+document-transfer/prob12.pddl	document-2-b1dfbb	document	2	document10 document9
+document-transfer/prob12.pddl	document-2-b6c91f	document	2	document24 document25
+document-transfer/prob12.pddl	document-2-e9f52c	document	2	document44 document45
+document-transfer/prob12.pddl	document-2-f42fb6	document	2	fuel1 fuel2
+document-transfer/prob12.pddl	document-2-f690ca	document	2	document39 document40
+document-transfer/prob12.pddl	document-3-130db3	document	3	document41 document42 document43
+document-transfer/prob12.pddl	document-3-1d1ac0	document	3	document1 document2 document3
+document-transfer/prob12.pddl	document-3-2799bf	document	3	document30 document31 document32
+document-transfer/prob12.pddl	document-3-2a764b	document	3	document6 document7 document8
+document-transfer/prob12.pddl	document-3-3bf387	document	3	document13 document14 document15
+document-transfer/prob12.pddl	document-3-54344c	document	3	document46 document47 document48
+document-transfer/prob12.pddl	document-3-8f5169	document	3	document36 document37 document38
+document-transfer/prob12.pddl	document-3-c35be2	document	3	document17 document18 document19
+document-transfer/prob12.pddl	document-3-d52ed9	document	3	document33 document34 document35
+document-transfer/prob12.pddl	document-3-fa1e6b	document	3	document20 document21 document23
+document-transfer/prob13.pddl	document-2-5c75fc	document	2	document11 document12
+document-transfer/prob13.pddl	document-2-6aad57	document	2	document1 document2
+document-transfer/prob13.pddl	document-2-f42fb6	document	2	fuel1 fuel2
+document-transfer/prob13.pddl	document-2-fd97cb	document	2	document15 document19
+document-transfer/prob13.pddl	document-3-5e4f40	document	3	document10 document8 document9
+document-transfer/prob13.pddl	document-4-fcc280	document	4	document3 document4 document5 document6
+document-transfer/prob13.pddl	document-5-c56471	document	5	document13 document14 document16 document17 document18
+document-transfer/prob14.pddl	document-2-1acc2d	document	2	document3 document4
+document-transfer/prob14.pddl	document-2-f42fb6	document	2	fuel1 fuel2
+document-transfer/prob14.pddl	document-3-5e4f40	document	3	document10 document8 document9
+document-transfer/prob14.pddl	document-3-c5aba8	document	3	document12 document13 document16
+document-transfer/prob14.pddl	document-3-fa1e6b	document	3	document20 document21 document23
+document-transfer/prob14.pddl	document-4-55b470	document	4	document1 document2 document5 document6
+document-transfer/prob14.pddl	document-6-7a6aac	document	6	document11 document14 document15 document17 document18 document19
+document-transfer/prob15.pddl	document-2-035d4d	document	2	document8 document9
+document-transfer/prob15.pddl	document-2-03a1a8	document	2	document21 document22
+document-transfer/prob15.pddl	document-2-15738f	document	2	document10 document12
+document-transfer/prob15.pddl	document-2-17680d	document	2	document41 document42
+document-transfer/prob15.pddl	document-2-2f6779	document	2	document14 document15
+document-transfer/prob15.pddl	document-2-6c8a58	document	2	document64 document65
+document-transfer/prob15.pddl	document-2-780a79	document	2	document6 document7
+document-transfer/prob15.pddl	document-2-d0b303	document	2	document29 document30
+document-transfer/prob15.pddl	document-2-f42fb6	document	2	fuel1 fuel2
+document-transfer/prob15.pddl	document-2-fb7396	document	2	document23 document24
+document-transfer/prob15.pddl	document-2-fb830f	document	2	document31 document32
+document-transfer/prob15.pddl	document-3-7a73b0	document	3	document51 document52 document53
+document-transfer/prob15.pddl	document-3-7c0731	document	3	document3 document4 document5
+document-transfer/prob15.pddl	document-3-7ed21f	document	3	document57 document58 document59
+document-transfer/prob15.pddl	document-3-b33f1c	document	3	document18 document19 document20
+document-transfer/prob15.pddl	document-3-b95fa9	document	3	document38 document39 document40
+document-transfer/prob15.pddl	document-3-c6fb61	document	3	document54 document55 document56
+document-transfer/prob15.pddl	document-4-234d25	document	4	document43 document44 document45 document46
+document-transfer/prob15.pddl	document-4-7ac0f8	document	4	document47 document48 document49 document50
+document-transfer/prob15.pddl	document-4-d7992d	document	4	document60 document61 document62 document63
+document-transfer/prob15.pddl	document-4-df2dcf	document	4	document25 document26 document27 document28
+document-transfer/prob15.pddl	document-5-15a99f	document	5	document33 document34 document35 document36 document37
+document-transfer/prob16.pddl	document-2-090292	document	2	document15 document16
+document-transfer/prob16.pddl	document-2-37a294	document	2	document18 document19
+document-transfer/prob16.pddl	document-2-4d47e4	document	2	document37 document38
+document-transfer/prob16.pddl	document-2-659383	document	2	document17 document20
+document-transfer/prob16.pddl	document-2-d0a009	document	2	document13 document14
+document-transfer/prob16.pddl	document-2-d5045c	document	2	document30 document31
+document-transfer/prob16.pddl	document-2-d8d7aa	document	2	document5 document6
+document-transfer/prob16.pddl	document-2-eb96f9	document	2	document58 document59
+document-transfer/prob16.pddl	document-2-f42e17	document	2	document35 document36
+document-transfer/prob16.pddl	document-2-f42fb6	document	2	fuel1 fuel2
+document-transfer/prob16.pddl	document-2-f690ca	document	2	document39 document40
+document-transfer/prob16.pddl	document-2-ff576a	document	2	document48 document49
+document-transfer/prob16.pddl	document-3-130db3	document	3	document41 document42 document43
+document-transfer/prob16.pddl	document-3-34a9dd	document	3	document44 document46 document47
+document-transfer/prob16.pddl	document-3-3ad971	document	3	document32 document33 document34
+document-transfer/prob16.pddl	document-3-7a73b0	document	3	document51 document52 document53
+document-transfer/prob16.pddl	document-4-14257d	document	4	document21 document22 document23 document24
+document-transfer/prob16.pddl	document-4-4b6235	document	4	document54 document55 document56 document57
+document-transfer/prob16.pddl	document-4-825839	document	4	document1 document2 document3 document4
+document-transfer/prob16.pddl	document-4-b53387	document	4	document26 document27 document28 document29
+document-transfer/prob16.pddl	document-5-aa83f0	document	5	document11 document12 document7 document8 document9
+document-transfer/prob17.pddl	document-2-37a294	document	2	document18 document19
+document-transfer/prob17.pddl	document-2-770704	document	2	document4 document5
+document-transfer/prob17.pddl	document-2-b1dfbb	document	2	document10 document9
+document-transfer/prob17.pddl	document-2-b5d367	document	2	document52 document53
+document-transfer/prob17.pddl	document-2-de917b	document	2	document54 document55
+document-transfer/prob17.pddl	document-2-f42fb6	document	2	fuel1 fuel2
+document-transfer/prob17.pddl	document-3-144d2f	document	3	document28 document29 document30
+document-transfer/prob17.pddl	document-3-1d1ac0	document	3	document1 document2 document3
+document-transfer/prob17.pddl	document-3-2a764b	document	3	document6 document7 document8
+document-transfer/prob17.pddl	document-3-2b4564	document	3	document15 document16 document17
+document-transfer/prob17.pddl	document-3-3b1656	document	3	document49 document50 document51
+document-transfer/prob17.pddl	document-3-54344c	document	3	document46 document47 document48
+document-transfer/prob17.pddl	document-3-59e89e	document	3	document39 document40 document41
+document-transfer/prob17.pddl	document-4-14257d	document	4	document21 document22 document23 document24
+document-transfer/prob17.pddl	document-4-34a6d7	document	4	document42 document43 document44 document45
+document-transfer/prob17.pddl	document-4-8b3d84	document	4	document11 document12 document13 document14
+document-transfer/prob17.pddl	document-4-bb5b35	document	4	document35 document36 document37 document38
+document-transfer/prob17.pddl	document-5-ab23ea	document	5	document25 document27 document32 document33 document34
+document-transfer/prob18.pddl	document-2-6a07ed	document	2	document16 document17
+document-transfer/prob18.pddl	document-2-770704	document	2	document4 document5
+document-transfer/prob18.pddl	document-2-84fef4	document	2	document30 document32
+document-transfer/prob18.pddl	document-2-ae10c3	document	2	document29 document31
+document-transfer/prob18.pddl	document-2-f42fb6	document	2	fuel1 fuel2
+document-transfer/prob18.pddl	document-2-fb7396	document	2	document23 document24
+document-transfer/prob18.pddl	document-3-1556e7	document	3	document7 document8 document9
+document-transfer/prob18.pddl	document-3-1d1ac0	document	3	document1 document2 document3
+document-transfer/prob18.pddl	document-3-59fcb3	document	3	document25 document26 document28
+document-transfer/prob18.pddl	document-4-155b06	document	4	document12 document13 document14 document15
+document-transfer/prob18.pddl	document-4-c4060e	document	4	document19 document20 document21 document22
+document-transfer/prob19.pddl	document-2-f42fb6	document	2	fuel1 fuel2
+document-transfer/prob19.pddl	document-3-b0539a	document	3	document14 document16 document17
+document-transfer/prob19.pddl	document-4-e7000e	document	4	document11 document12 document13 document15
+document-transfer/prob19.pddl	document-4-f25b31	document	4	document10 document7 document8 document9
+document-transfer/prob19.pddl	document-5-65b36f	document	5	document1 document2 document3 document4 document5
+document-transfer/prob20.pddl	document-2-24c9cc	document	2	document22 document23
+document-transfer/prob20.pddl	document-2-780a79	document	2	document6 document7
+document-transfer/prob20.pddl	document-2-ea04d8	document	2	document47 document48
+document-transfer/prob20.pddl	document-2-f42fb6	document	2	fuel1 fuel2
+document-transfer/prob20.pddl	document-3-144d2f	document	3	document28 document29 document30
+document-transfer/prob20.pddl	document-3-3b1656	document	3	document49 document50 document51
+document-transfer/prob20.pddl	document-3-8f5169	document	3	document36 document37 document38
+document-transfer/prob20.pddl	document-3-da4b3f	document	3	document18 document20 document21
+document-transfer/prob20.pddl	document-4-bb8d1f	document	4	document24 document25 document26 document27
+document-transfer/prob20.pddl	document-4-ca3164	document	4	document31 document32 document33 document34
+document-transfer/prob20.pddl	document-4-dc9903	document	4	document10 document11 document12 document9
+document-transfer/prob20.pddl	document-5-65b36f	document	5	document1 document2 document3 document4 document5
+document-transfer/prob20.pddl	document-5-a4ce54	document	5	document13 document14 document15 document16 document17
+document-transfer/prob20.pddl	document-6-cf3c13	document	6	document41 document42 document43 document44 document45 document46
+over-nomystery/prob01.pddl	package-2-c6c0d5	package	2	p3 p4
+over-nomystery/prob02.pddl	package-2-b19b21	package	2	p6 p7
+over-nomystery/prob03.pddl	package-2-2e2e60	package	2	p12 p4
+over-nomystery/prob04.pddl	package-2-715ed4	package	2	p17 p5
+over-nomystery/prob05.pddl	package-2-02bed9	package	2	p12 p13
+over-nomystery/prob06.pddl	package-2-c6c0d5	package	2	p3 p4
+over-nomystery/prob07.pddl	package-2-b19b21	package	2	p6 p7
+over-nomystery/prob08.pddl	package-2-2e2e60	package	2	p12 p4
+over-nomystery/prob09.pddl	package-2-715ed4	package	2	p17 p5
+over-nomystery/prob10.pddl	package-2-02bed9	package	2	p12 p13
+over-nomystery/prob11.pddl	package-2-c6c0d5	package	2	p3 p4
+over-nomystery/prob12.pddl	package-2-b19b21	package	2	p6 p7
+over-nomystery/prob13.pddl	package-2-2e2e60	package	2	p12 p4
+over-nomystery/prob14.pddl	package-2-715ed4	package	2	p17 p5
+over-nomystery/prob15.pddl	package-2-02bed9	package	2	p12 p13
+over-nomystery/prob16.pddl	package-2-c6c0d5	package	2	p3 p4
+over-nomystery/prob17.pddl	package-2-b19b21	package	2	p6 p7
+over-nomystery/prob18.pddl	package-2-2e2e60	package	2	p12 p4
+over-nomystery/prob19.pddl	package-2-715ed4	package	2	p17 p5
+over-nomystery/prob20.pddl	package-2-02bed9	package	2	p12 p13
+over-nomystery/prob22.pddl	package-2-e7767a	package	2	p3 p6
+over-nomystery/prob23.pddl	package-2-f90202	package	2	p0 p10
+over-rovers/prob01.pddl	objective-2-a6920f	objective	2	objective0 objective2
+over-rovers/prob02.pddl	objective-2-a6920f	objective	2	objective0 objective2
+over-rovers/prob04.pddl	camera-2-9576a2	camera	2	camera6 camera7
+over-rovers/prob04.pddl	camera-2-f6c1c1	camera	2	camera2 camera3
+over-rovers/prob05.pddl	camera-3-65790d	camera	3	camera0 camera1 camera3
+over-rovers/prob05.pddl	camera-3-99b2c3	camera	3	camera5 camera6 camera8
+over-rovers/prob06.pddl	camera-2-1f5e21	camera	2	camera7 camera9
+over-rovers/prob06.pddl	camera-2-208ad4	camera	2	camera2 camera4
+over-rovers/prob06.pddl	camera-2-77b844	camera	2	camera5 camera6
+over-rovers/prob06.pddl	camera-2-fd02bf	camera	2	camera0 camera1
+over-rovers/prob07.pddl	camera-2-2f45f2	camera	2	camera1 camera2
+over-rovers/prob07.pddl	camera-2-79851b	camera	2	camera3 camera4
+over-rovers/prob07.pddl	camera-2-9a0fbd	camera	2	camera7 camera8
+over-rovers/prob07.pddl	camera-2-af6569	camera	2	camera10 camera9
+over-rovers/prob08.pddl	camera-2-71362e	camera	2	camera2 camera5
+over-rovers/prob08.pddl	camera-2-cb181f	camera	2	camera11 camera8
+over-rovers/prob09.pddl	camera-3-14f22d	camera	3	camera0 camera2 camera4
+over-rovers/prob09.pddl	camera-3-d0ee03	camera	3	camera11 camera7 camera9
+over-rovers/prob10.pddl	camera-2-af6569	camera	2	camera10 camera9
+over-rovers/prob10.pddl	camera-2-cb181f	camera	2	camera11 camera8
+over-rovers/prob10.pddl	camera-2-f6c1c1	camera	2	camera2 camera3
+over-rovers/prob10.pddl	camera-2-fb976b	camera	2	camera1 camera4
+over-rovers/prob11.pddl	camera-2-0dd6d5	camera	2	camera1 camera5
+over-rovers/prob11.pddl	camera-2-1cb3da	camera	2	camera11 camera14
+over-rovers/prob11.pddl	camera-2-b30f16	camera	2	camera13 camera9
+over-rovers/prob11.pddl	camera-2-c92b59	camera	2	camera3 camera6
+over-rovers/prob12.pddl	camera-2-3304ca	camera	2	camera10 camera13
+over-rovers/prob12.pddl	camera-2-4ca4b9	camera	2	camera0 camera4
+over-rovers/prob12.pddl	camera-2-71362e	camera	2	camera2 camera5
+over-rovers/prob12.pddl	camera-2-9bd41a	camera	2	camera12 camera8
+over-rovers/prob12.pddl	camera-2-f0ff10	camera	2	camera14 camera9
+over-rovers/prob12.pddl	camera-2-f2dd97	camera	2	camera1 camera6
+over-rovers/prob13.pddl	camera-2-09bd8c	camera	2	camera12 camera16
+over-rovers/prob13.pddl	camera-2-0e7f5c	camera	2	camera5 camera8
+over-rovers/prob13.pddl	camera-2-208ad4	camera	2	camera2 camera4
+over-rovers/prob13.pddl	camera-2-887919	camera	2	camera11 camera13
+over-rovers/prob13.pddl	camera-2-e6344c	camera	2	camera14 camera17
+over-rovers/prob13.pddl	camera-2-ed6aad	camera	2	camera3 camera7
+over-rovers/prob14.pddl	camera-2-443866	camera	2	camera11 camera17
+over-rovers/prob14.pddl	camera-2-4ab6e3	camera	2	camera2 camera8
+over-rovers/prob14.pddl	camera-2-8bf27a	camera	2	camera10 camera15
+over-rovers/prob14.pddl	camera-2-f2dd97	camera	2	camera1 camera6
+over-rovers/prob14.pddl	camera-4-0d6c1a	camera	4	camera0 camera3 camera5 camera7
+over-rovers/prob14.pddl	camera-4-50ad24	camera	4	camera12 camera14 camera16 camera9
+over-rovers/prob15.pddl	camera-2-f2dd97	camera	2	camera1 camera6
+over-rovers/prob15.pddl	camera-2-f4f499	camera	2	camera11 camera16
+over-rovers/prob15.pddl	camera-3-9220b5	camera	3	camera10 camera12 camera17
+over-rovers/prob15.pddl	camera-3-f8b7a9	camera	3	camera0 camera2 camera7
+over-rovers/prob16.pddl	camera-2-06b97e	camera	2	camera11 camera18
+over-rovers/prob16.pddl	camera-2-3a03b5	camera	2	camera0 camera6
+over-rovers/prob16.pddl	camera-2-932a06	camera	2	camera10 camera16
+over-rovers/prob16.pddl	camera-2-c37b28	camera	2	camera1 camera8
+over-rovers/prob16.pddl	camera-3-402461	camera	3	camera13 camera15 camera17
+over-rovers/prob16.pddl	camera-3-43ebcf	camera	3	camera3 camera5 camera7
+over-rovers/prob17.pddl	camera-2-09bd8c	camera	2	camera12 camera16
+over-rovers/prob17.pddl	camera-2-0dd6d5	camera	2	camera1 camera5
+over-rovers/prob17.pddl	camera-2-1dae46	camera	2	camera0 camera2
+over-rovers/prob17.pddl	camera-2-887919	camera	2	camera11 camera13
+over-rovers/prob17.pddl	camera-2-8dc77b	camera	2	camera14 camera20
+over-rovers/prob17.pddl	camera-2-b770ee	camera	2	camera3 camera9
+over-rovers/prob17.pddl	camera-3-c03c0f	camera	3	camera4 camera6 camera7
+over-rovers/prob17.pddl	camera-3-dc8afc	camera	3	camera15 camera17 camera18
+over-rovers/prob18.pddl	camera-2-3637f0	camera	2	camera15 camera19
+over-rovers/prob18.pddl	camera-2-560b72	camera	2	camera16 camera20
+over-rovers/prob18.pddl	camera-2-b891aa	camera	2	camera5 camera9
+over-rovers/prob18.pddl	camera-2-d0bc34	camera	2	camera4 camera8
+over-rovers/prob18.pddl	camera-3-6b5e29	camera	3	camera11 camera17 camera21
+over-rovers/prob18.pddl	camera-3-81c6ef	camera	3	camera12 camera13 camera18
+over-rovers/prob18.pddl	camera-3-94c5d7	camera	3	camera1 camera2 camera7
+over-rovers/prob18.pddl	camera-3-e42e39	camera	3	camera0 camera10 camera6
+over-rovers/prob19.pddl	camera-2-560b72	camera	2	camera16 camera20
+over-rovers/prob19.pddl	camera-2-b891aa	camera	2	camera5 camera9
+over-rovers/prob19.pddl	camera-2-d0bc34	camera	2	camera4 camera8
+over-rovers/prob19.pddl	camera-2-d292c5	camera	2	camera17 camera21
+over-rovers/prob19.pddl	camera-3-94c5d7	camera	3	camera1 camera2 camera7
+over-rovers/prob19.pddl	camera-3-cb48b9	camera	3	camera13 camera14 camera19
+over-rovers/prob19.pddl	camera-3-e26a51	camera	3	camera12 camera18 camera22
+over-rovers/prob19.pddl	camera-3-e42e39	camera	3	camera0 camera10 camera6
+over-rovers/prob20.pddl	camera-2-560b72	camera	2	camera16 camera20
+over-rovers/prob20.pddl	camera-2-b891aa	camera	2	camera5 camera9
+over-rovers/prob20.pddl	camera-2-d0bc34	camera	2	camera4 camera8
+over-rovers/prob20.pddl	camera-2-d292c5	camera	2	camera17 camera21
+over-rovers/prob20.pddl	camera-3-94c5d7	camera	3	camera1 camera2 camera7
+over-rovers/prob20.pddl	camera-3-cb48b9	camera	3	camera13 camera14 camera19
+over-rovers/prob20.pddl	camera-3-e26a51	camera	3	camera12 camera18 camera22
+over-rovers/prob20.pddl	camera-3-e42e39	camera	3	camera0 camera10 camera6
