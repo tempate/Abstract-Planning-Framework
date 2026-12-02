@@ -21,7 +21,7 @@ MODES = (
 AXIS = (
     r"scale only axis, width=0.8\columnwidth, height=0.5\columnwidth, xmin=1.8, xmax=1150,"
     " xtick={2,10,100,1000}, xticklabels={2,10,100,1000}, minor tick length=0pt,"
-    " xlabel={Size of $K$},"
+    " xlabel={Size of the symmetric class $K$},"
     " axis line style={black!50}, tick style={black!50}, xtick pos=bottom, ytick pos=left,"
     r" tick label style={font=\footnotesize}, label style={font=\footnotesize},"
     r" legend style={font=\footnotesize, draw=none, fill=none, at={(0.5,1.03)}, anchor=south,"
@@ -85,7 +85,7 @@ def coverage(results_files):
         lines.append(rf"\addlegendentry{{{label}}}")
 
     most = max(len(problems) for problems in times.values())
-    options = f"{AXIS}, ymin=0, ymax={most + 3}, ylabel={{Problems proved}}"
+    options = f"{AXIS}, ymin=0, ymax={most + 3}, ylabel={{Problems proved unsolvable}}"
     body = "\n".join(lines)
     return f"\\begin{{tikzpicture}}\n\\begin{{semilogxaxis}}[{options}]\n{body}\n\\end{{semilogxaxis}}\n\\end{{tikzpicture}}"
 
