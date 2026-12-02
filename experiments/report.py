@@ -196,6 +196,16 @@ def solved(row):
     return row["status"] == "success" and row.get("verdict") not in (SOLVABLE, UNKNOWN)
 
 
+def solved_by(results_file, modes):
+    """Per mode, the (domain, problem) pairs it solves."""
+    solved_pairs = {mode: set() for mode in modes}
+    with Path(results_file).open(encoding="utf-8", newline="") as stream:
+        for row in csv.DictReader(stream):
+            if solved(row) and row["mode"] in solved_pairs:
+                solved_pairs[row["mode"]].add((row["domain"], row["problem"]))
+    return solved_pairs
+
+
 def _coverage(problems, modes, labels):
     rows = [("Plans found", _status_counts(problems, modes, "success"))]
     return "Coverage", _outcome_table(problems, modes, rows, labels)

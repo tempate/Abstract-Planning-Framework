@@ -8,12 +8,10 @@ unsolvable at every size.
 """
 
 import argparse
-import csv
 import re
-from collections import defaultdict
 
 from experiments.ipc.unsat.scaled.suite import SIZES
-from experiments.report import solved
+from experiments.report import solved_by
 from experiments.tracks import TRACKS
 from scripts.utils.arguments import find_domain
 
@@ -99,16 +97,6 @@ def _closing(text, start):
     raise ValueError(f"Unbalanced parentheses from position {start}")
 
 
-def proved_by(results_file, modes):
-    """Per mode, the (domain, problem) pairs it proves unsolvable at their own size."""
-    proved = {mode: set() for mode in modes}
-    with results_file.open(encoding="utf-8", newline="") as stream:
-        for row in csv.DictReader(stream):
-            if solved(row) and row["mode"] in proved:
-                proved[row["mode"]].add((row["domain"], row["problem"]))
-    return proved
-
-
 def largest_classes(classes_file):
     """Each problem's largest class as sorted objects, the one the abstraction collapses without a class ID."""
     largest = {}
@@ -150,7 +138,7 @@ def main():
     base_track = TRACKS[track.base_track]
 
     largest = largest_classes(base_track.classes_file)
-    proved = proved_by(base_track.results_file, track.modes)
+    proved = solved_by(base_track.results_file, track.modes)
     # PDDL Symmetries proves some problems unsolvable before it finds a class, which leaves none to grow.
     problems = sorted(set().union(*proved.values()) & largest.keys())
     for domain_name, problem_name in problems:

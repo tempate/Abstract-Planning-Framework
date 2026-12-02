@@ -13,8 +13,7 @@ from pathlib import Path
 
 from experiments.collect import collect, manifest_keys, result_key
 from experiments.grounding import ungroundable
-from experiments.ipc.unsat.scaled.generate import proved_by
-from experiments.report import best_classes
+from experiments.report import best_classes, solved_by
 from experiments.run import (
     ABSTRACTION_PREFIX,
     DEFAULT_TIMEOUT,
@@ -89,7 +88,7 @@ def main():
             best=best,
             best_of=args.best_class_of,
             ungroundable=ungroundable(track_name) if args.groundable else None,
-            proved=proved_by(TRACKS[track.base_track].results_file, modes) if track.base_track else None,
+            proved=solved_by(TRACKS[track.base_track].results_file, modes) if track.base_track else None,
         )
     )
 
