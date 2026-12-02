@@ -38,7 +38,7 @@ MODES = {
 }
 # The group of the tables' FD columns, LAMA-first or LM-cut by track, which rnd-g joins.
 FAST_DOWNWARD = "fd"
-# The IPC per-domain table, a section of rows per benchmark set and a block of columns per track.
+# The IPC per-domain table in appendix.tex, a section of rows per benchmark set and a block of columns per track.
 DOMAIN_TABLE = "tab:ipc-domains"
 # The modes the per-domain table shows, in the order of MODES. Powerlifted does not run on IPC.
 DOMAIN_MODES = {
@@ -57,6 +57,8 @@ def main():
     args = _argument_parser().parse_args()
     paper = Path(args.paper)
     tex = paper.read_text()
+    appendix = paper.with_name("appendix.tex")
+    appendix_tex = appendix.read_text()
 
     totals = {}
     for section, tracks in benchmark_sets(args.revision).items():
@@ -66,7 +68,7 @@ def main():
             tex = update_htg_table(tex, counts)
             continue
 
-        tex, changed = update_table(tex, section, counts)
+        appendix_tex, changed = update_table(appendix_tex, section, counts)
         for kind, track in counts.items():
             totals[section, kind] = _total(track)
         print(f"{section}: {', '.join(changed) or 'no domain row'} changed")
@@ -74,6 +76,7 @@ def main():
         sets = {title: {kind: totals[section, kind] for kind in MODES} for title, section in sections.items()}
         tex = update_summary(tex, label, sets)
     paper.write_text(tex)
+    appendix.write_text(appendix_tex)
 
     for name, body in paper_figures(args.revision).items():
         render_pdf(paper, body, paper.parent / "figures" / f"{name}.pdf")
