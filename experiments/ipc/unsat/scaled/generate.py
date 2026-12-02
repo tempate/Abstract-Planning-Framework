@@ -31,8 +31,11 @@ def scale(problem, obj, copies):
             return atom
         return " ".join([atom] + [mentions.sub(name, atom) for name in names])
 
-    objects_start = problem.index("(:objects")
     init_start = problem.index("(:init")
+    # bag-barman declares every object as a domain constant, so its problems have no objects section.
+    objects_start = problem.find("(:objects")
+    if objects_start == -1:
+        objects_start = init_start
 
     # The object's own entry in the objects section gains the copies right after it.
     # A domain constant has no entry here, and scale_domain declares its copies.
