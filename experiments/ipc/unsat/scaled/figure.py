@@ -10,13 +10,13 @@ from experiments.figure import DEFAULT_PAPER, TIME_LIMIT, UNSOLVED, _render
 from experiments.ipc.unsat.scaled.suite import SIZES
 from experiments.tracks import TRACKS
 
-# Colors from the palette of the paper's scatter plots, where orange means abstract, so the abstract modes differ by mark.
+# Colors from the palette of the paper's scatter plots, where orange and brown mean abstract.
 MODES = (
-    ("ms", "blue", "mark=*", r"M\&S"),
+    ("ms", "olive", "mark=*", r"M\&S"),
     ("abs-ms", "orange", "mark=square*", r"M\&S$^\alpha$"),
-    ("blind", "teal", "mark=pentagon*", "Blind"),
-    ("blind-symmetry-pruning", "green!60!black", "mark=diamond*", "Blind$^+$"),
-    ("abs-blind", "orange", "mark=triangle*", r"Blind$^\alpha$"),
+    ("blind", "violet", "mark=pentagon*", "Blind"),
+    ("blind-symmetry-pruning", "teal", "mark=diamond*", "Blind$^+$"),
+    ("abs-blind", "brown", "mark=triangle*", r"Blind$^\alpha$"),
 )
 AXIS = (
     r"scale only axis, width=0.8\columnwidth, height=0.5\columnwidth, xmin=1.8, xmax=1150,"
@@ -55,7 +55,7 @@ def figure(results_file):
     for mode, color, mark, label in _present(times):
         median = " ".join(f"({size},{statistics.median(v):.2f})" for size, v in _by_size(times[mode]))
 
-        lines.append(rf"\addplot[{color}, very thick, {mark}, mark size=1.4pt] coordinates {{{median}}};")
+        lines.append(rf"\addplot[{color}, thick, {mark}, mark size=1.1pt] coordinates {{{median}}};")
         lines.append(rf"\addlegendentry{{{label}}}")
 
     options = (
@@ -82,7 +82,7 @@ def coverage(results_files):
             f"({size},{sum(sizes[max(size, min(sizes))] < UNSOLVED for sizes in times[mode].values())})"
             for size in SIZES
         )
-        lines.append(rf"\addplot[{color}, very thick, {mark}, mark size=1.4pt] coordinates {{{proved}}};")
+        lines.append(rf"\addplot[{color}, thick, {mark}, mark size=1.1pt] coordinates {{{proved}}};")
         lines.append(rf"\addlegendentry{{{label}}}")
 
     most = max(len(problems) for problems in times.values())
