@@ -12,6 +12,7 @@ from pathlib import Path
 
 from experiments.collect import collect, manifest_keys
 from experiments.grounding import ungroundable
+from experiments.ipc.unsat.scaled.generate import proved_by
 from experiments.report import best_classes
 from experiments.run import (
     ABSTRACTION_PREFIX,
@@ -86,6 +87,7 @@ def main():
             best=best,
             best_of=args.best_class_of,
             ungroundable=ungroundable(track_name) if args.groundable else None,
+            proved=proved_by(TRACKS[track.base_track].results_file, modes) if track.base_track else None,
         )
     )
 
@@ -363,6 +365,7 @@ def _benchmark_tasks(
     best=None,
     best_of=None,
     ungroundable=None,
+    proved=None,
 ):
     """One task per concrete mode and problem, and per abstract mode, problem and class ID.
 
@@ -373,6 +376,7 @@ def _benchmark_tasks(
     best_of looks the best class up under that mode instead of each mode's own,
     and skips the problem where that mode has none.
     Concrete modes skip the problems listed as ungroundable.
+    With the base problems each mode proved, a grown <domain>/size-N problem runs only the modes that proved it.
     """
     if domains is not None:
         unknown = sorted(set(domains) - set(suite))
@@ -392,6 +396,8 @@ def _benchmark_tasks(
 
             domain = find_domain(problem)
             for mode in modes:
+                if proved is not None and (domain_name.rpartition("/")[0], problem.name) not in proved[mode]:
+                    continue
                 if not mode.startswith(ABSTRACTION_PREFIX):
                     if ungroundable is None or (domain_name, problem.name) not in ungroundable:
                         yield mode, domain_name, domain, problem, None

@@ -1,6 +1,6 @@
 # Scaled track
 
-Unsolvable problems whose largest symmetric class grows up to 1000 objects, to see how M&S and M&Sᵅ scale with the class. The base problems are those of `unsat/symmetries` (unsolve-ipc-2016) that both prove unsolvable at their original size. `scaled-blind` does the same for Blind, Blind+ and Blindᵅ, over the problems all three prove.
+Unsolvable problems whose largest symmetric class grows up to 1000 objects, to see how M&S and M&Sᵅ scale with the class. Each mode runs on the problems of `unsat/symmetries` (unsolve-ipc-2016) that it proves unsolvable at their original size, so the modes cover different problems. `scaled-blind` does the same for Blind, Blind+ and Blindᵅ.
 
 ## Example
 
@@ -28,7 +28,7 @@ Collapsing the grown class gives the same abstract task as collapsing the origin
 python -m experiments.scan --track unsat/symmetries --submit   # then --collect
 python -m experiments.submit --track unsat --classes all
 
-# 2. Grow the problems every mode of the track proves unsolvable, from experiments/ipc/unsat/symmetries/{results.csv,classes.txt}
+# 2. Grow the problems some mode of the track proves unsolvable; submit runs each mode on its own, from experiments/ipc/unsat/symmetries/{results.csv,classes.txt}
 python -m experiments.ipc.unsat.scaled.generate
 python -m experiments.submit --track scaled --classes largest
 python -m experiments.ipc.unsat.scaled.generate --track scaled-blind/symmetries

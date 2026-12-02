@@ -310,6 +310,19 @@ class SubmitTests(unittest.TestCase):
         self.assertEqual([task[3].name for task in required], ["p02.pddl"])
         self.assertEqual([task[3].name for task in not_required], ["p01.pddl", "p02.pddl"])
 
+    def test_a_grown_problem_runs_only_the_modes_that_proved_it(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            benchmark = root / "example" / "size-5"
+            benchmark.mkdir(parents=True)
+            (benchmark / "domain.pddl").touch()
+            (benchmark / "p01.pddl").touch()
+
+            proved = {"ms": {("example", "p01.pddl")}, "abs-ms": set()}
+            tasks = _benchmark_tasks(root, ["example/size-5"], None, modes=("abs-ms", "ms"), proved=proved)
+
+            self.assertEqual([task[0] for task in tasks], ["ms"])
+
     def test_a_subset_run_names_its_domains_and_problems(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
