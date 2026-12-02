@@ -24,8 +24,9 @@ AXIS = (
     " xlabel={Size of the symmetric class $K$},"
     " axis line style={black!50}, tick style={black!50}, xtick pos=bottom, ytick pos=left,"
     r" tick label style={font=\footnotesize}, label style={font=\footnotesize},"
-    r" legend style={font=\footnotesize, draw=none, fill=none, at={(0.5,1.03)}, anchor=south,"
-    " /tikz/every even column/.append style={column sep=10pt}}, legend columns=3, legend cell align=left"
+    r" legend style={font=\footnotesize, draw=none, fill=none, at={(0.5,-0.24)}, anchor=north,"
+    " /tikz/every even column/.append style={column sep=4pt}}, legend columns=-1, legend cell align=left,"
+    r" legend image code/.code={\draw[mark repeat=2, mark phase=2] plot coordinates {(0cm,0cm) (0.2cm,0cm) (0.4cm,0cm)};}"
 )
 
 
