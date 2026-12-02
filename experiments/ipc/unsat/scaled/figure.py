@@ -10,16 +10,14 @@ from experiments.figure import DEFAULT_PAPER, TIME_LIMIT, UNSOLVED, _render
 from experiments.ipc.unsat.scaled.suite import SIZES
 from experiments.tracks import TRACKS
 
-# Colors from the palette of the paper's scatter plots, where orange means abstract.
+# Colors from the palette of the paper's scatter plots, where orange means abstract, so the abstract modes differ by mark.
 MODES = (
     ("ms", "blue", "mark=*", r"M\&S"),
     ("abs-ms", "orange", "mark=square*", r"M\&S$^\alpha$"),
-    ("blind", "blue", "mark=*", "Blind"),
+    ("blind", "teal", "mark=pentagon*", "Blind"),
     ("blind-symmetry-pruning", "green!60!black", "mark=diamond*", "Blind$^+$"),
-    ("abs-blind", "orange", "mark=square*", r"Blind$^\alpha$"),
+    ("abs-blind", "orange", "mark=triangle*", r"Blind$^\alpha$"),
 )
-# The coverage plot shows both tracks, and of the blind modes only the strongest concrete one.
-COVERAGE_MODES = ("ms", "abs-ms", "blind-symmetry-pruning")
 AXIS = (
     r"scale only axis, width=0.8\columnwidth, height=0.5\columnwidth, xmin=1.8, xmax=1150,"
     " xtick={2,10,100,1000}, xticklabels={2,10,100,1000}, minor tick length=0pt,"
@@ -77,7 +75,7 @@ def coverage(results_files):
         times |= series(results_file)
 
     lines = []
-    for mode, color, mark, label in _present({mode: times[mode] for mode in COVERAGE_MODES if mode in times}):
+    for mode, color, mark, label in _present(times):
         # A mode proves each of its problems at the problem's own class size, so it counts at the smaller sizes too.
         proved = " ".join(
             f"({size},{sum(sizes[max(size, min(sizes))] < UNSOLVED for sizes in times[mode].values())})"
@@ -86,7 +84,7 @@ def coverage(results_files):
         lines.append(rf"\addplot[{color}, very thick, {mark}, mark size=1.4pt] coordinates {{{proved}}};")
         lines.append(rf"\addlegendentry{{{label}}}")
 
-    most = max(len(times[mode]) for mode in COVERAGE_MODES if mode in times)
+    most = max(len(problems) for problems in times.values())
     options = f"{AXIS}, ymin=0, ymax={most + 3}, ylabel={{Problems proved}}"
     body = "\n".join(lines)
     return f"\\begin{{tikzpicture}}\n\\begin{{semilogxaxis}}[{options}]\n{body}\n\\end{{semilogxaxis}}\n\\end{{tikzpicture}}"

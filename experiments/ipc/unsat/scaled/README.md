@@ -34,7 +34,7 @@ python -m experiments.submit --track scaled --classes largest
 python -m experiments.ipc.unsat.scaled.generate --track scaled-blind/symmetries
 python -m experiments.submit --track scaled-blind --classes largest
 
-# 3. Median time per track, and problems proved by M&S, M&Sᵅ and Blind+, against class size
+# 3. Median time per track, and problems proved by every mode of both tracks, against class size
 python -m experiments.ipc.unsat.scaled.figure --out scaled.png --coverage-out scaled-coverage.png
 python -m experiments.ipc.unsat.scaled.figure --results experiments/ipc/unsat/scaled-blind/results.csv --out scaled-blind.png
 ```
