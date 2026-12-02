@@ -19,6 +19,7 @@ from experiments.submit import (
     _benchmark_tasks,
     _check_worktree_is_built,
     _missing_results,
+    _not_collected,
     _not_submitted,
     _only,
     _set_aside_results_dir,
@@ -206,6 +207,21 @@ class SubmitTests(unittest.TestCase):
 
         self.assertEqual(ids, ["a", "c"])
 
+    def test_skipping_existing_results_leaves_out_the_tasks_the_csv_has(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            benchmark = root / "example"
+            benchmark.mkdir()
+            (benchmark / "domain.pddl").touch()
+            (benchmark / "p01.pddl").touch()
+            results = root / "results.csv"
+            results.write_text("domain,problem,mode,class\nexample,p01.pddl,ms,\n")
+
+            tasks = _benchmark_tasks(root, ["example"], None, modes=("abs-ms", "ms"))
+            modes = [task[0] for task in _not_collected(tasks, results)]
+
+        self.assertEqual(modes, ["abs-ms"])
+
     def test_a_retry_resubmits_only_the_results_a_run_never_returned_with_their_classes(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
@@ -309,6 +325,19 @@ class SubmitTests(unittest.TestCase):
 
         self.assertEqual([task[3].name for task in required], ["p02.pddl"])
         self.assertEqual([task[3].name for task in not_required], ["p01.pddl", "p02.pddl"])
+
+    def test_a_grown_problem_runs_only_the_modes_that_proved_it(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            benchmark = root / "example" / "size-5"
+            benchmark.mkdir(parents=True)
+            (benchmark / "domain.pddl").touch()
+            (benchmark / "p01.pddl").touch()
+
+            proved = {"ms": {("example", "p01.pddl")}, "abs-ms": set()}
+            tasks = _benchmark_tasks(root, ["example/size-5"], None, modes=("abs-ms", "ms"), proved=proved)
+
+            self.assertEqual([task[0] for task in tasks], ["ms"])
 
     def test_a_subset_run_names_its_domains_and_problems(self):
         with tempfile.TemporaryDirectory() as directory:

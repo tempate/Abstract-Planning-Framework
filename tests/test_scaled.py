@@ -44,3 +44,14 @@ class ScaledTests(unittest.TestCase):
         self.assertTrue({"hire-diver-d0-copy1", "hire-diver-d0-copy2"} <= {action.name for action in task.actions})
         initial = {str(fluent) for fluent, value in task.explicit_initial_values.items() if value.is_true()}
         self.assertIn("available(d0-copy2)", initial)
+
+    def test_a_problem_without_an_objects_section_grows_its_constants(self):
+        problem = PROBLEM.replace("(:objects surface - place)", "")
+        with tempfile.TemporaryDirectory() as directory:
+            domain = Path(directory) / "domain.pddl"
+            scaled = Path(directory) / "problem.pddl"
+            domain.write_text(scale_domain(DOMAIN.replace("d0 d1 - diver", "d0 d1 - diver surface - place"), "d0", 1))
+            scaled.write_text(scale(problem, "d0", 1))
+            task = PDDLReader().parse_problem(str(domain), str(scaled))
+
+        self.assertIn("d0-copy1", {item.name for item in task.all_objects})

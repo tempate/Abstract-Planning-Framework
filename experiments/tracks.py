@@ -34,6 +34,8 @@ class Track:
     optimizing_arguments: tuple[str, ...] = ()
     # The script that runs the modes, which plan unless they only decide solvability.
     driver: str = "scripts.planner"
+    # The track whose proofs pick each mode's problems, for a track that grows them.
+    base_track: str | None = None
 
     @property
     def kind(self):
@@ -179,7 +181,7 @@ TRACKS = {
             optimizing_arguments=("--optimize",),
         ),
         # The unsolvable problems of unsolve-ipc-2016, each run once at its own size to
-        # find the ones both modes prove unsolvable, which the scaled track grows.
+        # find the ones each mode proves unsolvable, which the scaled tracks grow for it.
         Track(
             name="unsat/symmetries",
             directory=EXPERIMENTS / "ipc" / "unsat" / "symmetries",
@@ -188,7 +190,7 @@ TRACKS = {
             modes=("abs-ms", "ms", "abs-blind", "blind", "blind-symmetry-pruning"),
             driver="scripts.unsolvability",
         ),
-        # Those problems with their largest class grown, to see how each mode scales with it.
+        # Those problems with their largest class grown, to see how each mode scales on the ones it proves.
         Track(
             name="scaled/symmetries",
             directory=EXPERIMENTS / "ipc" / "unsat" / "scaled",
@@ -196,8 +198,9 @@ TRACKS = {
             benchmarks_dir=scaled.BENCHMARKS_DIR,
             modes=("abs-ms", "ms"),
             driver="scripts.unsolvability",
+            base_track="unsat/symmetries",
         ),
-        # The problems every blind mode proves, grown the same way, for the blind modes.
+        # The same for the blind modes.
         Track(
             name="scaled-blind/symmetries",
             directory=EXPERIMENTS / "ipc" / "unsat" / "scaled-blind",
@@ -205,6 +208,7 @@ TRACKS = {
             benchmarks_dir=scaled.BLIND_BENCHMARKS_DIR,
             modes=("abs-blind", "blind", "blind-symmetry-pruning"),
             driver="scripts.unsolvability",
+            base_track="unsat/symmetries",
         ),
     )
 }

@@ -1,6 +1,7 @@
 """Submit the complete benchmark suite to Slurm through CopperBench."""
 
 import argparse
+import csv
 import json
 import os
 import shlex
@@ -10,9 +11,9 @@ import tempfile
 from datetime import datetime
 from pathlib import Path
 
-from experiments.collect import collect, manifest_keys
+from experiments.collect import collect, manifest_keys, result_key
 from experiments.grounding import ungroundable
-from experiments.report import best_classes
+from experiments.report import best_classes, solved_by
 from experiments.run import (
     ABSTRACTION_PREFIX,
     DEFAULT_TIMEOUT,
@@ -51,6 +52,7 @@ def main():
             ("--problems", args.problems),
             ("--best-class-of", args.best_class_of),
             ("--classes all", args.classes == "all"),
+            ("--skip-existing", args.skip_existing),
         )
         if value
     ]
@@ -86,6 +88,7 @@ def main():
             best=best,
             best_of=args.best_class_of,
             ungroundable=ungroundable(track_name) if args.groundable else None,
+            proved=solved_by(TRACKS[track.base_track].results_file, modes) if track.base_track else None,
         )
     )
 
@@ -93,6 +96,8 @@ def main():
         tasks = _only(tasks, missing)
     if args.skip_manifests:
         tasks = _not_submitted(tasks, args.skip_manifests)
+    if args.skip_existing:
+        tasks = _not_collected(tasks, track.results_file)
 
     _check_worktree_is_built()
     if not tasks:
@@ -153,6 +158,14 @@ def _not_submitted(tasks, manifests):
         submitted |= manifest_keys(Path(manifest))
 
     return [task for task in tasks if _task_key(task) not in submitted]
+
+
+def _not_collected(tasks, results_file):
+    """The tasks the track's results.csv has no row for."""
+    with Path(results_file).open(encoding="utf-8", newline="") as stream:
+        collected = {result_key(row) for row in csv.DictReader(stream)}
+
+    return [task for task in tasks if _task_key(task) not in collected]
 
 
 def _track_name(args, parser):
@@ -263,6 +276,11 @@ def _argument_parser():
         help="Leave out every mode, problem and class these earlier runs' manifests list",
     )
     parser.add_argument(
+        "--skip-existing",
+        action="store_true",
+        help="Leave out every mode, problem and class the track's results.csv already has a row for",
+    )
+    parser.add_argument(
         "--retry-missing",
         type=Path,
         help="Resubmit only the results this earlier run's directory expected and never got, on its own track",
@@ -363,6 +381,7 @@ def _benchmark_tasks(
     best=None,
     best_of=None,
     ungroundable=None,
+    proved=None,
 ):
     """One task per concrete mode and problem, and per abstract mode, problem and class ID.
 
@@ -373,6 +392,7 @@ def _benchmark_tasks(
     best_of looks the best class up under that mode instead of each mode's own,
     and skips the problem where that mode has none.
     Concrete modes skip the problems listed as ungroundable.
+    With the base problems each mode proved, a grown <domain>/size-N problem runs only the modes that proved it.
     """
     if domains is not None:
         unknown = sorted(set(domains) - set(suite))
@@ -392,6 +412,8 @@ def _benchmark_tasks(
 
             domain = find_domain(problem)
             for mode in modes:
+                if proved is not None and (domain_name.rpartition("/")[0], problem.name) not in proved[mode]:
+                    continue
                 if not mode.startswith(ABSTRACTION_PREFIX):
                     if ungroundable is None or (domain_name, problem.name) not in ungroundable:
                         yield mode, domain_name, domain, problem, None
