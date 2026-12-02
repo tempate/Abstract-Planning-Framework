@@ -7,14 +7,16 @@ import statistics
 from pathlib import Path
 
 from experiments.figure import DEFAULT_PAPER, TIME_LIMIT, UNSOLVED, _render
+from experiments.ipc.unsat.scaled.suite import SIZES
 from experiments.tracks import TRACKS
 
 MODES = (
     ("ms", "conc", "mark=*", r"M\&S"),
     ("abs-ms", "abst", "mark=square*", r"M\&S$^\alpha$"),
-    ("blind", "conc", "mark=*", "Blind"),
-    ("blind-symmetry-pruning", "ext0", "mark=diamond*", "Blind$^+$"),
-    ("abs-blind", "abst", "mark=square*", r"Blind$^\alpha$"),
+    # Dashed, to tell the blind modes from the M&S ones in the coverage plot that shows both.
+    ("blind", "conc", "mark=*, dashed, mark options=solid", "Blind"),
+    ("blind-symmetry-pruning", "ext0", "mark=diamond*, dashed, mark options=solid", "Blind$^+$"),
+    ("abs-blind", "abst", "mark=square*, dashed, mark options=solid", r"Blind$^\alpha$"),
 )
 AXIS = (
     r"scale only axis, width=0.8\columnwidth, height=0.5\columnwidth, xmin=1.8, xmax=1150,"
@@ -66,32 +68,35 @@ def figure(results_file):
     )
 
 
-def coverage(results_file):
-    """The share of the problems at each class size that each mode proves unsolvable."""
-    times = series(results_file)
+def coverage(results_files):
+    """The number of problems each mode of the tracks proves unsolvable at each class size."""
+    times = {}
+    for results_file in results_files:
+        times |= series(results_file)
 
     lines = []
     for mode, color, mark, label in _present(times):
-        share = " ".join(
-            f"({size},{100 * sum(seconds < UNSOLVED for seconds in v) / len(v):.1f})"
-            for size, v in _by_size(times[mode])
+        # A mode proves each of its problems at the problem's own class size, so it counts at the smaller sizes too.
+        proved = " ".join(
+            f"({size},{sum(sizes[max(size, min(sizes))] < UNSOLVED for sizes in times[mode].values())})"
+            for size in SIZES
         )
-        lines.append(rf"\addplot[{color}, very thick, {mark}, mark size=1.4pt] coordinates {{{share}}};")
+        lines.append(rf"\addplot[{color}, very thick, {mark}, mark size=1.4pt] coordinates {{{proved}}};")
         lines.append(rf"\addlegendentry{{{label}}}")
 
-    options = f"{AXIS}, ymin=0, ymax=105, ytick={{0,25,50,75,100}}, ylabel={{Problems proved (\\%)}}"
+    most = max(len(problems) for problems in times.values())
+    options = f"{AXIS}, ymin=0, ymax={most + 3}, ylabel={{Problems proved}}"
     body = "\n".join(lines)
     return f"\\begin{{tikzpicture}}\n\\begin{{semilogxaxis}}[{options}]\n{body}\n\\end{{semilogxaxis}}\n\\end{{tikzpicture}}"
 
 
 def _present(times):
-    # A track runs either the M&S or the blind modes.
     return [entry for entry in MODES if entry[0] in times]
 
 
 def _by_size(times):
     # Problems start at their own class size, so some sizes hold only a few of them,
-    # and both plots skip the sizes that hold fewer than half.
+    # and the time plot skips the sizes that hold fewer than half.
     by_size = collections.defaultdict(list)
     for sizes in times.values():
         for size, seconds in sizes.items():
@@ -105,6 +110,13 @@ def main():
     parser.add_argument("--results", default=TRACKS["scaled/symmetries"].results_file, type=Path)
     parser.add_argument("--paper", default=DEFAULT_PAPER, help="The paper's main.tex, whose preamble the figure uses")
     parser.add_argument("--out", default="scaled.png", help="PNG file to write the time plot to")
+    parser.add_argument(
+        "--coverage-results",
+        nargs="+",
+        default=[TRACKS["scaled/symmetries"].results_file, TRACKS["scaled-blind/symmetries"].results_file],
+        type=Path,
+        help="Results of every track the coverage plot shows",
+    )
     parser.add_argument("--coverage-out", default="scaled-coverage.png", help="PNG file to write the coverage plot to")
     parser.add_argument("--tex", type=Path, help="Also write the plot as TikZ, for the paper's figure")
     args = parser.parse_args()
@@ -114,7 +126,7 @@ def main():
         args.tex.write_text(plot + "\n")
 
     # The renderer sets two panels side by side, and each figure has one, a column wide like the paper's.
-    for panel, out in ((plot, args.out), (coverage(args.results), args.coverage_out)):
+    for panel, out in ((plot, args.out), (coverage(args.coverage_results), args.coverage_out)):
         _render(args.paper, [r"\begin{minipage}{\columnwidth}\centering " + panel + r"\end{minipage}", ""], Path(out))
         print(f"Wrote {out}")
 
