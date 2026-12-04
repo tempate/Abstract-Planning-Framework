@@ -392,7 +392,7 @@ def _benchmark_tasks(
     best_of looks the best class up under that mode instead of each mode's own,
     and skips the problem where that mode has none.
     Concrete modes skip the problems listed as ungroundable.
-    With the base problems each mode proved, a grown <domain>/size-N problem runs only the modes that proved it.
+    With the base problems each mode proved, a grown <domain>/times-N problem runs only the modes that proved it.
     """
     if domains is not None:
         unknown = sorted(set(domains) - set(suite))
