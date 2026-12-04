@@ -85,8 +85,8 @@ DOMAIN_COLORS = {
 }
 # The IPC figure colors each problem by the source its track abstracts. Neither is orange, which means abstract.
 IPC_SOURCE_COLORS = {"symmetries": "teal", "resources": "purple"}
-# Resources take circles, so the two sources differ in shape as well as color.
-IPC_SOURCE_MARKS = {"symmetries": "x", "resources": "o"}
+# Resources take circles, smaller than the crosses so they weigh the same, and the sources differ in shape too.
+IPC_SOURCE_MARKS = {"symmetries": ("x", 1.4), "resources": ("o", 1.0)}
 # HTG names a domain by the collection it comes from; the paper by the domain.
 HTG_DOMAINS = {
     "blocksworld-large-simple": "blocksworld",
@@ -227,7 +227,7 @@ def _ipc_runtime_figure(sources):
     marks = {SOURCES[source]: mark for source, mark in IPC_SOURCE_MARKS.items()}
     plot_table = _plot_rows(tracks, source_name, colors, marks)
 
-    entries = [_legend_entry(color, name, marks[name]) for name, color in colors.items()]
+    entries = [_legend_entry(color, name, marks[name][0]) for name, color in colors.items()]
     return _with_legend_below(plot_table, entries, len(entries))
 
 
@@ -280,7 +280,7 @@ def _legend_entry(color, domain, mark="x"):
 
 def _domain_runtime_plot(problems, solver, abstraction, label, domain_of, colors, marks, ylabel, bottom, track):
     """One planner's runtime per problem against an abstraction's, a cross per problem in the color of its domain or
-    source, or the mark marks gives it. A plot given a y label numbers its y axis, one at the bottom the x axis, and one given a track names it on
+    source, or the mark and size marks gives it. A plot given a y label numbers its y axis, one at the bottom the x axis, and one given a track names it on
     its right."""
     by_domain = defaultdict(list)
     for problem in problems:
@@ -291,7 +291,8 @@ def _domain_runtime_plot(problems, solver, abstraction, label, domain_of, colors
         points = scatter(group, solver, abstraction)
         # A domain neither mode solves anything in has no point to draw.
         if points:
-            style = f"only marks, mark={marks.get(domain, 'x')}, mark size=1.4pt, color={colors[domain]}"
+            mark, size = marks.get(domain, ("x", 1.4))
+            style = f"only marks, mark={mark}, mark size={size}pt, color={colors[domain]}"
             lines.append(rf"\addplot[{style}] coordinates {{{points}}};")
 
     # The paper's footnote size for the numbers and a size above it for the labels.
