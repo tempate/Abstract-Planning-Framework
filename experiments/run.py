@@ -34,6 +34,8 @@ MODES = (
     "lmcut",
     "abs-powerlifted",
     "powerlifted",
+    "abs-lisat",
+    "lisat",
     "lmcut-symmetry-pruning",
     "abs-lmcut-symmetry-pruning",
     "rnd-g",
@@ -44,7 +46,7 @@ MODES = (
     "blind-symmetry-pruning",
 )
 ABSTRACTION_PREFIX = "abs-"
-OPTIMIZING_MODES = ("asp", "abs-asp", "abs-powerlifted", "powerlifted", "rnd-g")
+OPTIMIZING_MODES = ("asp", "abs-asp", "abs-powerlifted", "powerlifted", "abs-lisat", "lisat", "rnd-g")
 
 
 def main():

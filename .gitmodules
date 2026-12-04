@@ -25,3 +25,9 @@
 	path = lib/structural-symmetries
 	url = https://github.com/silvansievers/structural-symmetries-pruning.git
 	branch = structural-symmetries-pruning
+[submodule "lib/lisat"]
+	path = lib/lisat
+	url = https://github.com/LiSAT-Planning/LiSAT.git
+[submodule "lib/kissat"]
+	path = lib/kissat
+	url = https://github.com/arminbiere/kissat.git

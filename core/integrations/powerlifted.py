@@ -61,10 +61,10 @@ def find_plan(base_dir, domain_path, problem_path, search):
     elif completed.returncode != _SUCCESS:
         raise tool_failure("Powerlifted", completed, _OUT_OF_MEMORY)
 
-    return _read_plan(plan_path)
+    return read_plan(plan_path)
 
 
-def _read_plan(plan_path):
+def read_plan(plan_path):
     """Read a plan file, whose lines read `1: (pick ball1 rooma left ) ;[created objects: ]`."""
     with open(plan_path, encoding="utf-8") as plan_file:
         plan = []

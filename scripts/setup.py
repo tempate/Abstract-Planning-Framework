@@ -28,6 +28,10 @@ NUMERIC_DOWNWARD = ROOT / "lib" / "numeric-fast-downward"
 NUMERIC_DOWNWARD_PATCH = ROOT / "lib" / "numeric-fast-downward.patch"
 NUMERIC_DOWNWARD_BUILD = NUMERIC_DOWNWARD / "builds" / "release64"
 POWERLIFTED_SEARCH = ROOT / "lib" / "powerlifted" / "builds" / "release" / "search" / "search"
+LISAT = ROOT / "lib" / "lisat"
+LISAT_PATCH = ROOT / "lib" / "lisat.patch"
+LISAT_SEARCH = LISAT / "builds" / "release" / "search" / "search"
+KISSAT = ROOT / "lib" / "kissat"
 STRUCTURAL_SYMMETRIES_BUILD = ROOT / "lib" / "structural-symmetries" / "builds" / "release"
 # Adds pruning of symmetric states (DKS) to lazy search, which lama-first uses.
 STRUCTURAL_SYMMETRIES_PATCH = ROOT / "lib" / "structural-symmetries.patch"
@@ -59,6 +63,7 @@ ARTIFACTS = {
     "plasp binary": PLASP_BIN,
     "numeric Fast Downward release64 build": NUMERIC_DOWNWARD_BUILD,
     "Powerlifted release build": POWERLIFTED_SEARCH,
+    "LiSAT release build": LISAT_SEARCH,
     "cpddl binary": CPDDL_BIN,
     "MS-unsat search": MS_UNSAT_SEARCH,
 }
@@ -70,6 +75,7 @@ def main():
     _build_fast_downward()
     _build_numeric_fast_downward()
     _build_powerlifted()
+    _build_lisat()
     _build_structural_symmetries()
     _install_plasp()
     _build_cpddl()
@@ -125,6 +131,23 @@ def _build_powerlifted():
     # GCC 16 reports a spurious overflow in it that Powerlifted's -Werror makes fatal.
     flags = {**os.environ, "CXXFLAGS": "-std=c++17 -Wno-error=stringop-overflow"}
     _run([sys.executable, "build.py"], cwd=ROOT / "lib" / "powerlifted", env=flags)
+
+
+def _build_lisat():
+    """Build LiSAT linked against kissat, with the patch that lets current compilers build it."""
+    print("== LiSAT")
+    if LISAT_SEARCH.exists():
+        print(f"already built at {LISAT_SEARCH}")
+        return
+
+    if not (KISSAT / "build" / "libkissat.a").exists():
+        _run(["./configure"], cwd=KISSAT)
+        _run(["make", "-C", "build", "libkissat.a"], cwd=KISSAT)
+
+    patch_is_applied = subprocess.run(["git", "apply", "--reverse", "--check", str(LISAT_PATCH)], cwd=LISAT)
+    if patch_is_applied.returncode != 0:
+        _run(["git", "apply", str(LISAT_PATCH)], cwd=LISAT)
+    _run([sys.executable, "build.py", "--sat", str(KISSAT / "build")], cwd=LISAT)
 
 
 def _build_structural_symmetries():

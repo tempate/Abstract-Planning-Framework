@@ -24,6 +24,8 @@ DURATION_LABELS = {
     "abstract_fd_search": "Abstract Fast Downward search",
     "powerlifted_search": "Powerlifted search",
     "abstract_powerlifted_search": "Abstract Powerlifted search",
+    "lisat_search": "LiSAT search",
+    "abstract_lisat_search": "Abstract LiSAT search",
     "partial_fd": "Partial Fast Downward",
     "partial_asp": "Partial SAS-to-ASP",
     "partial_one_shot": "Partial one-shot solving",

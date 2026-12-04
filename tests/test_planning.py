@@ -16,6 +16,7 @@ from core.planners import fd
 from core.planners.asp import Asp
 from core.pipeline.solve import solve
 from core.planners.homomorphism import Homomorphism
+from core.planners.lisat import Lisat
 from core.planners.powerlifted import Powerlifted
 from core.utilities.config import AbstractPlanningConfig, PlanningConfig
 from core.utilities.plan import one_action_per_step
@@ -63,6 +64,21 @@ class BaselinePlanningOrchestrationTests(unittest.TestCase):
             [(action.name, action.args) for action in result["plan"]],
             [("pick", ("ball1", "rooma", "left")), ("move", ("rooma", "roomb"))],
         )
+
+    def test_lisat_tries_longer_plans_when_none_fits_a_length(self):
+        # Only lengths of 25 or more fit the plan, so the portfolio must move past 10.
+        def search(command, cwd, **_kwargs):
+            fits = int(command[command.index("-l") + 1]) >= 25
+            if fits:
+                Path(cwd, "sas_plan").write_text("1: (move rooma roomb )\n")
+            process = SimpleNamespace(pid=None, returncode=0 if fits else 12)
+            process.communicate = lambda timeout=None: ("", "")
+            return process
+
+        with patch("core.integrations.lisat.subprocess.Popen", side_effect=search):
+            result = Lisat(PlanningConfig("domain.pddl", "problem.pddl")).solve()
+
+        self.assertEqual([(action.name, action.args) for action in result["plan"]], [("move", ("rooma", "roomb"))])
 
     def test_a_cpddl_plan_reads_as_the_actions_it_lists(self):
         def search(command, **_kwargs):

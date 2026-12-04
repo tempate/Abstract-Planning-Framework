@@ -88,6 +88,13 @@ def _argument_parser():
         formatter_class=argparse.ArgumentDefaultsHelpFormatter,
     )
     modes.add_parser(
+        "lisat",
+        parents=[shared, optimize],
+        help="Solve the task without grounding it, with LiSAT's SAT encoding over a portfolio of plan lengths, "
+        "or every length in turn to optimize",
+        formatter_class=argparse.ArgumentDefaultsHelpFormatter,
+    )
+    modes.add_parser(
         "lmcut-symmetry-pruning",
         parents=[shared],
         help="Solve the task optimally with A* and LM-cut, pruning symmetric states by orbit space search",
@@ -135,6 +142,12 @@ def _argument_parser():
         "abs-powerlifted",
         parents=[shared, abstract, optimize],
         help="Find an abstract plan with Powerlifted, without grounding the abstract task, then refine it with ASP",
+        formatter_class=argparse.ArgumentDefaultsHelpFormatter,
+    )
+    modes.add_parser(
+        "abs-lisat",
+        parents=[shared, abstract, optimize],
+        help="Find an abstract plan with LiSAT, without grounding the abstract task, then refine it with ASP",
         formatter_class=argparse.ArgumentDefaultsHelpFormatter,
     )
     return parser

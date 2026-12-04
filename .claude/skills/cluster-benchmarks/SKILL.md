@@ -84,6 +84,7 @@ and names what is missing, rather than queueing jobs that all die the same way:
 | `lib/downward/builds/release` | exit code 36, `Could not find build 'release'` |
 | `lib/plasp/bin/plasp` | `plasp binary not found`, before any solving |
 | `lib/powerlifted/builds/release/search/search` | submitting refuses, since setup lists it, though only the powerlifted modes run it |
+| `lib/lisat/builds/release/search/search` | the same, for the lisat modes |
 | `lib/numeric-fast-downward/builds/release64` | `numeric-fast-downward binary not found`, on every resources-track job |
 | `lib/downward-partial-grounding` | refinement grounds the whole task, which no row records |
 | `lib/structural-symmetries/builds/release` | every `lmcut-symmetry-pruning` and `lama-symmetry-pruning` job fails before its search; a build without the current `lib/structural-symmetries.patch` fails every `lama-symmetry-pruning` job with a usage error |
@@ -128,7 +129,7 @@ python -m experiments.submit --track sat --abstraction-source symmetries
 |---|---|---|
 | `sat` | `asp`, `abs-asp`, `lama`, `abs-lama`, `lama-symmetry-pruning`, `rnd-g` | `lama`, Fast Downward's lama-first, `lama-symmetry-pruning`, the same pruning states symmetric to one already seen (DKS), and `rnd-g`, the lifted planner of Horčík et al. in cpddl with GBFS and h^FF |
 | `opt` | `asp`, `abs-asp`, `lmcut`, `abs-lmcut`, `lmcut-symmetry-pruning`, `rnd-g` | `lmcut`, A* with LM-cut, `lmcut-symmetry-pruning`, the same with orbit space search, and `rnd-g` with A* and LM-cut on unit costs |
-| `sat-htg`, `opt-htg` | the sat or opt modes, plus `powerlifted`, `abs-powerlifted` | as sat or opt; Powerlifted runs alternating BFWS, or A* with h^max on opt |
+| `sat-htg`, `opt-htg` | the sat or opt modes, plus `powerlifted`, `abs-powerlifted`, `lisat`, `abs-lisat` | as sat or opt; Powerlifted runs alternating BFWS, or A* with h^max on opt; LiSAT runs its length portfolio, or every length on opt |
 
 `--abstraction-source resources` collapses resources instead of symmetric objects.
 `--track sat-htg` and `--track opt-htg` run the hard-to-ground benchmarks, with

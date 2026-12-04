@@ -19,6 +19,7 @@ SOLVER_LABELS = {
     "lama-symmetry-pruning": "LAMA+",
     "lmcut": "LMcut",
     "powerlifted": "Powerlifted",
+    "lisat": "LiSAT",
     "lmcut-symmetry-pruning": "LMcut+",
     "rnd-g": "rnd-g",
     "ms": "M&S",
@@ -44,6 +45,7 @@ DIED_AFTER = {
     "abstract_solving": "Translating the task",
     "abstract_fd_search": "Translating the task",
     "abstract_powerlifted_search": "Translating the task",
+    "abstract_lisat_search": "Translating the task",
     "partial_fd": "Translating the task to ASP",
     "partial_asp": "Guided concrete search",
     # The partial one-shot failed, so the whole task is grounded next.
@@ -318,8 +320,8 @@ def _timeout_phases(problems, abstractions, labels):
         for row in timeouts:
             completed = row["last_completed_phase"]
             phase = DIED_AFTER.get(completed, completed)
-            # Powerlifted translates and searches the abstract task in one step, which it measures as its search.
-            if mode == "abs-powerlifted" and completed == "abstract_pddl_writing":
+            # Powerlifted and LiSAT translate and search the abstract task in one step, which they measure as their search.
+            if mode in ("abs-powerlifted", "abs-lisat") and completed == "abstract_pddl_writing":
                 phase = "Abstract search"
 
             # The extended search is no longer a phase of its own. A guided search that
