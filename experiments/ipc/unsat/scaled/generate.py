@@ -4,13 +4,13 @@ Each copy gets every initial-state and goal atom of the object it copies, and a
 copy of every domain action that names it, so it is interchangeable with that
 object. Collapsing the grown class then gives the same abstract task as
 collapsing the original one, so a problem M&S-alpha proves unsolvable stays
-unsolvable at every size.
+unsolvable at every factor.
 """
 
 import argparse
 import re
 
-from experiments.ipc.unsat.scaled.suite import SIZES
+from experiments.ipc.unsat.scaled.suite import FACTORS
 from experiments.report import solved_by
 from experiments.tracks import TRACKS
 from scripts.utils.arguments import find_domain
@@ -113,18 +113,18 @@ def largest_classes(classes_file):
 
 
 def generate(base_track, domain_name, problem_name, objects, benchmarks_dir):
-    """Write the problem at its own class size and at every larger size of SIZES."""
+    """Write the problem with its class grown to every factor of FACTORS times its own size."""
     problem = base_track.benchmarks_dir / domain_name / problem_name
     domain = find_domain(problem)
     base = problem.read_text()
     base_domain = domain.read_text()
 
     class_size = len(objects)
-    for size in [class_size] + [size for size in SIZES if size > class_size]:
-        directory = benchmarks_dir / domain_name / f"size-{size}"
+    for factor in FACTORS:
+        directory = benchmarks_dir / domain_name / f"times-{factor}"
         directory.mkdir(parents=True, exist_ok=True)
 
-        copies = size - class_size
+        copies = (factor - 1) * class_size
         (directory / domain.name).write_text(scale_domain(base_domain, objects[0], copies))
         (directory / problem.name).write_text(scale(base, objects[0], copies))
 

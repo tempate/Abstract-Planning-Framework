@@ -1,4 +1,4 @@
-"""Draw the scaled track's median time and coverage against class size, over every problem, for the paper and as a PNG."""
+"""Draw the scaled track's median time and coverage against how many times its class grew, over every problem, for the paper and as a PNG."""
 
 import argparse
 import collections
@@ -7,7 +7,7 @@ import statistics
 from pathlib import Path
 
 from experiments.figure import DEFAULT_PAPER, TIME_LIMIT, UNSOLVED, _render
-from experiments.ipc.unsat.scaled.suite import SIZES
+from experiments.ipc.unsat.scaled.suite import FACTORS
 from experiments.tracks import TRACKS
 
 # Colors from the palette of the paper's scatter plots, where orange and brown mean abstract.
@@ -19,9 +19,9 @@ MODES = (
     ("abs-blind", "brown", "mark=triangle*", r"Blind$^\alpha$"),
 )
 AXIS = (
-    r"scale only axis, width=0.8\columnwidth, height=0.5\columnwidth, xmin=1.8, xmax=1150,"
-    " xtick={2,10,100,1000}, xticklabels={2,10,100,1000}, minor tick length=0pt,"
-    " xlabel={Size of the symmetric class $K$},"
+    r"scale only axis, width=0.8\columnwidth, height=0.5\columnwidth, xmin=0.9, xmax=115,"
+    r" xtick={1,10,100}, xticklabels={1$\times$,10$\times$,100$\times$}, minor tick length=0pt,"
+    " xlabel={Size of the symmetric class $K$, relative to the original},"
     " axis line style={black!50}, tick style={black!50}, xtick pos=bottom, ytick pos=left,"
     r" tick label style={font=\footnotesize}, label style={font=\footnotesize},"
     r" legend style={font=\footnotesize, draw=none, fill=none, at={(0.5,-0.24)}, anchor=north,"
@@ -31,15 +31,15 @@ AXIS = (
 
 
 def series(results_file):
-    """Per mode, each base problem's time at each class size, with a failure at UNSOLVED."""
+    """Per mode, each base problem's time at each growth factor, with a failure at UNSOLVED."""
     times = collections.defaultdict(lambda: collections.defaultdict(dict))
 
     with Path(results_file).open(encoding="utf-8", newline="") as stream:
         for row in csv.DictReader(stream):
-            domain, _, size = row["domain"].rpartition("/")
+            domain, _, factor = row["domain"].rpartition("/")
             proved = row["status"] == "success" and row["verdict"] == "unsolvable"
             seconds = float(row["wall_time_seconds"]) if proved else UNSOLVED
-            times[row["mode"]][(domain, row["problem"])][int(size.removeprefix("size-"))] = seconds
+            times[row["mode"]][(domain, row["problem"])][int(factor.removeprefix("times-"))] = seconds
 
     return times
 
@@ -48,12 +48,12 @@ def figure(results_file):
     times = series(results_file)
 
     lines = [
-        rf"\addplot[black!35, dashed, no marks, forget plot] coordinates {{(1.8,{TIME_LIMIT}) (1150,{TIME_LIMIT})}};",
-        rf"\node[font=\scriptsize, text=black!50, anchor=south east] at (axis cs:1150,{TIME_LIMIT}) {{time limit}};",
+        rf"\addplot[black!35, dashed, no marks, forget plot] coordinates {{(0.9,{TIME_LIMIT}) (115,{TIME_LIMIT})}};",
+        rf"\node[font=\scriptsize, text=black!50, anchor=south east] at (axis cs:115,{TIME_LIMIT}) {{time limit}};",
     ]
 
     for mode, color, mark, label in _present(times):
-        median = " ".join(f"({size},{statistics.median(v):.2f})" for size, v in _by_size(times[mode]))
+        median = " ".join(f"({factor},{statistics.median(v):.2f})" for factor, v in _by_factor(times[mode]))
 
         lines.append(rf"\addplot[{color}, thick, {mark}, mark size=1.1pt] coordinates {{{median}}};")
         lines.append(rf"\addlegendentry{{{label}}}")
@@ -70,17 +70,15 @@ def figure(results_file):
 
 
 def coverage(results_files):
-    """The number of problems each mode of the tracks proves unsolvable at each class size."""
+    """The number of problems each mode of the tracks proves unsolvable at each growth factor."""
     times = {}
     for results_file in results_files:
         times |= series(results_file)
 
     lines = []
     for mode, color, mark, label in _present(times):
-        # A mode proves each of its problems at the problem's own class size, so it counts at the smaller sizes too.
         proved = " ".join(
-            f"({size},{sum(sizes[max(size, min(sizes))] < UNSOLVED for sizes in times[mode].values())})"
-            for size in SIZES
+            f"({factor},{sum(factors[factor] < UNSOLVED for factors in times[mode].values())})" for factor in FACTORS
         )
         lines.append(rf"\addplot[{color}, thick, {mark}, mark size=1.1pt] coordinates {{{proved}}};")
         lines.append(rf"\addlegendentry{{{label}}}")
@@ -95,15 +93,13 @@ def _present(times):
     return [entry for entry in MODES if entry[0] in times]
 
 
-def _by_size(times):
-    # Problems start at their own class size, so some sizes hold only a few of them,
-    # and the time plot skips the sizes that hold fewer than half.
-    by_size = collections.defaultdict(list)
-    for sizes in times.values():
-        for size, seconds in sizes.items():
-            by_size[size].append(seconds)
+def _by_factor(times):
+    by_factor = collections.defaultdict(list)
+    for factors in times.values():
+        for factor, seconds in factors.items():
+            by_factor[factor].append(seconds)
 
-    return [(size, v) for size, v in sorted(by_size.items()) if len(v) >= len(times) / 2]
+    return sorted(by_factor.items())
 
 
 def main():
