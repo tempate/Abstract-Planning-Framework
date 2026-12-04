@@ -85,6 +85,8 @@ DOMAIN_COLORS = {
 }
 # The IPC figure colors each problem by the source its track abstracts. Neither is orange, which means abstract.
 IPC_SOURCE_COLORS = {"symmetries": "teal", "resources": "purple"}
+# Resources take circles, smaller than the crosses so they weigh the same, and the sources differ in shape too.
+IPC_SOURCE_MARKS = {"symmetries": ("x", 1.4), "resources": ("o", 1.0)}
 # HTG names a domain by the collection it comes from; the paper by the domain.
 HTG_DOMAINS = {
     "blocksworld-large-simple": "blocksworld",
@@ -222,13 +224,14 @@ def _ipc_runtime_figure(sources):
 
     tracks = {kind: [problem for by_kind in sources.values() for problem in by_kind[kind]] for kind in TRACK_NAMES}
     colors = {SOURCES[source]: color for source, color in IPC_SOURCE_COLORS.items()}
-    plot_table = _plot_rows(tracks, source_name, colors)
+    marks = {SOURCES[source]: mark for source, mark in IPC_SOURCE_MARKS.items()}
+    plot_table = _plot_rows(tracks, source_name, colors, marks)
 
-    entries = [_legend_entry(color, name) for name, color in colors.items()]
+    entries = [_legend_entry(color, name, marks[name][0]) for name, color in colors.items()]
     return _with_legend_below(plot_table, entries, len(entries))
 
 
-def _plot_rows(tracks, domain_of, colors):
+def _plot_rows(tracks, domain_of, colors, marks=None):
     """A row of runtime plots per track: a column per planner every track ran.
 
     Columns with the same y label share it, so only the first of them numbers
@@ -254,6 +257,7 @@ def _plot_rows(tracks, domain_of, colors):
                 label,
                 domain_of,
                 colors,
+                marks or {},
                 ylabel=ylabel if opens_group else None,
                 bottom=row == len(TRACK_NAMES) - 1,
                 track=name if index == len(columns) - 1 else None,
@@ -270,13 +274,13 @@ def _with_legend_below(plot_table, entries, columns):
     return "\\noindent\\makebox[\\linewidth][c]{%\n" + plot_table + "}" + "\n\n\\vspace{0.8em}\n" + _in_row(legend)
 
 
-def _legend_entry(color, domain):
-    return rf"\mbox{{\tikz[baseline=-0.5ex, color={color}]\pgfuseplotmark{{x}};~{domain}}}"
+def _legend_entry(color, domain, mark="x"):
+    return rf"\mbox{{\tikz[baseline=-0.5ex, color={color}]\pgfuseplotmark{{{mark}}};~{domain}}}"
 
 
-def _domain_runtime_plot(problems, solver, abstraction, label, domain_of, colors, ylabel, bottom, track):
+def _domain_runtime_plot(problems, solver, abstraction, label, domain_of, colors, marks, ylabel, bottom, track):
     """One planner's runtime per problem against an abstraction's, a cross per problem in the color of its domain or
-    source. A plot given a y label numbers its y axis, one at the bottom the x axis, and one given a track names it on
+    source, or the mark and size marks gives it. A plot given a y label numbers its y axis, one at the bottom the x axis, and one given a track names it on
     its right."""
     by_domain = defaultdict(list)
     for problem in problems:
@@ -287,7 +291,8 @@ def _domain_runtime_plot(problems, solver, abstraction, label, domain_of, colors
         points = scatter(group, solver, abstraction)
         # A domain neither mode solves anything in has no point to draw.
         if points:
-            style = f"only marks, mark=x, mark size=1.4pt, color={colors[domain]}"
+            mark, size = marks.get(domain, ("x", 1.4))
+            style = f"only marks, mark={mark}, mark size={size}pt, color={colors[domain]}"
             lines.append(rf"\addplot[{style}] coordinates {{{points}}};")
 
     # The paper's footnote size for the numbers and a size above it for the labels.
