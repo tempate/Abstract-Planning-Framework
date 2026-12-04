@@ -86,14 +86,12 @@ over-nomystery/prob13.pddl
 over-nomystery/prob14.pddl
 over-nomystery/prob15.pddl
 over-nomystery/prob16.pddl
-over-nomystery/prob17.pddl
 over-nomystery/prob18.pddl
 over-nomystery/prob19.pddl
 over-nomystery/prob20.pddl
 over-nomystery/prob22.pddl
 over-nomystery/prob23.pddl
 over-rovers/prob01.pddl
-over-rovers/prob02.pddl
 over-rovers/prob04.pddl
 over-rovers/prob05.pddl
 over-rovers/prob06.pddl

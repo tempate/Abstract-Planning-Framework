@@ -291,14 +291,12 @@ over-nomystery/prob13.pddl	package-2-2e2e60	package	2	p12 p4
 over-nomystery/prob14.pddl	package-2-715ed4	package	2	p17 p5
 over-nomystery/prob15.pddl	package-2-02bed9	package	2	p12 p13
 over-nomystery/prob16.pddl	package-2-c6c0d5	package	2	p3 p4
-over-nomystery/prob17.pddl	package-2-b19b21	package	2	p6 p7
 over-nomystery/prob18.pddl	package-2-2e2e60	package	2	p12 p4
 over-nomystery/prob19.pddl	package-2-715ed4	package	2	p17 p5
 over-nomystery/prob20.pddl	package-2-02bed9	package	2	p12 p13
 over-nomystery/prob22.pddl	package-2-e7767a	package	2	p3 p6
 over-nomystery/prob23.pddl	package-2-f90202	package	2	p0 p10
 over-rovers/prob01.pddl	objective-2-a6920f	objective	2	objective0 objective2
-over-rovers/prob02.pddl	objective-2-a6920f	objective	2	objective0 objective2
 over-rovers/prob04.pddl	camera-2-9576a2	camera	2	camera6 camera7
 over-rovers/prob04.pddl	camera-2-f6c1c1	camera	2	camera2 camera3
 over-rovers/prob05.pddl	camera-3-65790d	camera	3	camera0 camera1 camera3

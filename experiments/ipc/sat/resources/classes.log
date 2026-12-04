@@ -255,16 +255,6 @@ elevators-sat08-strips/p27.pddl	[["count", ["n0", "n1", "n2", "n3", "n4", "n5", 
 elevators-sat08-strips/p28.pddl	[["count", ["n0", "n1", "n2", "n3", "n4", "n5", "n6"]], ["count", ["n0", "n1", "n2", "n3", "n4"]]]
 elevators-sat08-strips/p29.pddl	[["count", ["n0", "n1", "n2", "n3", "n4", "n5", "n6"]], ["count", ["n0", "n1", "n2", "n3", "n4"]]]
 elevators-sat08-strips/p30.pddl	[["count", ["n0", "n1", "n2", "n3", "n4", "n5", "n6"]], ["count", ["n0", "n1", "n2", "n3", "n4"]]]
-elevators-sat11-strips/p01.pddl	[["count", ["n0", "n1", "n2", "n3", "n4"]], ["count", ["n0", "n1", "n2", "n3"]]]
-elevators-sat11-strips/p02.pddl	[["count", ["n0", "n1", "n2", "n3", "n4", "n5", "n6"]], ["count", ["n0", "n1", "n2", "n3", "n4"]]]
-elevators-sat11-strips/p03.pddl	[["count", ["n0", "n1", "n2", "n3", "n4", "n5", "n6"]], ["count", ["n0", "n1", "n2", "n3", "n4"]]]
-elevators-sat11-strips/p04.pddl	[["count", ["n0", "n1", "n2", "n3", "n4"]], ["count", ["n0", "n1", "n2", "n3"]]]
-elevators-sat11-strips/p05.pddl	[["count", ["n0", "n1", "n2", "n3", "n4"]], ["count", ["n0", "n1", "n2", "n3"]]]
-elevators-sat11-strips/p06.pddl	[["count", ["n0", "n1", "n2", "n3", "n4", "n5", "n6"]], ["count", ["n0", "n1", "n2", "n3", "n4"]]]
-elevators-sat11-strips/p07.pddl	[["count", ["n0", "n1", "n2", "n3", "n4", "n5", "n6"]], ["count", ["n0", "n1", "n2", "n3", "n4"]]]
-elevators-sat11-strips/p08.pddl	[["count", ["n0", "n1", "n2", "n3", "n4", "n5", "n6"]], ["count", ["n0", "n1", "n2", "n3", "n4"]]]
-elevators-sat11-strips/p09.pddl	[["count", ["n0", "n1", "n2", "n3", "n4", "n5", "n6"]], ["count", ["n0", "n1", "n2", "n3", "n4"]]]
-elevators-sat11-strips/p10.pddl	[["count", ["n0", "n1", "n2", "n3", "n4", "n5", "n6"]], ["count", ["n0", "n1", "n2", "n3", "n4"]]]
 elevators-sat11-strips/p11.pddl	[["count", ["n0", "n1", "n2", "n3", "n4", "n5", "n6"]], ["count", ["n0", "n1", "n2", "n3", "n4"]]]
 elevators-sat11-strips/p12.pddl	[["count", ["n0", "n1", "n2", "n3", "n4", "n5", "n6"]], ["count", ["n0", "n1", "n2", "n3", "n4"]]]
 elevators-sat11-strips/p13.pddl	[["count", ["n0", "n1", "n2", "n3", "n4", "n5", "n6"]], ["count", ["n0", "n1", "n2", "n3", "n4"]]]
@@ -818,16 +808,6 @@ openstacks-sat08-strips/p27.pddl	[["count", ["n0", "n1", "n10", "n11", "n12", "n
 openstacks-sat08-strips/p28.pddl	failed: Peak memory: 8388568 KB
 openstacks-sat08-strips/p29.pddl	failed: Peak memory: 8388576 KB
 openstacks-sat08-strips/p30.pddl	failed: Peak memory: 8388572 KB
-openstacks-sat11-strips/p01.pddl	[["count", ["n0", "n1", "n10", "n11", "n12", "n13", "n14", "n15", "n16", "n17", "n18", "n19", "n2", "n20", "n21", "n22", "n23", "n24", "n25", "n26", "n27", "n28", "n29", "n3", "n30", "n31", "n32", "n33", "n34", "n35", "n36", "n37", "n38", "n39", "n4", "n40", "n41", "n42", "n43", "n44", "n45", "n46", "n47", "n48", "n49", "n5", "n50", "n6", "n7", "n8", "n9"]]]
-openstacks-sat11-strips/p02.pddl	[["count", ["n0", "n1", "n10", "n11", "n12", "n13", "n14", "n15", "n16", "n17", "n18", "n19", "n2", "n20", "n21", "n22", "n23", "n24", "n25", "n26", "n27", "n28", "n29", "n3", "n30", "n31", "n32", "n33", "n34", "n35", "n36", "n37", "n38", "n39", "n4", "n40", "n41", "n42", "n43", "n44", "n45", "n46", "n47", "n48", "n49", "n5", "n50", "n51", "n52", "n53", "n54", "n55", "n56", "n57", "n58", "n59", "n6", "n60", "n7", "n8", "n9"]]]
-openstacks-sat11-strips/p03.pddl	[["count", ["n0", "n1", "n10", "n11", "n12", "n13", "n14", "n15", "n16", "n17", "n18", "n19", "n2", "n20", "n21", "n22", "n23", "n24", "n25", "n26", "n27", "n28", "n29", "n3", "n30", "n31", "n32", "n33", "n34", "n35", "n36", "n37", "n38", "n39", "n4", "n40", "n41", "n42", "n43", "n44", "n45", "n46", "n47", "n48", "n49", "n5", "n50", "n51", "n52", "n53", "n54", "n55", "n56", "n57", "n58", "n59", "n6", "n60", "n7", "n8", "n9"]]]
-openstacks-sat11-strips/p04.pddl	[["count", ["n0", "n1", "n10", "n11", "n12", "n13", "n14", "n15", "n16", "n17", "n18", "n19", "n2", "n20", "n21", "n22", "n23", "n24", "n25", "n26", "n27", "n28", "n29", "n3", "n30", "n31", "n32", "n33", "n34", "n35", "n36", "n37", "n38", "n39", "n4", "n40", "n41", "n42", "n43", "n44", "n45", "n46", "n47", "n48", "n49", "n5", "n50", "n51", "n52", "n53", "n54", "n55", "n56", "n57", "n58", "n59", "n6", "n60", "n61", "n62", "n63", "n64", "n65", "n66", "n67", "n68", "n69", "n7", "n70", "n71", "n72", "n73", "n74", "n75", "n76", "n77", "n78", "n79", "n8", "n80", "n9"]]]
-openstacks-sat11-strips/p05.pddl	[["count", ["n0", "n1", "n10", "n11", "n12", "n13", "n14", "n15", "n16", "n17", "n18", "n19", "n2", "n20", "n21", "n22", "n23", "n24", "n25", "n26", "n27", "n28", "n29", "n3", "n30", "n31", "n32", "n33", "n34", "n35", "n36", "n37", "n38", "n39", "n4", "n40", "n41", "n42", "n43", "n44", "n45", "n46", "n47", "n48", "n49", "n5", "n50", "n51", "n52", "n53", "n54", "n55", "n56", "n57", "n58", "n59", "n6", "n60", "n61", "n62", "n63", "n64", "n65", "n66", "n67", "n68", "n69", "n7", "n70", "n71", "n72", "n73", "n74", "n75", "n76", "n77", "n78", "n79", "n8", "n80", "n9"]]]
-openstacks-sat11-strips/p06.pddl	[["count", ["n0", "n1", "n10", "n11", "n12", "n13", "n14", "n15", "n16", "n17", "n18", "n19", "n2", "n20", "n21", "n22", "n23", "n24", "n25", "n26", "n27", "n28", "n29", "n3", "n30", "n31", "n32", "n33", "n34", "n35", "n36", "n37", "n38", "n39", "n4", "n40", "n41", "n42", "n43", "n44", "n45", "n46", "n47", "n48", "n49", "n5", "n50", "n51", "n52", "n53", "n54", "n55", "n56", "n57", "n58", "n59", "n6", "n60", "n61", "n62", "n63", "n64", "n65", "n66", "n67", "n68", "n69", "n7", "n70", "n71", "n72", "n73", "n74", "n75", "n76", "n77", "n78", "n79", "n8", "n80", "n9"]]]
-openstacks-sat11-strips/p07.pddl	[["count", ["n0", "n1", "n10", "n11", "n12", "n13", "n14", "n15", "n16", "n17", "n18", "n19", "n2", "n20", "n21", "n22", "n23", "n24", "n25", "n26", "n27", "n28", "n29", "n3", "n30", "n31", "n32", "n33", "n34", "n35", "n36", "n37", "n38", "n39", "n4", "n40", "n41", "n42", "n43", "n44", "n45", "n46", "n47", "n48", "n49", "n5", "n50", "n6", "n7", "n8", "n9"]]]
-openstacks-sat11-strips/p08.pddl	failed: Peak memory: 8388568 KB
-openstacks-sat11-strips/p09.pddl	failed: Peak memory: 8388576 KB
-openstacks-sat11-strips/p10.pddl	failed: Peak memory: 8388572 KB
 openstacks-sat11-strips/p11.pddl	failed: Peak memory: 8388596 KB
 openstacks-sat11-strips/p12.pddl	failed: Peak memory: 8388500 KB
 openstacks-sat11-strips/p13.pddl	failed: Peak memory: 8388496 KB
@@ -917,16 +897,6 @@ parcprinter-08-strips/p27.pddl	failed: core.utilities.outcomes.NoResourcesError:
 parcprinter-08-strips/p28.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
 parcprinter-08-strips/p29.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
 parcprinter-08-strips/p30.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-parcprinter-sat11-strips/p01.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-parcprinter-sat11-strips/p02.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-parcprinter-sat11-strips/p03.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-parcprinter-sat11-strips/p04.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-parcprinter-sat11-strips/p05.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-parcprinter-sat11-strips/p06.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-parcprinter-sat11-strips/p07.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-parcprinter-sat11-strips/p08.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-parcprinter-sat11-strips/p09.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-parcprinter-sat11-strips/p10.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
 parcprinter-sat11-strips/p11.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
 parcprinter-sat11-strips/p12.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
 parcprinter-sat11-strips/p13.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
@@ -1007,26 +977,11 @@ pegsol-08-strips/p27.pddl	failed: core.utilities.outcomes.NoResourcesError: Reso
 pegsol-08-strips/p28.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
 pegsol-08-strips/p29.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
 pegsol-08-strips/p30.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-pegsol-sat11-strips/p01.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-pegsol-sat11-strips/p02.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-pegsol-sat11-strips/p03.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
 pegsol-sat11-strips/p04.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
 pegsol-sat11-strips/p05.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
 pegsol-sat11-strips/p06.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
 pegsol-sat11-strips/p07.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
 pegsol-sat11-strips/p08.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-pegsol-sat11-strips/p09.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-pegsol-sat11-strips/p10.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-pegsol-sat11-strips/p11.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-pegsol-sat11-strips/p12.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-pegsol-sat11-strips/p13.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-pegsol-sat11-strips/p14.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-pegsol-sat11-strips/p15.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-pegsol-sat11-strips/p16.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-pegsol-sat11-strips/p17.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-pegsol-sat11-strips/p18.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-pegsol-sat11-strips/p19.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-pegsol-sat11-strips/p20.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
 pipesworld-notankage/p01-net1-b6-g2.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
 pipesworld-notankage/p02-net1-b6-g4.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
 pipesworld-notankage/p03-net1-b8-g3.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
@@ -1303,26 +1258,6 @@ scanalyzer-08-strips/p27.pddl	failed: core.utilities.outcomes.NoResourcesError: 
 scanalyzer-08-strips/p28.pddl	failed: Peak memory: 8388584 KB
 scanalyzer-08-strips/p29.pddl	failed: Peak memory: 8388504 KB
 scanalyzer-08-strips/p30.pddl	failed: Peak memory: 8388608 KB
-scanalyzer-sat11-strips/p01.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-scanalyzer-sat11-strips/p02.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-scanalyzer-sat11-strips/p03.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-scanalyzer-sat11-strips/p04.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-scanalyzer-sat11-strips/p05.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-scanalyzer-sat11-strips/p06.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-scanalyzer-sat11-strips/p07.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-scanalyzer-sat11-strips/p08.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-scanalyzer-sat11-strips/p09.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-scanalyzer-sat11-strips/p10.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-scanalyzer-sat11-strips/p11.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-scanalyzer-sat11-strips/p12.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-scanalyzer-sat11-strips/p13.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-scanalyzer-sat11-strips/p14.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-scanalyzer-sat11-strips/p15.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-scanalyzer-sat11-strips/p16.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-scanalyzer-sat11-strips/p17.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-scanalyzer-sat11-strips/p18.pddl	failed: Peak memory: 8388584 KB
-scanalyzer-sat11-strips/p19.pddl	failed: Peak memory: 8388504 KB
-scanalyzer-sat11-strips/p20.pddl	failed: Peak memory: 8388608 KB
 snake-sat18-strips/p01.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
 snake-sat18-strips/p02.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
 snake-sat18-strips/p03.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
@@ -1373,26 +1308,6 @@ sokoban-sat08-strips/p27.pddl	failed: core.utilities.outcomes.NoResourcesError: 
 sokoban-sat08-strips/p28.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
 sokoban-sat08-strips/p29.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
 sokoban-sat08-strips/p30.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-sokoban-sat11-strips/p01.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-sokoban-sat11-strips/p02.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-sokoban-sat11-strips/p03.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-sokoban-sat11-strips/p04.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-sokoban-sat11-strips/p05.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-sokoban-sat11-strips/p06.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-sokoban-sat11-strips/p07.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-sokoban-sat11-strips/p08.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-sokoban-sat11-strips/p09.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-sokoban-sat11-strips/p10.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-sokoban-sat11-strips/p11.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-sokoban-sat11-strips/p12.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-sokoban-sat11-strips/p13.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-sokoban-sat11-strips/p14.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-sokoban-sat11-strips/p15.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-sokoban-sat11-strips/p16.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-sokoban-sat11-strips/p17.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-sokoban-sat11-strips/p18.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-sokoban-sat11-strips/p19.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-sokoban-sat11-strips/p20.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
 termes-sat18-strips/p01.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
 termes-sat18-strips/p02.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
 termes-sat18-strips/p03.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
@@ -1533,16 +1448,6 @@ transport-sat08-strips/p27.pddl	[["capacity-number", ["capacity-0", "capacity-1"
 transport-sat08-strips/p28.pddl	[["capacity-number", ["capacity-0", "capacity-1", "capacity-2", "capacity-3", "capacity-4"]]]
 transport-sat08-strips/p29.pddl	[["capacity-number", ["capacity-0", "capacity-1", "capacity-2", "capacity-3", "capacity-4"]]]
 transport-sat08-strips/p30.pddl	[["capacity-number", ["capacity-0", "capacity-1", "capacity-2", "capacity-3", "capacity-4"]]]
-transport-sat11-strips/p01.pddl	[["capacity-number", ["capacity-0", "capacity-1", "capacity-2", "capacity-3", "capacity-4"]]]
-transport-sat11-strips/p02.pddl	[["capacity-number", ["capacity-0", "capacity-1", "capacity-2", "capacity-3", "capacity-4"]]]
-transport-sat11-strips/p03.pddl	[["capacity-number", ["capacity-0", "capacity-1", "capacity-2", "capacity-3", "capacity-4"]]]
-transport-sat11-strips/p04.pddl	[["capacity-number", ["capacity-0", "capacity-1", "capacity-2", "capacity-3", "capacity-4"]]]
-transport-sat11-strips/p05.pddl	[["capacity-number", ["capacity-0", "capacity-1", "capacity-2", "capacity-3", "capacity-4"]]]
-transport-sat11-strips/p06.pddl	[["capacity-number", ["capacity-0", "capacity-1", "capacity-2", "capacity-3", "capacity-4"]]]
-transport-sat11-strips/p07.pddl	[["capacity-number", ["capacity-0", "capacity-1", "capacity-2", "capacity-3", "capacity-4"]]]
-transport-sat11-strips/p08.pddl	[["capacity-number", ["capacity-0", "capacity-1", "capacity-2", "capacity-3", "capacity-4"]]]
-transport-sat11-strips/p09.pddl	[["capacity-number", ["capacity-0", "capacity-1", "capacity-2", "capacity-3", "capacity-4"]]]
-transport-sat11-strips/p10.pddl	[["capacity-number", ["capacity-0", "capacity-1", "capacity-2", "capacity-3", "capacity-4"]]]
 transport-sat11-strips/p11.pddl	[["capacity-number", ["capacity-0", "capacity-1", "capacity-2", "capacity-3", "capacity-4"]]]
 transport-sat11-strips/p12.pddl	[["capacity-number", ["capacity-0", "capacity-1", "capacity-2", "capacity-3", "capacity-4"]]]
 transport-sat11-strips/p13.pddl	[["capacity-number", ["capacity-0", "capacity-1", "capacity-2", "capacity-3", "capacity-4"]]]
@@ -1558,10 +1463,8 @@ transport-sat14-strips/p02.pddl	failed: Peak memory: 8388504 KB
 transport-sat14-strips/p03.pddl	[["capacity-number", ["capacity-0", "capacity-1", "capacity-2", "capacity-3", "capacity-4"]]]
 transport-sat14-strips/p04.pddl	failed: Peak memory: 8388572 KB
 transport-sat14-strips/p05.pddl	failed: Peak memory: 8388604 KB
-transport-sat14-strips/p06.pddl	failed: Peak memory: 8388572 KB
 transport-sat14-strips/p07.pddl	failed: Peak memory: 8388472 KB
 transport-sat14-strips/p08.pddl	failed: Peak memory: 8388492 KB
-transport-sat14-strips/p09.pddl	failed: Peak memory: 8388472 KB
 transport-sat14-strips/p10.pddl	failed: Peak memory: 8388560 KB
 transport-sat14-strips/p11.pddl	failed: Peak memory: 8388496 KB
 transport-sat14-strips/p12.pddl	failed: Peak memory: 8388492 KB
@@ -1673,16 +1576,6 @@ woodworking-sat08-strips/p27.pddl	failed: core.utilities.outcomes.NoResourcesErr
 woodworking-sat08-strips/p28.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
 woodworking-sat08-strips/p29.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
 woodworking-sat08-strips/p30.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-woodworking-sat11-strips/p01.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-woodworking-sat11-strips/p02.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-woodworking-sat11-strips/p03.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-woodworking-sat11-strips/p04.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-woodworking-sat11-strips/p05.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-woodworking-sat11-strips/p06.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-woodworking-sat11-strips/p07.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-woodworking-sat11-strips/p08.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-woodworking-sat11-strips/p09.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-woodworking-sat11-strips/p10.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
 woodworking-sat11-strips/p11.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
 woodworking-sat11-strips/p12.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
 woodworking-sat11-strips/p13.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes

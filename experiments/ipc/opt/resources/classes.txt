@@ -101,46 +101,6 @@ elevators-opt08-strips/p29.pddl	count-3-7c93d5	count	3	n0 n1 n2
 elevators-opt08-strips/p29.pddl	count-4-9fa236	count	4	n0 n1 n2 n3
 elevators-opt08-strips/p30.pddl	count-3-7c93d5	count	3	n0 n1 n2
 elevators-opt08-strips/p30.pddl	count-4-9fa236	count	4	n0 n1 n2 n3
-elevators-opt11-strips/p01.pddl	count-3-7c93d5	count	3	n0 n1 n2
-elevators-opt11-strips/p01.pddl	count-4-9fa236	count	4	n0 n1 n2 n3
-elevators-opt11-strips/p02.pddl	count-3-7c93d5	count	3	n0 n1 n2
-elevators-opt11-strips/p02.pddl	count-4-9fa236	count	4	n0 n1 n2 n3
-elevators-opt11-strips/p03.pddl	count-3-7c93d5	count	3	n0 n1 n2
-elevators-opt11-strips/p03.pddl	count-4-9fa236	count	4	n0 n1 n2 n3
-elevators-opt11-strips/p04.pddl	count-3-7c93d5	count	3	n0 n1 n2
-elevators-opt11-strips/p04.pddl	count-4-9fa236	count	4	n0 n1 n2 n3
-elevators-opt11-strips/p05.pddl	count-3-7c93d5	count	3	n0 n1 n2
-elevators-opt11-strips/p05.pddl	count-4-9fa236	count	4	n0 n1 n2 n3
-elevators-opt11-strips/p06.pddl	count-3-7c93d5	count	3	n0 n1 n2
-elevators-opt11-strips/p06.pddl	count-4-9fa236	count	4	n0 n1 n2 n3
-elevators-opt11-strips/p07.pddl	count-3-7c93d5	count	3	n0 n1 n2
-elevators-opt11-strips/p07.pddl	count-4-9fa236	count	4	n0 n1 n2 n3
-elevators-opt11-strips/p08.pddl	count-3-7c93d5	count	3	n0 n1 n2
-elevators-opt11-strips/p08.pddl	count-4-9fa236	count	4	n0 n1 n2 n3
-elevators-opt11-strips/p09.pddl	count-3-7c93d5	count	3	n0 n1 n2
-elevators-opt11-strips/p09.pddl	count-4-9fa236	count	4	n0 n1 n2 n3
-elevators-opt11-strips/p10.pddl	count-3-7c93d5	count	3	n0 n1 n2
-elevators-opt11-strips/p10.pddl	count-4-9fa236	count	4	n0 n1 n2 n3
-elevators-opt11-strips/p11.pddl	count-3-7c93d5	count	3	n0 n1 n2
-elevators-opt11-strips/p11.pddl	count-4-9fa236	count	4	n0 n1 n2 n3
-elevators-opt11-strips/p12.pddl	count-3-7c93d5	count	3	n0 n1 n2
-elevators-opt11-strips/p12.pddl	count-4-9fa236	count	4	n0 n1 n2 n3
-elevators-opt11-strips/p13.pddl	count-3-7c93d5	count	3	n0 n1 n2
-elevators-opt11-strips/p13.pddl	count-4-9fa236	count	4	n0 n1 n2 n3
-elevators-opt11-strips/p14.pddl	count-3-7c93d5	count	3	n0 n1 n2
-elevators-opt11-strips/p14.pddl	count-4-9fa236	count	4	n0 n1 n2 n3
-elevators-opt11-strips/p15.pddl	count-3-7c93d5	count	3	n0 n1 n2
-elevators-opt11-strips/p15.pddl	count-4-9fa236	count	4	n0 n1 n2 n3
-elevators-opt11-strips/p16.pddl	count-3-7c93d5	count	3	n0 n1 n2
-elevators-opt11-strips/p16.pddl	count-4-9fa236	count	4	n0 n1 n2 n3
-elevators-opt11-strips/p17.pddl	count-3-7c93d5	count	3	n0 n1 n2
-elevators-opt11-strips/p17.pddl	count-4-9fa236	count	4	n0 n1 n2 n3
-elevators-opt11-strips/p18.pddl	count-3-7c93d5	count	3	n0 n1 n2
-elevators-opt11-strips/p18.pddl	count-4-9fa236	count	4	n0 n1 n2 n3
-elevators-opt11-strips/p19.pddl	count-3-7c93d5	count	3	n0 n1 n2
-elevators-opt11-strips/p19.pddl	count-4-9fa236	count	4	n0 n1 n2 n3
-elevators-opt11-strips/p20.pddl	count-3-7c93d5	count	3	n0 n1 n2
-elevators-opt11-strips/p20.pddl	count-4-9fa236	count	4	n0 n1 n2 n3
 freecell/p01.pddl	object-5-d00a79	object	5	n0 n1 n2 n3 n4
 freecell/p02.pddl	object-6-3aad17	object	6	n0 n1 n2 n3 n4 n5
 freecell/p03.pddl	object-6-3aad17	object	6	n0 n1 n2 n3 n4 n5
@@ -441,26 +401,6 @@ openstacks-opt08-strips/p27.pddl	count-32-c5c31d	count	32	n0 n1 n10 n11 n12 n13 
 openstacks-opt08-strips/p28.pddl	count-33-7bc75e	count	33	n0 n1 n10 n11 n12 n13 n14 n15 n16 n17 n18 n19 n2 n20 n21 n22 n23 n24 n25 n26 n27 n28 n29 n3 n30 n31 n32 n4 n5 n6 n7 n8 n9
 openstacks-opt08-strips/p29.pddl	count-34-27235c	count	34	n0 n1 n10 n11 n12 n13 n14 n15 n16 n17 n18 n19 n2 n20 n21 n22 n23 n24 n25 n26 n27 n28 n29 n3 n30 n31 n32 n33 n4 n5 n6 n7 n8 n9
 openstacks-opt08-strips/p30.pddl	count-35-ac48dc	count	35	n0 n1 n10 n11 n12 n13 n14 n15 n16 n17 n18 n19 n2 n20 n21 n22 n23 n24 n25 n26 n27 n28 n29 n3 n30 n31 n32 n33 n34 n4 n5 n6 n7 n8 n9
-openstacks-opt11-strips/p01.pddl	count-11-b2840e	count	11	n0 n1 n10 n2 n3 n4 n5 n6 n7 n8 n9
-openstacks-opt11-strips/p02.pddl	count-12-2d0f9a	count	12	n0 n1 n10 n11 n2 n3 n4 n5 n6 n7 n8 n9
-openstacks-opt11-strips/p03.pddl	count-13-ae5b30	count	13	n0 n1 n10 n11 n12 n2 n3 n4 n5 n6 n7 n8 n9
-openstacks-opt11-strips/p04.pddl	count-14-18a6ad	count	14	n0 n1 n10 n11 n12 n13 n2 n3 n4 n5 n6 n7 n8 n9
-openstacks-opt11-strips/p05.pddl	count-15-6dc22f	count	15	n0 n1 n10 n11 n12 n13 n14 n2 n3 n4 n5 n6 n7 n8 n9
-openstacks-opt11-strips/p06.pddl	count-16-40b94b	count	16	n0 n1 n10 n11 n12 n13 n14 n15 n2 n3 n4 n5 n6 n7 n8 n9
-openstacks-opt11-strips/p07.pddl	count-17-cb6765	count	17	n0 n1 n10 n11 n12 n13 n14 n15 n16 n2 n3 n4 n5 n6 n7 n8 n9
-openstacks-opt11-strips/p08.pddl	count-18-aa7783	count	18	n0 n1 n10 n11 n12 n13 n14 n15 n16 n17 n2 n3 n4 n5 n6 n7 n8 n9
-openstacks-opt11-strips/p09.pddl	count-19-131de2	count	19	n0 n1 n10 n11 n12 n13 n14 n15 n16 n17 n18 n2 n3 n4 n5 n6 n7 n8 n9
-openstacks-opt11-strips/p10.pddl	count-27-5c4166	count	27	n0 n1 n10 n11 n12 n13 n14 n15 n16 n17 n18 n19 n2 n20 n21 n22 n23 n24 n25 n26 n3 n4 n5 n6 n7 n8 n9
-openstacks-opt11-strips/p11.pddl	count-20-1c1dc8	count	20	n0 n1 n10 n11 n12 n13 n14 n15 n16 n17 n18 n19 n2 n3 n4 n5 n6 n7 n8 n9
-openstacks-opt11-strips/p12.pddl	count-21-07082f	count	21	n0 n1 n10 n11 n12 n13 n14 n15 n16 n17 n18 n19 n2 n20 n3 n4 n5 n6 n7 n8 n9
-openstacks-opt11-strips/p13.pddl	count-22-429f65	count	22	n0 n1 n10 n11 n12 n13 n14 n15 n16 n17 n18 n19 n2 n20 n21 n3 n4 n5 n6 n7 n8 n9
-openstacks-opt11-strips/p14.pddl	count-23-b43b83	count	23	n0 n1 n10 n11 n12 n13 n14 n15 n16 n17 n18 n19 n2 n20 n21 n22 n3 n4 n5 n6 n7 n8 n9
-openstacks-opt11-strips/p15.pddl	count-24-017ac8	count	24	n0 n1 n10 n11 n12 n13 n14 n15 n16 n17 n18 n19 n2 n20 n21 n22 n23 n3 n4 n5 n6 n7 n8 n9
-openstacks-opt11-strips/p16.pddl	count-26-b26527	count	26	n0 n1 n10 n11 n12 n13 n14 n15 n16 n17 n18 n19 n2 n20 n21 n22 n23 n24 n25 n3 n4 n5 n6 n7 n8 n9
-openstacks-opt11-strips/p17.pddl	count-25-0f33b2	count	25	n0 n1 n10 n11 n12 n13 n14 n15 n16 n17 n18 n19 n2 n20 n21 n22 n23 n24 n3 n4 n5 n6 n7 n8 n9
-openstacks-opt11-strips/p18.pddl	count-28-defe8d	count	28	n0 n1 n10 n11 n12 n13 n14 n15 n16 n17 n18 n19 n2 n20 n21 n22 n23 n24 n25 n26 n27 n3 n4 n5 n6 n7 n8 n9
-openstacks-opt11-strips/p19.pddl	count-29-309afc	count	29	n0 n1 n10 n11 n12 n13 n14 n15 n16 n17 n18 n19 n2 n20 n21 n22 n23 n24 n25 n26 n27 n28 n3 n4 n5 n6 n7 n8 n9
-openstacks-opt11-strips/p20.pddl	count-30-ca774d	count	30	n0 n1 n10 n11 n12 n13 n14 n15 n16 n17 n18 n19 n2 n20 n21 n22 n23 n24 n25 n26 n27 n28 n29 n3 n4 n5 n6 n7 n8 n9
 openstacks-opt14-strips/p20_1.pddl	count-21-07082f	count	21	n0 n1 n10 n11 n12 n13 n14 n15 n16 n17 n18 n19 n2 n20 n3 n4 n5 n6 n7 n8 n9
 openstacks-opt14-strips/p20_2.pddl	count-21-07082f	count	21	n0 n1 n10 n11 n12 n13 n14 n15 n16 n17 n18 n19 n2 n20 n3 n4 n5 n6 n7 n8 n9
 openstacks-opt14-strips/p20_3.pddl	count-21-07082f	count	21	n0 n1 n10 n11 n12 n13 n14 n15 n16 n17 n18 n19 n2 n20 n3 n4 n5 n6 n7 n8 n9
@@ -568,12 +508,6 @@ transport-opt08-strips/p27.pddl	capacity-number-5-309542	capacity-number	5	capac
 transport-opt08-strips/p28.pddl	capacity-number-5-309542	capacity-number	5	capacity-0 capacity-1 capacity-2 capacity-3 capacity-4
 transport-opt08-strips/p29.pddl	capacity-number-5-309542	capacity-number	5	capacity-0 capacity-1 capacity-2 capacity-3 capacity-4
 transport-opt08-strips/p30.pddl	capacity-number-5-309542	capacity-number	5	capacity-0 capacity-1 capacity-2 capacity-3 capacity-4
-transport-opt11-strips/p01.pddl	capacity-number-5-309542	capacity-number	5	capacity-0 capacity-1 capacity-2 capacity-3 capacity-4
-transport-opt11-strips/p02.pddl	capacity-number-5-309542	capacity-number	5	capacity-0 capacity-1 capacity-2 capacity-3 capacity-4
-transport-opt11-strips/p03.pddl	capacity-number-5-309542	capacity-number	5	capacity-0 capacity-1 capacity-2 capacity-3 capacity-4
-transport-opt11-strips/p04.pddl	capacity-number-5-309542	capacity-number	5	capacity-0 capacity-1 capacity-2 capacity-3 capacity-4
-transport-opt11-strips/p05.pddl	capacity-number-5-309542	capacity-number	5	capacity-0 capacity-1 capacity-2 capacity-3 capacity-4
-transport-opt11-strips/p06.pddl	capacity-number-5-309542	capacity-number	5	capacity-0 capacity-1 capacity-2 capacity-3 capacity-4
 transport-opt11-strips/p07.pddl	capacity-number-5-309542	capacity-number	5	capacity-0 capacity-1 capacity-2 capacity-3 capacity-4
 transport-opt11-strips/p08.pddl	capacity-number-5-309542	capacity-number	5	capacity-0 capacity-1 capacity-2 capacity-3 capacity-4
 transport-opt11-strips/p09.pddl	capacity-number-5-309542	capacity-number	5	capacity-0 capacity-1 capacity-2 capacity-3 capacity-4
@@ -584,10 +518,6 @@ transport-opt11-strips/p13.pddl	capacity-number-5-309542	capacity-number	5	capac
 transport-opt11-strips/p14.pddl	capacity-number-5-309542	capacity-number	5	capacity-0 capacity-1 capacity-2 capacity-3 capacity-4
 transport-opt11-strips/p15.pddl	capacity-number-5-309542	capacity-number	5	capacity-0 capacity-1 capacity-2 capacity-3 capacity-4
 transport-opt11-strips/p16.pddl	capacity-number-5-309542	capacity-number	5	capacity-0 capacity-1 capacity-2 capacity-3 capacity-4
-transport-opt11-strips/p17.pddl	capacity-number-5-309542	capacity-number	5	capacity-0 capacity-1 capacity-2 capacity-3 capacity-4
-transport-opt11-strips/p18.pddl	capacity-number-5-309542	capacity-number	5	capacity-0 capacity-1 capacity-2 capacity-3 capacity-4
-transport-opt11-strips/p19.pddl	capacity-number-5-309542	capacity-number	5	capacity-0 capacity-1 capacity-2 capacity-3 capacity-4
-transport-opt11-strips/p20.pddl	capacity-number-5-309542	capacity-number	5	capacity-0 capacity-1 capacity-2 capacity-3 capacity-4
 transport-opt14-strips/p01.pddl	capacity-number-5-309542	capacity-number	5	capacity-0 capacity-1 capacity-2 capacity-3 capacity-4
 transport-opt14-strips/p02.pddl	capacity-number-5-309542	capacity-number	5	capacity-0 capacity-1 capacity-2 capacity-3 capacity-4
 transport-opt14-strips/p03.pddl	capacity-number-5-309542	capacity-number	5	capacity-0 capacity-1 capacity-2 capacity-3 capacity-4
@@ -607,5 +537,4 @@ transport-opt14-strips/p16.pddl	capacity-number-5-309542	capacity-number	5	capac
 transport-opt14-strips/p17.pddl	capacity-number-5-309542	capacity-number	5	capacity-0 capacity-1 capacity-2 capacity-3 capacity-4
 transport-opt14-strips/p18.pddl	capacity-number-5-309542	capacity-number	5	capacity-0 capacity-1 capacity-2 capacity-3 capacity-4
 transport-opt14-strips/p19.pddl	capacity-number-5-309542	capacity-number	5	capacity-0 capacity-1 capacity-2 capacity-3 capacity-4
-transport-opt14-strips/p20.pddl	capacity-number-5-309542	capacity-number	5	capacity-0 capacity-1 capacity-2 capacity-3 capacity-4
 visitall-opt11-strips/problem02-full.pddl	place-4-e93d68	place	4	loc-x0-y0 loc-x0-y1 loc-x1-y0 loc-x1-y1

@@ -490,14 +490,6 @@ elevators-sat08-strips/p29.pddl	passenger-2-a2f49e	passenger	2	p10 p21
 elevators-sat08-strips/p29.pddl	passenger-2-dac32b	passenger	2	p20 p27
 elevators-sat08-strips/p30.pddl	passenger-2-32d143	passenger	2	p28 p7
 elevators-sat08-strips/p30.pddl	passenger-2-a5e784	passenger	2	p1 p16
-elevators-sat11-strips/p04.pddl	passenger-2-b515f7	passenger	2	p17 p22
-elevators-sat11-strips/p05.pddl	fast-elevator-2-ea2f03	fast-elevator	2	fast0 fast1
-elevators-sat11-strips/p05.pddl	passenger-2-c09310	passenger	2	p13 p19
-elevators-sat11-strips/p06.pddl	fast-elevator-2-ea2f03	fast-elevator	2	fast0 fast1
-elevators-sat11-strips/p09.pddl	passenger-2-a2f49e	passenger	2	p10 p21
-elevators-sat11-strips/p09.pddl	passenger-2-dac32b	passenger	2	p20 p27
-elevators-sat11-strips/p10.pddl	passenger-2-32d143	passenger	2	p28 p7
-elevators-sat11-strips/p10.pddl	passenger-2-a5e784	passenger	2	p1 p16
 elevators-sat11-strips/p11.pddl	passenger-2-011318	passenger	2	p18 p9
 elevators-sat11-strips/p11.pddl	passenger-2-02b923	passenger	2	p31 p4
 elevators-sat11-strips/p11.pddl	passenger-2-2ecdab	passenger	2	p21 p3
@@ -1588,71 +1580,6 @@ openstacks-sat08-strips/p30.pddl	order-2-a8738d	order	2	o23 o24
 openstacks-sat08-strips/p30.pddl	product-2-0e34df	product	2	p17 p30
 openstacks-sat08-strips/p30.pddl	product-2-430de2	product	2	p48 p87
 openstacks-sat08-strips/p30.pddl	product-2-7941e0	product	2	p83 p96
-openstacks-sat11-strips/p01.pddl	order-2-5023b0	order	2	o38 o43
-openstacks-sat11-strips/p01.pddl	order-2-e113d0	order	2	o34 o36
-openstacks-sat11-strips/p01.pddl	product-2-01139e	product	2	p22 p33
-openstacks-sat11-strips/p01.pddl	product-2-11c80f	product	2	p35 p47
-openstacks-sat11-strips/p01.pddl	product-2-3e1fa2	product	2	p3 p7
-openstacks-sat11-strips/p01.pddl	product-2-d61163	product	2	p36 p5
-openstacks-sat11-strips/p01.pddl	product-2-e669db	product	2	p45 p46
-openstacks-sat11-strips/p01.pddl	product-2-ec8718	product	2	p40 p42
-openstacks-sat11-strips/p02.pddl	order-2-7e68cc	order	2	o30 o7
-openstacks-sat11-strips/p02.pddl	order-2-9deaba	order	2	o15 o6
-openstacks-sat11-strips/p02.pddl	product-2-740fbe	product	2	p14 p7
-openstacks-sat11-strips/p02.pddl	product-2-ff8588	product	2	p16 p2
-openstacks-sat11-strips/p03.pddl	order-2-ada7a0	order	2	o10 o43
-openstacks-sat11-strips/p03.pddl	order-2-bbfe64	order	2	o25 o48
-openstacks-sat11-strips/p03.pddl	order-2-dc456f	order	2	o20 o33
-openstacks-sat11-strips/p03.pddl	order-2-e0bf8f	order	2	o11 o5
-openstacks-sat11-strips/p03.pddl	product-2-02dd6c	product	2	p2 p59
-openstacks-sat11-strips/p03.pddl	product-2-2c3417	product	2	p30 p51
-openstacks-sat11-strips/p03.pddl	product-2-927a8c	product	2	p41 p57
-openstacks-sat11-strips/p03.pddl	product-2-ac9adb	product	2	p21 p40
-openstacks-sat11-strips/p04.pddl	order-2-c79fe5	order	2	o53 o65
-openstacks-sat11-strips/p04.pddl	order-2-e8e0f4	order	2	o41 o49
-openstacks-sat11-strips/p04.pddl	product-2-1c70d6	product	2	p27 p67
-openstacks-sat11-strips/p04.pddl	product-2-4a6b43	product	2	p4 p76
-openstacks-sat11-strips/p04.pddl	product-2-5e0ec6	product	2	p21 p43
-openstacks-sat11-strips/p04.pddl	product-2-855a53	product	2	p18 p31
-openstacks-sat11-strips/p04.pddl	product-2-bdc2a1	product	2	p14 p75
-openstacks-sat11-strips/p04.pddl	product-2-e056ae	product	2	p79 p8
-openstacks-sat11-strips/p04.pddl	product-3-aabfb1	product	3	p38 p49 p61
-openstacks-sat11-strips/p05.pddl	order-2-c39fe2	order	2	o52 o62
-openstacks-sat11-strips/p05.pddl	order-2-ef8b59	order	2	o40 o53
-openstacks-sat11-strips/p05.pddl	order-2-f24abd	order	2	o37 o63
-openstacks-sat11-strips/p05.pddl	order-3-666c0d	order	3	o20 o25 o78
-openstacks-sat11-strips/p05.pddl	product-2-327ee7	product	2	p11 p40
-openstacks-sat11-strips/p05.pddl	product-2-db62a0	product	2	p72 p78
-openstacks-sat11-strips/p05.pddl	product-2-faa2c0	product	2	p51 p67
-openstacks-sat11-strips/p06.pddl	order-2-ddbb5e	order	2	o13 o21
-openstacks-sat11-strips/p06.pddl	order-2-fb10a0	order	2	o37 o72
-openstacks-sat11-strips/p06.pddl	order-2-fd17f5	order	2	o40 o56
-openstacks-sat11-strips/p06.pddl	product-2-40d8db	product	2	p18 p77
-openstacks-sat11-strips/p06.pddl	product-2-ec8718	product	2	p40 p42
-openstacks-sat11-strips/p06.pddl	product-2-f79d2d	product	2	p48 p62
-openstacks-sat11-strips/p06.pddl	product-3-72b950	product	3	p1 p32 p5
-openstacks-sat11-strips/p07.pddl	order-2-046911	order	2	o47 o48
-openstacks-sat11-strips/p07.pddl	order-2-6ae6e7	order	2	o37 o8
-openstacks-sat11-strips/p07.pddl	product-2-5316de	product	2	p27 p5
-openstacks-sat11-strips/p07.pddl	product-2-7682be	product	2	p21 p31
-openstacks-sat11-strips/p07.pddl	product-2-84914f	product	2	p30 p50
-openstacks-sat11-strips/p08.pddl	order-2-139d0f	order	2	o36 o93
-openstacks-sat11-strips/p08.pddl	order-2-ce5fac	order	2	o100 o89
-openstacks-sat11-strips/p08.pddl	order-3-2e813e	order	3	o34 o39 o80
-openstacks-sat11-strips/p08.pddl	product-2-7c59d4	product	2	p40 p8
-openstacks-sat11-strips/p08.pddl	product-2-ad3133	product	2	p41 p81
-openstacks-sat11-strips/p09.pddl	order-2-70ac4c	order	2	o57 o89
-openstacks-sat11-strips/p09.pddl	order-2-e23cca	order	2	o69 o77
-openstacks-sat11-strips/p09.pddl	product-2-16ce8d	product	2	p35 p6
-openstacks-sat11-strips/p09.pddl	product-2-1799eb	product	2	p1 p5
-openstacks-sat11-strips/p09.pddl	product-2-b9c655	product	2	p100 p13
-openstacks-sat11-strips/p10.pddl	order-2-2aa2e8	order	2	o26 o47
-openstacks-sat11-strips/p10.pddl	order-2-417dcb	order	2	o100 o78
-openstacks-sat11-strips/p10.pddl	order-2-62ebed	order	2	o31 o93
-openstacks-sat11-strips/p10.pddl	order-2-a8738d	order	2	o23 o24
-openstacks-sat11-strips/p10.pddl	product-2-0e34df	product	2	p17 p30
-openstacks-sat11-strips/p10.pddl	product-2-430de2	product	2	p48 p87
-openstacks-sat11-strips/p10.pddl	product-2-7941e0	product	2	p83 p96
 openstacks-sat11-strips/p11.pddl	order-2-4c1adb	order	2	o102 o67
 openstacks-sat11-strips/p11.pddl	order-2-5236b7	order	2	o111 o84
 openstacks-sat11-strips/p11.pddl	order-2-fbf73b	order	2	o65 o7
@@ -1766,7 +1693,6 @@ parcprinter-08-strips/p17.pddl	location_t-4-eb0e55	location_t	4	lre_rodantray1 l
 parcprinter-08-strips/p18.pddl	location_t-4-eb0e55	location_t	4	lre_rodantray1 lre_rodantray2 ure_rodantray1 ure_rodantray2
 parcprinter-08-strips/p19.pddl	location_t-4-eb0e55	location_t	4	lre_rodantray1 lre_rodantray2 ure_rodantray1 ure_rodantray2
 parcprinter-08-strips/p20.pddl	location_t-4-eb0e55	location_t	4	lre_rodantray1 lre_rodantray2 ure_rodantray1 ure_rodantray2
-parcprinter-sat11-strips/p04.pddl	location_t-4-eb0e55	location_t	4	lre_rodantray1 lre_rodantray2 ure_rodantray1 ure_rodantray2
 parcprinter-sat11-strips/p14.pddl	location_t-4-eb0e55	location_t	4	lre_rodantray1 lre_rodantray2 ure_rodantray1 ure_rodantray2
 parcprinter-sat11-strips/p15.pddl	location_t-4-eb0e55	location_t	4	lre_rodantray1 lre_rodantray2 ure_rodantray1 ure_rodantray2
 parcprinter-sat11-strips/p16.pddl	location_t-4-eb0e55	location_t	4	lre_rodantray1 lre_rodantray2 ure_rodantray1 ure_rodantray2
@@ -2621,31 +2547,6 @@ sokoban-sat08-strips/p29.pddl	location-3-3b8aa1	location	3	pos-01-09 pos-02-10 p
 sokoban-sat08-strips/p29.pddl	location-64-6c6719	location	64	pos-01-02 pos-01-03 pos-01-05 pos-01-06 pos-01-07 pos-01-08 pos-01-10 pos-01-11 pos-01-12 pos-01-13 pos-02-05 pos-02-08 pos-02-09 pos-02-11 pos-02-12 pos-02-13 pos-03-01 pos-03-02 pos-03-03 pos-03-04 pos-03-05 pos-03-09 pos-03-10 pos-03-12 pos-03-13 pos-04-01 pos-04-10 pos-04-11 pos-05-01 pos-05-03 pos-05-05 pos-05-06 pos-05-11 pos-05-12 pos-05-13 pos-06-01 pos-06-05 pos-06-06 pos-06-07 pos-06-13 pos-07-01 pos-07-03 pos-07-05 pos-07-06 pos-07-07 pos-07-08 pos-07-10 pos-07-11 pos-07-13 pos-08-01 pos-08-13 pos-09-01 pos-09-02 pos-09-03 pos-09-04 pos-09-05 pos-09-06 pos-09-07 pos-09-08 pos-09-09 pos-09-10 pos-09-11 pos-09-12 pos-09-13
 sokoban-sat08-strips/p30.pddl	location-2-7f55a4	location	2	pos-01-09 pos-09-01
 sokoban-sat08-strips/p30.pddl	location-55-0d06da	location	55	pos-01-01 pos-01-02 pos-01-03 pos-01-04 pos-01-05 pos-01-06 pos-01-07 pos-01-08 pos-02-01 pos-02-08 pos-02-09 pos-03-01 pos-03-04 pos-03-05 pos-03-06 pos-03-09 pos-04-01 pos-04-02 pos-04-07 pos-04-09 pos-05-01 pos-05-07 pos-05-09 pos-06-01 pos-06-09 pos-07-01 pos-07-04 pos-07-05 pos-07-07 pos-07-08 pos-07-09 pos-08-01 pos-08-02 pos-08-03 pos-08-04 pos-08-07 pos-09-02 pos-09-03 pos-09-07 pos-10-01 pos-10-02 pos-10-07 pos-11-01 pos-11-06 pos-11-07 pos-12-01 pos-12-05 pos-12-06 pos-13-01 pos-13-04 pos-13-05 pos-14-01 pos-14-02 pos-14-03 pos-14-04
-sokoban-sat11-strips/p01.pddl	location-43-88d8e5	location	43	pos-01-05 pos-01-06 pos-01-07 pos-01-08 pos-01-09 pos-02-05 pos-02-09 pos-03-01 pos-03-02 pos-03-03 pos-03-04 pos-03-05 pos-03-09 pos-04-01 pos-04-05 pos-04-09 pos-05-01 pos-05-07 pos-05-09 pos-06-01 pos-06-02 pos-06-04 pos-06-05 pos-06-07 pos-06-08 pos-06-09 pos-07-01 pos-07-05 pos-07-09 pos-08-01 pos-08-09 pos-09-01 pos-09-05 pos-09-09 pos-10-01 pos-10-02 pos-10-03 pos-10-04 pos-10-05 pos-10-06 pos-10-07 pos-10-08 pos-10-09
-sokoban-sat11-strips/p02.pddl	location-47-8ffcb6	location	47	pos-01-02 pos-01-03 pos-01-04 pos-01-05 pos-02-02 pos-02-05 pos-02-06 pos-02-07 pos-02-08 pos-03-02 pos-03-08 pos-03-09 pos-03-10 pos-04-02 pos-04-04 pos-04-10 pos-05-02 pos-05-04 pos-05-07 pos-05-08 pos-05-10 pos-06-02 pos-06-04 pos-06-10 pos-07-02 pos-07-05 pos-07-09 pos-07-10 pos-08-01 pos-08-02 pos-08-06 pos-08-07 pos-08-08 pos-08-09 pos-09-01 pos-09-06 pos-10-01 pos-10-03 pos-10-06 pos-11-01 pos-11-06 pos-12-01 pos-12-02 pos-12-03 pos-12-04 pos-12-05 pos-12-06
-sokoban-sat11-strips/p03.pddl	location-39-c2dcb2	location	39	pos-01-02 pos-01-03 pos-01-04 pos-01-05 pos-01-06 pos-01-07 pos-02-01 pos-02-02 pos-02-07 pos-03-01 pos-03-05 pos-03-07 pos-04-01 pos-04-07 pos-05-01 pos-05-04 pos-05-05 pos-05-06 pos-05-07 pos-06-01 pos-06-06 pos-07-01 pos-07-04 pos-07-06 pos-08-01 pos-08-06 pos-09-01 pos-09-04 pos-09-06 pos-10-01 pos-10-06 pos-11-01 pos-11-04 pos-11-05 pos-11-06 pos-12-01 pos-12-02 pos-12-03 pos-12-04
-sokoban-sat11-strips/p04.pddl	location-38-d5679d	location	38	pos-01-02 pos-01-03 pos-01-04 pos-01-05 pos-02-01 pos-02-02 pos-02-05 pos-02-06 pos-02-07 pos-03-01 pos-03-07 pos-03-08 pos-04-01 pos-04-05 pos-04-08 pos-05-01 pos-05-05 pos-05-08 pos-06-01 pos-06-05 pos-06-08 pos-07-01 pos-07-08 pos-08-01 pos-08-02 pos-08-05 pos-08-08 pos-09-02 pos-09-03 pos-09-04 pos-09-05 pos-09-07 pos-09-08 pos-10-05 pos-10-07 pos-11-05 pos-11-06 pos-11-07
-sokoban-sat11-strips/p05.pddl	location-39-56e7cf	location	39	pos-01-04 pos-01-05 pos-01-06 pos-01-07 pos-02-01 pos-02-02 pos-02-03 pos-02-04 pos-02-07 pos-03-01 pos-03-07 pos-04-01 pos-04-04 pos-04-07 pos-05-01 pos-05-04 pos-05-07 pos-06-01 pos-06-04 pos-06-07 pos-06-08 pos-06-09 pos-07-01 pos-07-09 pos-08-01 pos-08-05 pos-08-07 pos-08-09 pos-09-01 pos-09-02 pos-09-03 pos-09-04 pos-09-05 pos-09-09 pos-10-05 pos-10-06 pos-10-07 pos-10-08 pos-10-09
-sokoban-sat11-strips/p06.pddl	location-43-6f384c	location	43	pos-01-02 pos-01-03 pos-01-04 pos-01-05 pos-02-01 pos-02-02 pos-02-05 pos-02-07 pos-02-08 pos-02-09 pos-02-10 pos-03-01 pos-03-05 pos-03-06 pos-03-07 pos-03-10 pos-04-01 pos-04-10 pos-05-01 pos-05-05 pos-05-06 pos-05-07 pos-05-10 pos-06-01 pos-06-02 pos-06-07 pos-06-09 pos-06-10 pos-07-02 pos-07-03 pos-07-10 pos-08-03 pos-08-04 pos-08-10 pos-09-04 pos-09-05 pos-09-08 pos-09-09 pos-09-10 pos-10-05 pos-10-06 pos-10-07 pos-10-08
-sokoban-sat11-strips/p07.pddl	location-28-6a6b20	location	28	pos-02-02 pos-02-03 pos-02-04 pos-02-05 pos-02-06 pos-02-07 pos-02-08 pos-02-09 pos-03-01 pos-03-02 pos-03-09 pos-03-10 pos-04-01 pos-04-10 pos-05-01 pos-05-10 pos-06-01 pos-06-02 pos-06-03 pos-06-04 pos-06-05 pos-06-06 pos-06-07 pos-06-10 pos-07-07 pos-07-08 pos-07-09 pos-07-10
-sokoban-sat11-strips/p08.pddl	location-42-969140	location	42	pos-01-01 pos-01-02 pos-01-03 pos-01-04 pos-01-05 pos-01-06 pos-01-07 pos-01-08 pos-02-01 pos-02-05 pos-02-08 pos-02-09 pos-03-01 pos-03-09 pos-04-01 pos-04-03 pos-04-05 pos-04-06 pos-04-09 pos-05-01 pos-05-05 pos-05-09 pos-06-01 pos-06-02 pos-06-08 pos-06-09 pos-07-02 pos-07-05 pos-07-08 pos-08-02 pos-08-03 pos-08-04 pos-08-05 pos-08-08 pos-09-05 pos-09-08 pos-10-05 pos-10-08 pos-11-05 pos-11-06 pos-11-07 pos-11-08
-sokoban-sat11-strips/p09.pddl	location-262-46afa0	location	262	pos-01-15 pos-01-16 pos-01-17 pos-02-01 pos-02-02 pos-02-03 pos-02-04 pos-02-05 pos-02-06 pos-02-07 pos-02-08 pos-02-09 pos-02-10 pos-02-11 pos-02-12 pos-02-13 pos-02-14 pos-02-15 pos-02-17 pos-03-01 pos-03-17 pos-04-01 pos-04-03 pos-04-04 pos-04-05 pos-04-06 pos-04-07 pos-04-08 pos-04-09 pos-04-10 pos-04-11 pos-04-12 pos-04-13 pos-04-14 pos-04-15 pos-04-17 pos-05-01 pos-05-03 pos-05-17 pos-06-01 pos-06-03 pos-06-05 pos-06-06 pos-06-07 pos-06-08 pos-06-09 pos-06-10 pos-06-11 pos-06-12 pos-06-13 pos-06-14 pos-06-15 pos-06-16 pos-06-17 pos-07-01 pos-07-03 pos-07-05 pos-07-17 pos-08-01 pos-08-03 pos-08-05 pos-08-07 pos-08-08 pos-08-09 pos-08-10 pos-08-11 pos-08-12 pos-08-13 pos-08-14 pos-08-15 pos-08-17 pos-09-01 pos-09-03 pos-09-05 pos-09-07 pos-09-15 pos-09-17 pos-10-01 pos-10-03 pos-10-05 pos-10-07 pos-10-09 pos-10-10 pos-10-11 pos-10-12 pos-10-13 pos-10-15 pos-10-17 pos-11-01 pos-11-03 pos-11-05 pos-11-07 pos-11-09 pos-11-13 pos-11-15 pos-11-17 pos-12-01 pos-12-03 pos-12-05 pos-12-07 pos-12-09 pos-12-11 pos-12-13 pos-12-15 pos-12-17 pos-13-01 pos-13-03 pos-13-05 pos-13-07 pos-13-09 pos-13-11 pos-13-13 pos-13-15 pos-13-17 pos-14-01 pos-14-03 pos-14-05 pos-14-07 pos-14-09 pos-14-11 pos-14-13 pos-14-15 pos-14-17 pos-15-01 pos-15-03 pos-15-05 pos-15-07 pos-15-09 pos-15-11 pos-15-13 pos-15-15 pos-15-17 pos-16-01 pos-16-03 pos-16-05 pos-16-07 pos-16-09 pos-16-11 pos-16-13 pos-16-15 pos-16-17 pos-17-01 pos-17-03 pos-17-05 pos-17-07 pos-17-09 pos-17-11 pos-17-13 pos-17-15 pos-17-17 pos-18-01 pos-18-03 pos-18-05 pos-18-07 pos-18-09 pos-18-11 pos-18-13 pos-18-15 pos-18-17 pos-19-01 pos-19-03 pos-19-05 pos-19-07 pos-19-09 pos-19-11 pos-19-13 pos-19-15 pos-19-17 pos-20-01 pos-20-03 pos-20-05 pos-20-07 pos-20-09 pos-20-11 pos-20-13 pos-20-15 pos-20-17 pos-21-01 pos-21-03 pos-21-05 pos-21-07 pos-21-09 pos-21-11 pos-21-13 pos-21-15 pos-21-17 pos-22-01 pos-22-03 pos-22-05 pos-22-07 pos-22-11 pos-22-13 pos-22-15 pos-22-17 pos-23-01 pos-23-03 pos-23-05 pos-23-07 pos-23-08 pos-23-09 pos-23-10 pos-23-11 pos-23-13 pos-23-15 pos-23-17 pos-24-01 pos-24-03 pos-24-05 pos-24-13 pos-24-15 pos-24-17 pos-25-01 pos-25-03 pos-25-05 pos-25-06 pos-25-07 pos-25-08 pos-25-09 pos-25-10 pos-25-11 pos-25-12 pos-25-13 pos-25-15 pos-25-17 pos-26-01 pos-26-03 pos-26-15 pos-26-17 pos-27-01 pos-27-03 pos-27-04 pos-27-05 pos-27-06 pos-27-07 pos-27-08 pos-27-09 pos-27-10 pos-27-11 pos-27-12 pos-27-13 pos-27-14 pos-27-15 pos-27-17 pos-28-01 pos-28-17 pos-29-01 pos-29-02 pos-29-03 pos-29-04 pos-29-05 pos-29-06 pos-29-07 pos-29-08 pos-29-09 pos-29-10 pos-29-11 pos-29-12 pos-29-13 pos-29-14 pos-29-15 pos-29-16 pos-29-17
-sokoban-sat11-strips/p10.pddl	location-52-440295	location	52	pos-01-03 pos-01-04 pos-01-05 pos-01-06 pos-01-07 pos-02-03 pos-02-07 pos-02-08 pos-02-09 pos-02-10 pos-03-03 pos-03-10 pos-04-03 pos-04-04 pos-04-06 pos-04-07 pos-04-08 pos-04-10 pos-05-04 pos-05-08 pos-05-10 pos-06-04 pos-06-10 pos-07-02 pos-07-03 pos-07-04 pos-07-05 pos-07-07 pos-07-08 pos-07-10 pos-08-01 pos-08-02 pos-08-10 pos-09-01 pos-09-05 pos-09-07 pos-09-08 pos-09-09 pos-09-10 pos-10-01 pos-10-07 pos-11-01 pos-11-02 pos-11-06 pos-11-07 pos-12-02 pos-12-06 pos-13-02 pos-13-03 pos-13-04 pos-13-05 pos-13-06
-sokoban-sat11-strips/p11.pddl	location-58-1834bb	location	58	pos-01-01 pos-01-02 pos-01-03 pos-01-04 pos-02-01 pos-02-04 pos-03-01 pos-03-04 pos-04-01 pos-04-04 pos-05-01 pos-05-04 pos-05-05 pos-05-06 pos-05-07 pos-05-08 pos-05-09 pos-05-10 pos-05-11 pos-06-01 pos-06-11 pos-07-01 pos-07-07 pos-07-11 pos-08-01 pos-08-02 pos-08-03 pos-08-04 pos-08-09 pos-08-10 pos-08-11 pos-09-03 pos-09-04 pos-09-05 pos-09-06 pos-09-07 pos-09-09 pos-10-03 pos-10-07 pos-10-09 pos-10-10 pos-11-03 pos-11-10 pos-12-03 pos-12-07 pos-12-10 pos-13-03 pos-13-09 pos-13-10 pos-14-03 pos-14-06 pos-14-07 pos-14-08 pos-14-09 pos-15-03 pos-15-04 pos-15-05 pos-15-06
-sokoban-sat11-strips/p12.pddl	location-48-784bfd	location	48	pos-01-04 pos-01-05 pos-01-06 pos-01-07 pos-02-02 pos-02-03 pos-02-04 pos-02-07 pos-03-02 pos-03-07 pos-04-02 pos-04-04 pos-04-07 pos-05-02 pos-05-04 pos-05-07 pos-06-01 pos-06-02 pos-06-07 pos-07-01 pos-07-05 pos-07-07 pos-07-08 pos-08-01 pos-08-08 pos-09-01 pos-09-02 pos-09-03 pos-09-04 pos-09-08 pos-10-03 pos-10-06 pos-10-07 pos-10-08 pos-11-03 pos-11-06 pos-12-03 pos-12-06 pos-12-07 pos-13-03 pos-13-07 pos-14-03 pos-14-07 pos-15-03 pos-15-04 pos-15-05 pos-15-06 pos-15-07
-sokoban-sat11-strips/p13.pddl	location-56-c5d766	location	56	pos-01-02 pos-01-03 pos-01-04 pos-01-05 pos-01-07 pos-01-08 pos-01-09 pos-01-10 pos-02-01 pos-02-02 pos-02-05 pos-02-06 pos-02-07 pos-02-10 pos-02-11 pos-03-01 pos-03-05 pos-03-07 pos-03-11 pos-04-01 pos-04-11 pos-05-01 pos-05-02 pos-05-03 pos-05-09 pos-05-10 pos-05-11 pos-06-02 pos-06-10 pos-07-01 pos-07-02 pos-07-03 pos-07-09 pos-07-10 pos-07-11 pos-08-01 pos-08-11 pos-09-01 pos-09-05 pos-09-07 pos-09-11 pos-10-01 pos-10-02 pos-10-05 pos-10-06 pos-10-07 pos-10-10 pos-10-11 pos-11-02 pos-11-03 pos-11-04 pos-11-05 pos-11-07 pos-11-08 pos-11-09 pos-11-10
-sokoban-sat11-strips/p13.pddl	location-8-3d08a6	location	8	pos-01-01 pos-01-06 pos-01-11 pos-06-01 pos-06-11 pos-11-01 pos-11-06 pos-11-11
-sokoban-sat11-strips/p14.pddl	location-55-7d2db3	location	55	pos-01-03 pos-01-04 pos-01-05 pos-01-06 pos-01-07 pos-01-08 pos-01-09 pos-01-10 pos-02-01 pos-02-02 pos-02-03 pos-02-06 pos-02-07 pos-02-10 pos-02-11 pos-03-01 pos-03-11 pos-04-01 pos-04-07 pos-04-08 pos-04-11 pos-05-01 pos-05-03 pos-05-05 pos-05-06 pos-05-07 pos-05-08 pos-05-10 pos-05-11 pos-06-01 pos-06-05 pos-06-08 pos-06-11 pos-07-01 pos-07-02 pos-07-03 pos-07-04 pos-07-05 pos-07-06 pos-07-07 pos-07-08 pos-07-11 pos-08-06 pos-08-11 pos-09-06 pos-09-08 pos-09-11 pos-10-06 pos-10-11 pos-11-06 pos-11-07 pos-11-08 pos-11-09 pos-11-10 pos-11-11
-sokoban-sat11-strips/p15.pddl	location-2-7f55a4	location	2	pos-01-09 pos-09-01
-sokoban-sat11-strips/p15.pddl	location-55-0d06da	location	55	pos-01-01 pos-01-02 pos-01-03 pos-01-04 pos-01-05 pos-01-06 pos-01-07 pos-01-08 pos-02-01 pos-02-08 pos-02-09 pos-03-01 pos-03-04 pos-03-05 pos-03-06 pos-03-09 pos-04-01 pos-04-02 pos-04-07 pos-04-09 pos-05-01 pos-05-07 pos-05-09 pos-06-01 pos-06-09 pos-07-01 pos-07-04 pos-07-05 pos-07-07 pos-07-08 pos-07-09 pos-08-01 pos-08-02 pos-08-03 pos-08-04 pos-08-07 pos-09-02 pos-09-03 pos-09-07 pos-10-01 pos-10-02 pos-10-07 pos-11-01 pos-11-06 pos-11-07 pos-12-01 pos-12-05 pos-12-06 pos-13-01 pos-13-04 pos-13-05 pos-14-01 pos-14-02 pos-14-03 pos-14-04
-sokoban-sat11-strips/p16.pddl	location-41-6e5813	location	41	pos-01-04 pos-01-05 pos-01-06 pos-01-07 pos-01-08 pos-02-04 pos-02-08 pos-03-03 pos-03-04 pos-03-08 pos-03-09 pos-04-01 pos-04-02 pos-04-03 pos-04-09 pos-04-10 pos-04-11 pos-05-01 pos-05-11 pos-06-01 pos-06-06 pos-06-11 pos-07-01 pos-07-11 pos-08-01 pos-08-02 pos-08-03 pos-08-09 pos-08-10 pos-08-11 pos-09-03 pos-09-04 pos-09-08 pos-09-09 pos-10-04 pos-10-08 pos-11-04 pos-11-05 pos-11-06 pos-11-07 pos-11-08
-sokoban-sat11-strips/p17.pddl	location-2-a2fd0b	location	2	pos-06-01 pos-11-01
-sokoban-sat11-strips/p17.pddl	location-48-414793	location	48	pos-01-04 pos-01-05 pos-01-06 pos-01-07 pos-01-08 pos-01-09 pos-02-01 pos-02-02 pos-02-03 pos-02-04 pos-02-09 pos-03-01 pos-03-07 pos-03-09 pos-04-01 pos-04-07 pos-04-09 pos-04-10 pos-05-01 pos-05-02 pos-05-04 pos-05-06 pos-05-10 pos-06-02 pos-06-04 pos-06-10 pos-07-01 pos-07-02 pos-07-04 pos-07-09 pos-07-10 pos-08-01 pos-08-05 pos-08-09 pos-09-01 pos-09-06 pos-09-08 pos-09-09 pos-10-01 pos-10-02 pos-10-08 pos-11-02 pos-11-03 pos-11-04 pos-11-05 pos-11-06 pos-11-07 pos-11-08
-sokoban-sat11-strips/p18.pddl	location-3-3b8aa1	location	3	pos-01-09 pos-02-10 pos-03-11
-sokoban-sat11-strips/p18.pddl	location-64-6c6719	location	64	pos-01-02 pos-01-03 pos-01-05 pos-01-06 pos-01-07 pos-01-08 pos-01-10 pos-01-11 pos-01-12 pos-01-13 pos-02-05 pos-02-08 pos-02-09 pos-02-11 pos-02-12 pos-02-13 pos-03-01 pos-03-02 pos-03-03 pos-03-04 pos-03-05 pos-03-09 pos-03-10 pos-03-12 pos-03-13 pos-04-01 pos-04-10 pos-04-11 pos-05-01 pos-05-03 pos-05-05 pos-05-06 pos-05-11 pos-05-12 pos-05-13 pos-06-01 pos-06-05 pos-06-06 pos-06-07 pos-06-13 pos-07-01 pos-07-03 pos-07-05 pos-07-06 pos-07-07 pos-07-08 pos-07-10 pos-07-11 pos-07-13 pos-08-01 pos-08-13 pos-09-01 pos-09-02 pos-09-03 pos-09-04 pos-09-05 pos-09-06 pos-09-07 pos-09-08 pos-09-09 pos-09-10 pos-09-11 pos-09-12 pos-09-13
-sokoban-sat11-strips/p19.pddl	location-37-c0e487	location	37	pos-01-04 pos-01-05 pos-01-06 pos-01-07 pos-02-01 pos-02-02 pos-02-03 pos-02-04 pos-02-07 pos-03-01 pos-03-04 pos-03-07 pos-04-01 pos-04-07 pos-04-08 pos-05-01 pos-05-04 pos-05-08 pos-06-01 pos-06-04 pos-06-08 pos-07-01 pos-07-04 pos-07-08 pos-08-01 pos-08-02 pos-08-04 pos-08-07 pos-08-08 pos-09-02 pos-09-07 pos-10-02 pos-10-03 pos-10-04 pos-10-05 pos-10-06 pos-10-07
-sokoban-sat11-strips/p20.pddl	location-32-ddd225	location	32	pos-1-2 pos-1-3 pos-1-4 pos-1-5 pos-1-6 pos-1-7 pos-1-8 pos-2-1 pos-2-2 pos-2-8 pos-2-9 pos-3-1 pos-3-9 pos-4-1 pos-4-9 pos-5-1 pos-5-9 pos-6-1 pos-6-9 pos-7-1 pos-7-9 pos-8-1 pos-8-2 pos-8-8 pos-8-9 pos-9-2 pos-9-3 pos-9-4 pos-9-5 pos-9-6 pos-9-7 pos-9-8
-sokoban-sat11-strips/p20.pddl	location-4-7c96f4	location	4	pos-1-1 pos-1-9 pos-9-1 pos-9-9
 tpp/p02.pddl	goods-2-78932e	goods	2	goods1 goods2
 tpp/p03.pddl	goods-3-cd7e6e	goods	3	goods1 goods2 goods3
 tpp/p04.pddl	goods-4-f1e0f1	goods	4	goods1 goods2 goods3 goods4
@@ -2712,7 +2613,6 @@ tpp/p30.pddl	truck-3-9a6b17	truck	3	truck6 truck7 truck8
 tpp/p30.pddl	truck-4-ff9ae7	truck	4	truck1 truck2 truck3 truck4
 transport-sat08-strips/p11.pddl	package-2-5cba37	package	2	package-1 package-2
 transport-sat08-strips/p18.pddl	package-2-7b35ea	package	2	package-1 package-12
-transport-sat11-strips/p06.pddl	package-2-7b35ea	package	2	package-1 package-12
 transport-sat11-strips/p11.pddl	package-2-3a4901	package	2	package-20 package-7
 woodworking-sat08-strips/p03.pddl	acolour-2-1b5174	acolour	2	red white
 woodworking-sat08-strips/p03.pddl	part-2-e5a767	part	2	p4 p6
@@ -2729,11 +2629,6 @@ woodworking-sat08-strips/p28.pddl	board-2-b1575e	board	2	b0 b1
 woodworking-sat08-strips/p28.pddl	part-2-2b59be	part	2	p15 p19
 woodworking-sat08-strips/p28.pddl	part-2-d7c50a	part	2	p1 p3
 woodworking-sat08-strips/p30.pddl	part-2-1f4525	part	2	p25 p27
-woodworking-sat11-strips/p02.pddl	part-2-28385e	part	2	p19 p21
-woodworking-sat11-strips/p04.pddl	part-2-2e07c0	part	2	p13 p26
-woodworking-sat11-strips/p07.pddl	board-2-b1575e	board	2	b0 b1
-woodworking-sat11-strips/p07.pddl	part-2-2b59be	part	2	p15 p19
-woodworking-sat11-strips/p07.pddl	part-2-d7c50a	part	2	p1 p3
 woodworking-sat11-strips/p12.pddl	part-2-88d32d	part	2	p12 p24
 woodworking-sat11-strips/p13.pddl	board-2-7ec457	board	2	b7 b8
 woodworking-sat11-strips/p14.pddl	part-2-c88b63	part	2	p1 p22
