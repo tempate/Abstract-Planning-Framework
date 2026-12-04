@@ -1,0 +1,14 @@
+Include <algorithm> for std::find, which GCC 16 no longer pulls in through other headers.
+
+diff --git a/src/search/lifted_heuristic/rules/join.h b/src/search/lifted_heuristic/rules/join.h
+index 05d966f..63e11c6 100644
+--- a/src/search/lifted_heuristic/rules/join.h
++++ b/src/search/lifted_heuristic/rules/join.h
+@@ -5,6 +5,7 @@
+ 
+ #include "../fact.h"
+ 
++#include <algorithm>
+ #include <cassert>
+ #include <utility>
+ #include <unordered_map>

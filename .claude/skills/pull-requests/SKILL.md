@@ -37,7 +37,7 @@ never add a paragraph interpreting the numbers.
 
 - No H1, since the title is the heading.
 - Write the prose without passive voice, colons or semicolons.
-- Name the modes ASP, ASPᵅ, LAMA, LAMAᵅ, LMcut, LMcutᵅ, Powerlifted and Powerliftedᵅ, as the reports do.
+- Name the modes ASP, ASPᵅ, LAMA, LAMAᵅ, LMcut, LMcutᵅ, Powerlifted, Powerliftedᵅ, LiSAT and LiSATᵅ, as the reports do.
 - Keep the `🤖 Generated with [Claude Code](https://claude.com/claude-code)` footer.
 - Draft the body in the scratchpad and apply it with `gh pr edit <n> --body-file <draft>`. Never commit it to the repo.
 - Daniel edits descriptions too, so fetch the live body with `gh pr view <n> --json body -q .body` before every edit and change only your part.

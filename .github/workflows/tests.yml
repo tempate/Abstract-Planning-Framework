@@ -56,6 +56,10 @@ jobs:
             lib/numeric-fast-downward/builds/release64/bin
             lib/plasp/bin/plasp
             lib/powerlifted/builds/release/search/search
+            lib/lisat/builds/release
+
+      - name: Install Boost for LiSAT
+        run: sudo apt-get install -y libboost-program-options-dev
 
       - name: Build what the planner needs
         run: python -m scripts.setup

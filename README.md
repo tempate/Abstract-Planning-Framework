@@ -2,7 +2,7 @@
 
 An experimental framework for comparing classical planning with and without
 abstraction across classical-planning benchmarks, built on Fast Downward, plasp,
-Clingo and Powerlifted.
+Clingo, Powerlifted and LiSAT.
 
 ## Setup
 
@@ -13,8 +13,8 @@ python -m pip install -e ".[dev]"
 python -m scripts.setup
 ```
 
-`scripts.setup` initializes the submodules and builds the seven things pip does
-not install: the pybliss extension, the Fast Downward and Powerlifted release builds, Silvan Sievers'
+`scripts.setup` initializes the submodules and builds the eight things pip does
+not install: the pybliss extension, the Fast Downward, Powerlifted and LiSAT release builds (LiSAT needs Boost's program_options), Silvan Sievers'
 structural symmetries fork of Fast Downward, numeric Fast Downward for resource detection, the
 pinned plasp binary, and cpddl. Numeric Fast Downward
 needs COIN's Clp and Osi, found through `DOWNWARD_COIN_ROOT`, or resource detection
@@ -54,6 +54,7 @@ python -m scripts.planner --help
 | `lmcut` | Fast Downward's A* with LM-cut, length-optimal | `abs-lmcut` |
 | `asp` | ASP, length-optimal with `--optimize` | `abs-asp` |
 | `powerlifted` | Powerlifted, which never grounds the task: alternating BFWS with h^FF, or A* with h^max under `--optimize` | `abs-powerlifted` |
+| `lisat` | LiSAT, which encodes the lifted task in SAT: lengths 10, 25, 50, 100 and 200 in turn, each with an equal share of the 30 minutes, or every length in turn under `--optimize` | `abs-lisat` |
 
 An abstract mode collapses an object class, plans the abstract task with its
 planner, and refines that plan with ASP. `abs-lmcut` and `abs-lmcut-symmetry-pruning` always refine optimally, and
@@ -108,7 +109,7 @@ python -m experiments.figure sat --base origin/main --out before-after.png
   submodule, with the sat track's modes.
 - `--track opt-htg` submits `experiments/htg/opt/` over the same benchmarks,
   with `labyrinth/OPT` in place of `labyrinth/SAT`, and the opt track's modes.
-  Both HTG tracks also run `powerlifted` and `abs-powerlifted`.
+  Both HTG tracks also run `powerlifted`, `abs-powerlifted`, `lisat` and `abs-lisat`.
 - `--track unsat --classes all` submits `experiments/ipc/unsat/symmetries/` over
   unsolve-ipc-2016 through `scripts.unsolvability`, which reports a solvability verdict
   instead of a plan. `ms` and `abs-ms` both search with MS-unsat, Torralba and Hoffmann's
