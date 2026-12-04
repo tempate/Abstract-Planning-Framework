@@ -249,26 +249,6 @@ elevators-opt08-strips/p27.pddl	failed: core.utilities.outcomes.NoSymmetriesErro
 elevators-opt08-strips/p28.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 elevators-opt08-strips/p29.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 elevators-opt08-strips/p30.pddl	[["passenger", ["p1", "p3"]]]
-elevators-opt11-strips/p01.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-elevators-opt11-strips/p02.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-elevators-opt11-strips/p03.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-elevators-opt11-strips/p04.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-elevators-opt11-strips/p05.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-elevators-opt11-strips/p06.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-elevators-opt11-strips/p07.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-elevators-opt11-strips/p08.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-elevators-opt11-strips/p09.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-elevators-opt11-strips/p10.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-elevators-opt11-strips/p11.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-elevators-opt11-strips/p12.pddl	[["passenger", ["p0", "p2"]]]
-elevators-opt11-strips/p13.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-elevators-opt11-strips/p14.pddl	[["passenger", ["p0", "p5"]]]
-elevators-opt11-strips/p15.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-elevators-opt11-strips/p16.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-elevators-opt11-strips/p17.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-elevators-opt11-strips/p18.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-elevators-opt11-strips/p19.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-elevators-opt11-strips/p20.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 floortile-opt11-strips/opt-p01-001.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 floortile-opt11-strips/opt-p01-002.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 floortile-opt11-strips/opt-p02-003.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
@@ -391,9 +371,7 @@ freecell/probfreecell-9-4.pddl	failed: core.utilities.outcomes.NoSymmetriesError
 freecell/probfreecell-9-5.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 ged-opt14-strips/d-1-2.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 ged-opt14-strips/d-1-3.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-ged-opt14-strips/d-1-4.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 ged-opt14-strips/d-1-8.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-ged-opt14-strips/d-2-1.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 ged-opt14-strips/d-2-3.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 ged-opt14-strips/d-2-4.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 ged-opt14-strips/d-2-8.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
@@ -519,9 +497,6 @@ logistics98/prob34.pddl	[["object", ["truck2", "truck8", "truck9"]], ["object", 
 logistics98/prob35.pddl	[["object", ["truck10", "truck6"]], ["object", ["truck13", "truck7"]], ["object", ["truck3", "truck5"]]]
 miconic/s1-0.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 miconic/s1-1.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-miconic/s1-2.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-miconic/s1-3.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-miconic/s1-4.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 miconic/s10-0.pddl	[["object", ["p0", "p7"]]]
 miconic/s10-1.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 miconic/s10-2.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
@@ -812,26 +787,6 @@ openstacks-opt08-strips/p27.pddl	[["order", ["o11", "o17"]], ["order", ["o12", "
 openstacks-opt08-strips/p28.pddl	[["order", ["o16", "o30", "o32"]], ["order", ["o1", "o27"]], ["product", ["p1", "p5"]], ["product", ["p10", "p27"]], ["product", ["p18", "p23"]]]
 openstacks-opt08-strips/p29.pddl	[["order", ["o13", "o20"]], ["order", ["o14", "o6"]], ["order", ["o2", "o27"]], ["product", ["p2", "p8"]], ["product", ["p21", "p24"]], ["product", ["p23", "p7"]]]
 openstacks-opt08-strips/p30.pddl	[["order", ["o12", "o21", "o24"]], ["order", ["o1", "o34"]], ["order", ["o26", "o9"]], ["order", ["o27", "o4"]], ["product", ["p13", "p22"]], ["product", ["p14", "p23"]], ["product", ["p18", "p33"]], ["product", ["p21", "p28"]]]
-openstacks-opt11-strips/p01.pddl	[["order", ["o5", "o8"]], ["order", ["o6", "o7"]], ["product", ["p7", "p8"]]]
-openstacks-opt11-strips/p02.pddl	[["order", ["o1", "o8", "o9"]], ["product", ["p11", "p9"]], ["product", ["p4", "p6"]]]
-openstacks-opt11-strips/p03.pddl	[["order", ["o3", "o4"]], ["order", ["o7", "o9"]], ["product", ["p1", "p8"]], ["product", ["p12", "p5"]], ["product", ["p7", "p9"]]]
-openstacks-opt11-strips/p04.pddl	[["product", ["p1", "p3", "p6", "p8"]], ["order", ["o1", "o11", "o9"]], ["order", ["o2", "o3", "o5"]]]
-openstacks-opt11-strips/p05.pddl	[["order", ["o5", "o9"]], ["product", ["p12", "p13"]]]
-openstacks-opt11-strips/p06.pddl	[["order", ["o1", "o12", "o3"]], ["order", ["o10", "o8"]], ["product", ["p1", "p7"]], ["product", ["p13", "p14"]], ["product", ["p3", "p4"]]]
-openstacks-opt11-strips/p07.pddl	[["order", ["o13", "o4", "o6"]], ["order", ["o12", "o16"]], ["product", ["p1", "p3"]], ["product", ["p7", "p9"]]]
-openstacks-opt11-strips/p08.pddl	[["order", ["o13", "o14", "o17"]], ["product", ["p4", "p6"]]]
-openstacks-opt11-strips/p09.pddl	[["order", ["o10", "o7"]], ["order", ["o15", "o16"]], ["product", ["p12", "p16"]]]
-openstacks-opt11-strips/p10.pddl	[["order", ["o12", "o23"]]]
-openstacks-opt11-strips/p11.pddl	[["order", ["o18", "o19", "o3"]], ["product", ["p10", "p11", "p18"]], ["order", ["o1", "o17"]], ["product", ["p12", "p14"]]]
-openstacks-opt11-strips/p12.pddl	[["order", ["o11", "o7"]], ["order", ["o4", "o6"]], ["product", ["p11", "p20"]], ["product", ["p13", "p17"]]]
-openstacks-opt11-strips/p13.pddl	[["order", ["o13", "o6"]], ["order", ["o20", "o4"]], ["product", ["p1", "p21"]], ["product", ["p16", "p2"]]]
-openstacks-opt11-strips/p14.pddl	[["order", ["o11", "o21", "o22"]], ["order", ["o6", "o7"]], ["product", ["p1", "p16"]], ["product", ["p13", "p6"]], ["product", ["p2", "p5"]]]
-openstacks-opt11-strips/p15.pddl	[["order", ["o21", "o23", "o7"]], ["product", ["p16", "p20", "p22"]], ["order", ["o14", "o17"]], ["order", ["o15", "o3"]], ["product", ["p13", "p4"]], ["product", ["p17", "p3"]], ["product", ["p6", "p7"]]]
-openstacks-opt11-strips/p16.pddl	[["order", ["o1", "o11"]], ["order", ["o17", "o21"]], ["order", ["o18", "o23"]], ["order", ["o2", "o4"]], ["product", ["p13", "p7"]], ["product", ["p16", "p6"]], ["product", ["p17", "p25"]]]
-openstacks-opt11-strips/p17.pddl	[["order", ["o15", "o23"]], ["order", ["o21", "o8"]], ["product", ["p2", "p3"]], ["product", ["p6", "p7"]]]
-openstacks-opt11-strips/p18.pddl	[["order", ["o11", "o15", "o25"]], ["order", ["o12", "o3"]], ["order", ["o13", "o21"]], ["order", ["o16", "o26"]], ["order", ["o23", "o9"]], ["product", ["p16", "p25"]], ["product", ["p17", "p2"]], ["product", ["p18", "p8"]]]
-openstacks-opt11-strips/p19.pddl	[["order", ["o10", "o19"]], ["product", ["p10", "p20"]], ["product", ["p17", "p26"]], ["product", ["p18", "p27"]], ["product", ["p23", "p4"]]]
-openstacks-opt11-strips/p20.pddl	[["order", ["o15", "o21", "o6"]], ["order", ["o1", "o26"]], ["order", ["o22", "o9"]], ["product", ["p13", "p2"]], ["product", ["p4", "p7"]]]
 openstacks-opt14-strips/p20_1.pddl	[["order", ["o18", "o8"]], ["order", ["o3", "o9"]], ["product", ["p10", "p9"]], ["product", ["p18", "p19"]]]
 openstacks-opt14-strips/p20_2.pddl	[["order", ["o12", "o13"]], ["order", ["o3", "o8"]], ["order", ["o4", "o9"]], ["product", ["p10", "p5"]], ["product", ["p11", "p19"]], ["product", ["p6", "p7"]]]
 openstacks-opt14-strips/p20_3.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
@@ -912,26 +867,6 @@ parcprinter-08-strips/p27.pddl	failed: core.utilities.outcomes.NoSymmetriesError
 parcprinter-08-strips/p28.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 parcprinter-08-strips/p29.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 parcprinter-08-strips/p30.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-parcprinter-opt11-strips/p01.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-parcprinter-opt11-strips/p02.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-parcprinter-opt11-strips/p03.pddl	[["location_t", ["lre_rodantray1", "lre_rodantray2", "ure_rodantray1", "ure_rodantray2"]]]
-parcprinter-opt11-strips/p04.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-parcprinter-opt11-strips/p05.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-parcprinter-opt11-strips/p06.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-parcprinter-opt11-strips/p07.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-parcprinter-opt11-strips/p08.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-parcprinter-opt11-strips/p09.pddl	[["location_t", ["lre_rodantray1", "lre_rodantray2", "ure_rodantray1", "ure_rodantray2"]]]
-parcprinter-opt11-strips/p10.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-parcprinter-opt11-strips/p11.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-parcprinter-opt11-strips/p12.pddl	[["location_t", ["lre_rodantray1", "lre_rodantray2", "ure_rodantray1", "ure_rodantray2"]]]
-parcprinter-opt11-strips/p13.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-parcprinter-opt11-strips/p14.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-parcprinter-opt11-strips/p15.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-parcprinter-opt11-strips/p16.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-parcprinter-opt11-strips/p17.pddl	[["location_t", ["lre_rodantray1", "lre_rodantray2", "ure_rodantray1", "ure_rodantray2"]]]
-parcprinter-opt11-strips/p18.pddl	[["location_t", ["lre_rodantray1", "lre_rodantray2", "ure_rodantray1", "ure_rodantray2"]]]
-parcprinter-opt11-strips/p19.pddl	[["location_t", ["lre_rodantray1", "lre_rodantray2", "ure_rodantray1", "ure_rodantray2"]]]
-parcprinter-opt11-strips/p20.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 parking-opt11-strips/pfile03-011.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 parking-opt11-strips/pfile03-012.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 parking-opt11-strips/pfile04-013.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
@@ -1003,25 +938,11 @@ pegsol-08-strips/p28.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDD
 pegsol-08-strips/p29.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 pegsol-08-strips/p30.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 pegsol-opt11-strips/p01.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-pegsol-opt11-strips/p02.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-pegsol-opt11-strips/p03.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-pegsol-opt11-strips/p04.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 pegsol-opt11-strips/p05.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 pegsol-opt11-strips/p06.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 pegsol-opt11-strips/p07.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-pegsol-opt11-strips/p08.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 pegsol-opt11-strips/p09.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-pegsol-opt11-strips/p10.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-pegsol-opt11-strips/p11.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 pegsol-opt11-strips/p12.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-pegsol-opt11-strips/p13.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-pegsol-opt11-strips/p14.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-pegsol-opt11-strips/p15.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-pegsol-opt11-strips/p16.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-pegsol-opt11-strips/p17.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-pegsol-opt11-strips/p18.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-pegsol-opt11-strips/p19.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-pegsol-opt11-strips/p20.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 petri-net-alignment-opt18-strips/p01.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 petri-net-alignment-opt18-strips/p02.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 petri-net-alignment-opt18-strips/p03.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
@@ -1310,34 +1231,12 @@ scanalyzer-08-strips/p19.pddl	failed: core.utilities.outcomes.NoSymmetriesError:
 scanalyzer-08-strips/p20.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 scanalyzer-08-strips/p21.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 scanalyzer-08-strips/p22.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-scanalyzer-08-strips/p23.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-scanalyzer-08-strips/p24.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 scanalyzer-08-strips/p25.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 scanalyzer-08-strips/p26.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 scanalyzer-08-strips/p27.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 scanalyzer-08-strips/p28.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 scanalyzer-08-strips/p29.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 scanalyzer-08-strips/p30.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-scanalyzer-opt11-strips/p01.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-scanalyzer-opt11-strips/p02.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-scanalyzer-opt11-strips/p03.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-scanalyzer-opt11-strips/p04.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-scanalyzer-opt11-strips/p05.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-scanalyzer-opt11-strips/p06.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-scanalyzer-opt11-strips/p07.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-scanalyzer-opt11-strips/p08.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-scanalyzer-opt11-strips/p09.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-scanalyzer-opt11-strips/p10.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-scanalyzer-opt11-strips/p11.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-scanalyzer-opt11-strips/p12.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-scanalyzer-opt11-strips/p13.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-scanalyzer-opt11-strips/p14.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-scanalyzer-opt11-strips/p15.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-scanalyzer-opt11-strips/p16.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-scanalyzer-opt11-strips/p17.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-scanalyzer-opt11-strips/p18.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-scanalyzer-opt11-strips/p19.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-scanalyzer-opt11-strips/p20.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 snake-opt18-strips/p01.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 snake-opt18-strips/p02.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 snake-opt18-strips/p03.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
@@ -1388,26 +1287,6 @@ sokoban-opt08-strips/p27.pddl	[["location", ["pos-01-02", "pos-01-03", "pos-01-0
 sokoban-opt08-strips/p28.pddl	[["location", ["pos-01-04", "pos-01-05", "pos-01-06", "pos-01-07", "pos-02-02", "pos-02-03", "pos-02-04", "pos-02-07", "pos-03-02", "pos-03-07", "pos-04-02", "pos-04-04", "pos-04-07", "pos-05-02", "pos-05-04", "pos-05-07", "pos-06-01", "pos-06-02", "pos-06-07", "pos-07-01", "pos-07-05", "pos-07-07", "pos-07-08", "pos-08-01", "pos-08-08", "pos-09-01", "pos-09-02", "pos-09-03", "pos-09-04", "pos-09-08", "pos-10-03", "pos-10-06", "pos-10-07", "pos-10-08", "pos-11-03", "pos-11-06", "pos-12-03", "pos-12-06", "pos-12-07", "pos-13-03", "pos-13-07", "pos-14-03", "pos-14-07", "pos-15-03", "pos-15-04", "pos-15-05", "pos-15-06", "pos-15-07"]]]
 sokoban-opt08-strips/p29.pddl	[["location", ["pos-01-04", "pos-01-05", "pos-01-06", "pos-01-07", "pos-01-08", "pos-02-04", "pos-02-08", "pos-03-03", "pos-03-04", "pos-03-08", "pos-03-09", "pos-04-01", "pos-04-02", "pos-04-03", "pos-04-09", "pos-04-10", "pos-04-11", "pos-05-01", "pos-05-11", "pos-06-01", "pos-06-06", "pos-06-11", "pos-07-01", "pos-07-11", "pos-08-01", "pos-08-02", "pos-08-03", "pos-08-09", "pos-08-10", "pos-08-11", "pos-09-03", "pos-09-04", "pos-09-08", "pos-09-09", "pos-10-04", "pos-10-08", "pos-11-04", "pos-11-05", "pos-11-06", "pos-11-07", "pos-11-08"]]]
 sokoban-opt08-strips/p30.pddl	[["location", ["pos-1-2", "pos-1-3", "pos-1-4", "pos-1-5", "pos-1-6", "pos-1-7", "pos-1-8", "pos-2-1", "pos-2-2", "pos-2-8", "pos-2-9", "pos-3-1", "pos-3-9", "pos-4-1", "pos-4-9", "pos-5-1", "pos-5-9", "pos-6-1", "pos-6-9", "pos-7-1", "pos-7-9", "pos-8-1", "pos-8-2", "pos-8-8", "pos-8-9", "pos-9-2", "pos-9-3", "pos-9-4", "pos-9-5", "pos-9-6", "pos-9-7", "pos-9-8"]], ["location", ["pos-1-1", "pos-1-9", "pos-9-1", "pos-9-9"]]]
-sokoban-opt11-strips/p01.pddl	[["location", ["pos-1-2", "pos-1-3", "pos-1-4", "pos-1-5", "pos-1-6", "pos-2-1", "pos-2-2", "pos-2-6", "pos-2-7", "pos-3-1", "pos-3-7", "pos-4-1", "pos-4-7", "pos-5-1", "pos-5-2", "pos-5-5", "pos-5-6", "pos-5-7", "pos-6-2", "pos-6-5", "pos-7-2", "pos-7-3", "pos-7-4", "pos-7-5"]], ["location", ["pos-1-1", "pos-1-7"]]]
-sokoban-opt11-strips/p02.pddl	[["location", ["pos-01-04", "pos-01-05", "pos-01-06", "pos-01-07", "pos-02-04", "pos-02-07", "pos-03-01", "pos-03-02", "pos-03-03", "pos-03-04", "pos-03-07", "pos-04-01", "pos-04-04", "pos-04-07", "pos-04-08", "pos-04-09", "pos-04-10", "pos-04-11", "pos-05-01", "pos-05-04", "pos-05-05", "pos-05-07", "pos-05-08", "pos-05-11", "pos-06-01", "pos-06-11", "pos-07-01", "pos-07-05", "pos-07-07", "pos-07-08", "pos-07-11", "pos-08-01", "pos-08-02", "pos-08-03", "pos-08-04", "pos-08-05", "pos-08-08", "pos-08-10", "pos-08-11", "pos-09-05", "pos-09-10", "pos-10-05", "pos-10-08", "pos-10-09", "pos-10-10", "pos-11-05", "pos-11-06", "pos-11-07", "pos-11-08"]]]
-sokoban-opt11-strips/p03.pddl	[["location", ["pos-1-1", "pos-1-2", "pos-1-3", "pos-1-4", "pos-1-5", "pos-1-6", "pos-1-7", "pos-2-1", "pos-2-4", "pos-2-7", "pos-3-1", "pos-3-7", "pos-4-1", "pos-4-4", "pos-4-7", "pos-5-1", "pos-5-2", "pos-5-4", "pos-5-6", "pos-5-7", "pos-6-1", "pos-6-4", "pos-6-7", "pos-6-8", "pos-7-1", "pos-7-8", "pos-8-1", "pos-8-4", "pos-8-8", "pos-9-1", "pos-9-2", "pos-9-3", "pos-9-4", "pos-9-5", "pos-9-6", "pos-9-7", "pos-9-8"]]]
-sokoban-opt11-strips/p04.pddl	[["location", ["pos-01-01", "pos-01-02", "pos-01-03", "pos-01-04", "pos-01-05", "pos-01-06", "pos-02-01", "pos-02-06", "pos-03-01", "pos-03-06", "pos-04-01", "pos-04-06", "pos-05-01", "pos-05-04", "pos-05-05", "pos-05-06", "pos-06-01", "pos-06-02", "pos-06-05", "pos-07-02", "pos-07-05", "pos-08-01", "pos-08-02", "pos-08-05", "pos-09-01", "pos-09-05", "pos-10-01", "pos-10-03", "pos-10-05", "pos-11-01", "pos-11-05", "pos-12-01", "pos-12-02", "pos-12-03", "pos-12-04", "pos-12-05"]]]
-sokoban-opt11-strips/p05.pddl	[["location", ["pos-01-02", "pos-01-03", "pos-01-04", "pos-01-05", "pos-02-02", "pos-02-05", "pos-02-06", "pos-02-07", "pos-02-08", "pos-03-02", "pos-03-08", "pos-03-09", "pos-03-10", "pos-04-02", "pos-04-04", "pos-04-10", "pos-05-02", "pos-05-04", "pos-05-07", "pos-05-08", "pos-05-10", "pos-06-02", "pos-06-04", "pos-06-10", "pos-07-02", "pos-07-05", "pos-07-09", "pos-07-10", "pos-08-01", "pos-08-02", "pos-08-06", "pos-08-07", "pos-08-08", "pos-08-09", "pos-09-01", "pos-09-06", "pos-10-01", "pos-10-03", "pos-10-06", "pos-11-01", "pos-11-06", "pos-12-01", "pos-12-02", "pos-12-03", "pos-12-04", "pos-12-05", "pos-12-06"]]]
-sokoban-opt11-strips/p06.pddl	[["location", ["pos-01-01", "pos-01-02", "pos-01-03", "pos-01-04", "pos-01-05", "pos-01-06", "pos-01-07", "pos-01-08", "pos-01-09", "pos-02-01", "pos-02-09", "pos-03-01", "pos-03-03", "pos-03-06", "pos-03-07", "pos-03-09", "pos-04-01", "pos-04-03", "pos-04-09", "pos-05-01", "pos-05-04", "pos-05-05", "pos-05-07", "pos-05-09", "pos-06-01", "pos-06-07", "pos-06-09", "pos-07-02", "pos-07-03", "pos-07-05", "pos-07-07", "pos-07-09", "pos-08-01", "pos-08-05", "pos-08-07", "pos-08-09", "pos-09-01", "pos-09-03", "pos-09-05", "pos-09-09", "pos-10-01", "pos-10-03", "pos-10-06", "pos-10-09", "pos-11-01", "pos-11-04", "pos-11-07", "pos-11-09", "pos-12-02", "pos-12-05", "pos-12-09", "pos-13-03", "pos-13-06", "pos-13-07", "pos-13-09", "pos-14-04", "pos-14-09", "pos-15-05", "pos-15-06", "pos-15-07", "pos-15-08", "pos-15-09"]]]
-sokoban-opt11-strips/p07.pddl	[["location", ["pos-01-02", "pos-01-03", "pos-01-04", "pos-01-05", "pos-02-01", "pos-02-02", "pos-02-05", "pos-03-01", "pos-03-05", "pos-03-06", "pos-04-01", "pos-04-06", "pos-04-07", "pos-04-08", "pos-04-09", "pos-05-01", "pos-05-09", "pos-06-01", "pos-06-05", "pos-06-06", "pos-06-09", "pos-07-01", "pos-07-02", "pos-07-03", "pos-07-04", "pos-07-05", "pos-07-08", "pos-07-09", "pos-08-05", "pos-08-08", "pos-09-05", "pos-09-08", "pos-10-05", "pos-10-06", "pos-10-07", "pos-10-08"]]]
-sokoban-opt11-strips/p08.pddl	[["location", ["pos-01-02", "pos-01-03", "pos-01-04", "pos-01-05", "pos-02-02", "pos-02-05", "pos-02-06", "pos-02-07", "pos-02-08", "pos-03-01", "pos-03-02", "pos-03-05", "pos-03-08", "pos-04-01", "pos-04-05", "pos-04-08", "pos-05-01", "pos-05-08", "pos-06-01", "pos-06-05", "pos-06-07", "pos-06-08", "pos-07-01", "pos-07-02", "pos-07-04", "pos-07-07", "pos-08-01", "pos-08-04", "pos-08-06", "pos-08-07", "pos-09-01", "pos-09-06", "pos-10-01", "pos-10-04", "pos-10-05", "pos-10-06", "pos-11-01", "pos-11-02", "pos-11-03", "pos-11-04"]]]
-sokoban-opt11-strips/p09.pddl	[["location", ["pos-01-04", "pos-01-05", "pos-01-06", "pos-01-07", "pos-01-08", "pos-01-09", "pos-01-10", "pos-02-03", "pos-02-04", "pos-02-10", "pos-02-11", "pos-03-03", "pos-03-06", "pos-03-07", "pos-03-08", "pos-03-11", "pos-03-12", "pos-03-13", "pos-03-14", "pos-04-01", "pos-04-02", "pos-04-03", "pos-04-05", "pos-04-09", "pos-04-14", "pos-05-01", "pos-05-14", "pos-06-01", "pos-06-02", "pos-06-03", "pos-06-05", "pos-06-09", "pos-06-14", "pos-07-03", "pos-07-06", "pos-07-07", "pos-07-08", "pos-07-11", "pos-07-12", "pos-07-13", "pos-07-14", "pos-08-03", "pos-08-04", "pos-08-10", "pos-08-11", "pos-09-04", "pos-09-05", "pos-09-06", "pos-09-07", "pos-09-08", "pos-09-09", "pos-09-10"]]]
-sokoban-opt11-strips/p10.pddl	[["location", ["pos-1-1", "pos-1-2", "pos-1-3", "pos-1-4", "pos-1-5", "pos-1-6", "pos-1-7", "pos-1-8", "pos-2-1", "pos-2-8", "pos-3-1", "pos-3-8", "pos-4-1", "pos-4-8", "pos-5-1", "pos-5-8", "pos-6-1", "pos-6-8", "pos-7-1", "pos-7-8", "pos-8-1", "pos-8-2", "pos-8-3", "pos-8-4", "pos-8-5", "pos-8-6", "pos-8-7", "pos-8-8"]]]
-sokoban-opt11-strips/p11.pddl	[["location", ["pos-1-4", "pos-1-5", "pos-1-6", "pos-1-7", "pos-2-4", "pos-2-7", "pos-3-1", "pos-3-2", "pos-3-3", "pos-3-4", "pos-3-7", "pos-4-1", "pos-4-7", "pos-4-8", "pos-4-9", "pos-5-1", "pos-5-9", "pos-6-1", "pos-6-2", "pos-6-3", "pos-6-9", "pos-7-3", "pos-7-6", "pos-7-7", "pos-7-8", "pos-7-9", "pos-8-3", "pos-8-6", "pos-9-3", "pos-9-4", "pos-9-5", "pos-9-6"]]]
-sokoban-opt11-strips/p12.pddl	[["location", ["pos-01-15", "pos-01-16", "pos-01-17", "pos-02-01", "pos-02-02", "pos-02-03", "pos-02-04", "pos-02-05", "pos-02-06", "pos-02-07", "pos-02-08", "pos-02-09", "pos-02-10", "pos-02-11", "pos-02-12", "pos-02-13", "pos-02-14", "pos-02-15", "pos-02-17", "pos-03-01", "pos-03-17", "pos-04-01", "pos-04-03", "pos-04-04", "pos-04-05", "pos-04-06", "pos-04-07", "pos-04-08", "pos-04-09", "pos-04-10", "pos-04-11", "pos-04-12", "pos-04-13", "pos-04-14", "pos-04-15", "pos-04-17", "pos-05-01", "pos-05-03", "pos-05-17", "pos-06-01", "pos-06-03", "pos-06-05", "pos-06-06", "pos-06-07", "pos-06-08", "pos-06-09", "pos-06-10", "pos-06-11", "pos-06-12", "pos-06-13", "pos-06-14", "pos-06-15", "pos-06-16", "pos-06-17", "pos-07-01", "pos-07-03", "pos-07-05", "pos-07-17", "pos-08-01", "pos-08-03", "pos-08-05", "pos-08-07", "pos-08-08", "pos-08-09", "pos-08-10", "pos-08-11", "pos-08-12", "pos-08-13", "pos-08-14", "pos-08-15", "pos-08-17", "pos-09-01", "pos-09-03", "pos-09-05", "pos-09-07", "pos-09-15", "pos-09-17", "pos-10-01", "pos-10-03", "pos-10-05", "pos-10-07", "pos-10-09", "pos-10-10", "pos-10-11", "pos-10-12", "pos-10-13", "pos-10-15", "pos-10-17", "pos-11-01", "pos-11-03", "pos-11-05", "pos-11-07", "pos-11-09", "pos-11-13", "pos-11-15", "pos-11-17", "pos-12-01", "pos-12-03", "pos-12-05", "pos-12-07", "pos-12-09", "pos-12-11", "pos-12-13", "pos-12-15", "pos-12-17", "pos-13-01", "pos-13-03", "pos-13-05", "pos-13-07", "pos-13-09", "pos-13-11", "pos-13-13", "pos-13-15", "pos-13-17", "pos-14-01", "pos-14-03", "pos-14-05", "pos-14-07", "pos-14-09", "pos-14-11", "pos-14-13", "pos-14-15", "pos-14-17", "pos-15-01", "pos-15-03", "pos-15-05", "pos-15-07", "pos-15-09", "pos-15-11", "pos-15-13", "pos-15-15", "pos-15-17", "pos-16-01", "pos-16-03", "pos-16-05", "pos-16-07", "pos-16-09", "pos-16-11", "pos-16-13", "pos-16-15", "pos-16-17", "pos-17-01", "pos-17-03", "pos-17-05", "pos-17-07", "pos-17-09", "pos-17-11", "pos-17-13", "pos-17-15", "pos-17-17", "pos-18-01", "pos-18-03", "pos-18-05", "pos-18-07", "pos-18-09", "pos-18-11", "pos-18-13", "pos-18-15", "pos-18-17", "pos-19-01", "pos-19-03", "pos-19-05", "pos-19-07", "pos-19-09", "pos-19-11", "pos-19-13", "pos-19-15", "pos-19-17", "pos-20-01", "pos-20-03", "pos-20-05", "pos-20-07", "pos-20-09", "pos-20-11", "pos-20-13", "pos-20-15", "pos-20-17", "pos-21-01", "pos-21-03", "pos-21-05", "pos-21-07", "pos-21-09", "pos-21-11", "pos-21-13", "pos-21-15", "pos-21-17", "pos-22-01", "pos-22-03", "pos-22-05", "pos-22-07", "pos-22-11", "pos-22-13", "pos-22-15", "pos-22-17", "pos-23-01", "pos-23-03", "pos-23-05", "pos-23-07", "pos-23-08", "pos-23-09", "pos-23-10", "pos-23-11", "pos-23-13", "pos-23-15", "pos-23-17", "pos-24-01", "pos-24-03", "pos-24-05", "pos-24-13", "pos-24-15", "pos-24-17", "pos-25-01", "pos-25-03", "pos-25-05", "pos-25-06", "pos-25-07", "pos-25-08", "pos-25-09", "pos-25-10", "pos-25-11", "pos-25-12", "pos-25-13", "pos-25-15", "pos-25-17", "pos-26-01", "pos-26-03", "pos-26-15", "pos-26-17", "pos-27-01", "pos-27-03", "pos-27-04", "pos-27-05", "pos-27-06", "pos-27-07", "pos-27-08", "pos-27-09", "pos-27-10", "pos-27-11", "pos-27-12", "pos-27-13", "pos-27-14", "pos-27-15", "pos-27-17", "pos-28-01", "pos-28-17", "pos-29-01", "pos-29-02", "pos-29-03", "pos-29-04", "pos-29-05", "pos-29-06", "pos-29-07", "pos-29-08", "pos-29-09", "pos-29-10", "pos-29-11", "pos-29-12", "pos-29-13", "pos-29-14", "pos-29-15", "pos-29-16", "pos-29-17"]]]
-sokoban-opt11-strips/p13.pddl	[["location", ["pos-01-01", "pos-01-02", "pos-01-03", "pos-01-04", "pos-01-05", "pos-01-06", "pos-01-07", "pos-01-08", "pos-02-01", "pos-02-05", "pos-02-08", "pos-02-09", "pos-02-10", "pos-02-11", "pos-03-01", "pos-03-11", "pos-04-01", "pos-04-05", "pos-04-11", "pos-05-01", "pos-05-02", "pos-05-03", "pos-05-04", "pos-05-09", "pos-05-10", "pos-05-11", "pos-06-04", "pos-06-09", "pos-07-04", "pos-07-05", "pos-07-06", "pos-07-07", "pos-07-08", "pos-07-09"]]]
-sokoban-opt11-strips/p14.pddl	[["location", ["pos-01-01", "pos-01-02", "pos-01-04", "pos-01-05", "pos-01-06", "pos-01-07", "pos-01-08", "pos-01-09", "pos-02-01", "pos-02-02", "pos-02-03", "pos-02-04", "pos-02-09", "pos-03-02", "pos-03-09", "pos-04-01", "pos-04-02", "pos-04-04", "pos-04-08", "pos-04-09", "pos-05-01", "pos-05-05", "pos-05-07", "pos-05-08", "pos-06-01", "pos-06-05", "pos-06-08", "pos-07-01", "pos-07-02", "pos-07-08", "pos-08-02", "pos-08-05", "pos-08-08", "pos-09-02", "pos-09-05", "pos-09-06", "pos-09-07", "pos-09-08", "pos-10-02", "pos-10-03", "pos-10-04", "pos-10-05"]], ["location", ["pos-01-03", "pos-03-01"]]]
-sokoban-opt11-strips/p15.pddl	[["location", ["pos-01-01", "pos-01-02", "pos-01-03", "pos-01-04", "pos-01-05", "pos-02-01", "pos-02-05", "pos-02-06", "pos-03-01", "pos-03-03", "pos-03-06", "pos-03-07", "pos-04-01", "pos-04-04", "pos-04-07", "pos-05-01", "pos-05-05", "pos-05-07", "pos-06-01", "pos-06-05", "pos-06-07", "pos-07-01", "pos-07-02", "pos-07-04", "pos-07-07", "pos-08-01", "pos-08-07", "pos-09-01", "pos-09-04", "pos-09-07", "pos-10-01", "pos-10-04", "pos-10-07", "pos-11-01", "pos-11-02", "pos-11-03", "pos-11-04", "pos-11-07", "pos-12-04", "pos-12-07", "pos-13-04", "pos-13-07", "pos-14-04", "pos-14-07", "pos-15-04", "pos-15-05", "pos-15-06", "pos-15-07"]]]
-sokoban-opt11-strips/p16.pddl	[["location", ["pos-01-02", "pos-01-03", "pos-01-04", "pos-01-05", "pos-02-02", "pos-02-05", "pos-03-02", "pos-03-05", "pos-03-06", "pos-03-07", "pos-03-08", "pos-03-09", "pos-03-10", "pos-04-02", "pos-04-10", "pos-05-02", "pos-05-03", "pos-05-05", "pos-05-06", "pos-05-07", "pos-05-10", "pos-06-02", "pos-06-03", "pos-06-09", "pos-06-10", "pos-07-02", "pos-07-09", "pos-08-02", "pos-08-04", "pos-08-09", "pos-09-01", "pos-09-02", "pos-09-04", "pos-09-05", "pos-09-06", "pos-09-07", "pos-09-09", "pos-10-01", "pos-10-09", "pos-11-01", "pos-11-05", "pos-11-06", "pos-11-09", "pos-12-01", "pos-12-02", "pos-12-03", "pos-12-04", "pos-12-05", "pos-12-06", "pos-12-07", "pos-12-08", "pos-12-09"]]]
-sokoban-opt11-strips/p17.pddl	[["location", ["pos-01-01", "pos-01-02", "pos-01-03", "pos-01-04", "pos-02-01", "pos-02-04", "pos-02-05", "pos-02-06", "pos-02-07", "pos-02-08", "pos-02-09", "pos-02-10", "pos-03-01", "pos-03-10", "pos-04-01", "pos-04-05", "pos-04-06", "pos-04-10", "pos-05-01", "pos-05-06", "pos-05-09", "pos-05-10", "pos-06-01", "pos-06-02", "pos-06-09", "pos-07-02", "pos-07-03", "pos-07-06", "pos-07-09", "pos-08-03", "pos-08-04", "pos-08-05", "pos-08-06", "pos-08-07", "pos-08-08", "pos-08-09"]]]
-sokoban-opt11-strips/p18.pddl	[["location", ["pos-1-1", "pos-1-2", "pos-1-3", "pos-1-4", "pos-1-5", "pos-1-6", "pos-1-7", "pos-1-8", "pos-2-1", "pos-2-8", "pos-3-1", "pos-3-8", "pos-4-1", "pos-4-8", "pos-5-1", "pos-5-8", "pos-6-1", "pos-6-8", "pos-7-1", "pos-7-8", "pos-8-1", "pos-8-2", "pos-8-3", "pos-8-4", "pos-8-5", "pos-8-6", "pos-8-7", "pos-8-8"]]]
-sokoban-opt11-strips/p19.pddl	[["location", ["pos-01-02", "pos-01-03", "pos-01-04", "pos-01-05", "pos-02-01", "pos-02-02", "pos-02-05", "pos-02-07", "pos-02-08", "pos-02-09", "pos-02-10", "pos-03-01", "pos-03-05", "pos-03-06", "pos-03-07", "pos-03-10", "pos-04-01", "pos-04-10", "pos-05-01", "pos-05-05", "pos-05-06", "pos-05-07", "pos-05-10", "pos-06-01", "pos-06-02", "pos-06-07", "pos-06-09", "pos-06-10", "pos-07-02", "pos-07-03", "pos-07-10", "pos-08-03", "pos-08-04", "pos-08-10", "pos-09-04", "pos-09-05", "pos-09-08", "pos-09-09", "pos-09-10", "pos-10-05", "pos-10-06", "pos-10-07", "pos-10-08"]]]
-sokoban-opt11-strips/p20.pddl	[["location", ["pos-02-02", "pos-02-03", "pos-02-04", "pos-02-05", "pos-02-06", "pos-02-07", "pos-02-08", "pos-02-09", "pos-03-01", "pos-03-02", "pos-03-09", "pos-03-10", "pos-04-01", "pos-04-10", "pos-05-01", "pos-05-10", "pos-06-01", "pos-06-02", "pos-06-03", "pos-06-04", "pos-06-05", "pos-06-06", "pos-06-07", "pos-06-10", "pos-07-07", "pos-07-08", "pos-07-09", "pos-07-10"]]]
 termes-opt18-strips/p01.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 termes-opt18-strips/p02.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 termes-opt18-strips/p03.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
@@ -1475,16 +1354,6 @@ tidybot-opt14-strips/p07.pddl	failed: core.utilities.outcomes.NoSymmetriesError:
 tidybot-opt14-strips/p08.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 tidybot-opt14-strips/p09.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 tidybot-opt14-strips/p10.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-tidybot-opt14-strips/p11.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-tidybot-opt14-strips/p12.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-tidybot-opt14-strips/p13.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-tidybot-opt14-strips/p14.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-tidybot-opt14-strips/p15.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-tidybot-opt14-strips/p16.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-tidybot-opt14-strips/p17.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-tidybot-opt14-strips/p18.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-tidybot-opt14-strips/p19.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-tidybot-opt14-strips/p20.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 tpp/p01.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 tpp/p02.pddl	[["goods", ["goods1", "goods2"]]]
 tpp/p03.pddl	[["goods", ["goods1", "goods2", "goods3"]]]
@@ -1545,12 +1414,6 @@ transport-opt08-strips/p27.pddl	failed: core.utilities.outcomes.NoSymmetriesErro
 transport-opt08-strips/p28.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 transport-opt08-strips/p29.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 transport-opt08-strips/p30.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-transport-opt11-strips/p01.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-transport-opt11-strips/p02.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-transport-opt11-strips/p03.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-transport-opt11-strips/p04.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-transport-opt11-strips/p05.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-transport-opt11-strips/p06.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 transport-opt11-strips/p07.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 transport-opt11-strips/p08.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 transport-opt11-strips/p09.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
@@ -1561,10 +1424,6 @@ transport-opt11-strips/p13.pddl	failed: core.utilities.outcomes.NoSymmetriesErro
 transport-opt11-strips/p14.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 transport-opt11-strips/p15.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 transport-opt11-strips/p16.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-transport-opt11-strips/p17.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-transport-opt11-strips/p18.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-transport-opt11-strips/p19.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-transport-opt11-strips/p20.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 transport-opt14-strips/p01.pddl	[["package", ["package-1", "package-2"]]]
 transport-opt14-strips/p02.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 transport-opt14-strips/p03.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
@@ -1584,7 +1443,6 @@ transport-opt14-strips/p16.pddl	failed: core.utilities.outcomes.NoSymmetriesErro
 transport-opt14-strips/p17.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 transport-opt14-strips/p18.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 transport-opt14-strips/p19.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-transport-opt14-strips/p20.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 trucks-strips/p01.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 trucks-strips/p02.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 trucks-strips/p03.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
@@ -1641,8 +1499,6 @@ visitall-opt14-strips/p-05-6.pddl	failed: core.utilities.outcomes.NoSymmetriesEr
 visitall-opt14-strips/p-05-7.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 visitall-opt14-strips/p-05-8.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 visitall-opt14-strips/p-05-9.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-visitall-opt14-strips/p-1-10.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-visitall-opt14-strips/p-1-11.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 visitall-opt14-strips/p-1-12.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 visitall-opt14-strips/p-1-13.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 visitall-opt14-strips/p-1-14.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
@@ -1650,11 +1506,6 @@ visitall-opt14-strips/p-1-15.pddl	failed: core.utilities.outcomes.NoSymmetriesEr
 visitall-opt14-strips/p-1-16.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 visitall-opt14-strips/p-1-17.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 visitall-opt14-strips/p-1-18.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-visitall-opt14-strips/p-1-5.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-visitall-opt14-strips/p-1-6.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-visitall-opt14-strips/p-1-7.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-visitall-opt14-strips/p-1-8.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-visitall-opt14-strips/p-1-9.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 woodworking-opt08-strips/p01.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 woodworking-opt08-strips/p02.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 woodworking-opt08-strips/p03.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
@@ -1685,26 +1536,6 @@ woodworking-opt08-strips/p27.pddl	[["board", ["b1", "b2"]], ["acolour", ["blue",
 woodworking-opt08-strips/p28.pddl	[["acolour", ["black", "red", "white"]], ["part", ["p0", "p1"]]]
 woodworking-opt08-strips/p29.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 woodworking-opt08-strips/p30.pddl	[["acolour", ["black", "white"]]]
-woodworking-opt11-strips/p01.pddl	[["acolour", ["red", "white"]]]
-woodworking-opt11-strips/p02.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-woodworking-opt11-strips/p03.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-woodworking-opt11-strips/p04.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-woodworking-opt11-strips/p05.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-woodworking-opt11-strips/p06.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-woodworking-opt11-strips/p07.pddl	[["acolour", ["black", "red", "white"]]]
-woodworking-opt11-strips/p08.pddl	[["acolour", ["green", "mauve"]], ["part", ["p3", "p5"]]]
-woodworking-opt11-strips/p09.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-woodworking-opt11-strips/p10.pddl	[["acolour", ["black", "green"]]]
-woodworking-opt11-strips/p11.pddl	[["acolour", ["black", "mauve"]]]
-woodworking-opt11-strips/p12.pddl	[["acolour", ["red", "white"]]]
-woodworking-opt11-strips/p13.pddl	[["acolour", ["green", "mauve", "red"]]]
-woodworking-opt11-strips/p14.pddl	[["board", ["b1", "b2"]], ["acolour", ["blue", "mauve"]]]
-woodworking-opt11-strips/p15.pddl	[["acolour", ["blue", "red"]]]
-woodworking-opt11-strips/p16.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-woodworking-opt11-strips/p17.pddl	[["acolour", ["black", "red", "white"]], ["part", ["p0", "p1"]]]
-woodworking-opt11-strips/p18.pddl	[["acolour", ["black", "blue"]], ["part", ["p1", "p7"]]]
-woodworking-opt11-strips/p19.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-woodworking-opt11-strips/p20.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 zenotravel/p01.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 zenotravel/p02.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 zenotravel/p03.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes

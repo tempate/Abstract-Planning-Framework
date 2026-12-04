@@ -61,3 +61,18 @@ SUITE = [
     "visitall-multidimensional/5-dim-visitall-FAR-g2",
     "visitall-multidimensional/5-dim-visitall-FAR-g3",
 ]
+
+# Problems that state the same task as an earlier one of SUITE, domain included, up to names, comments,
+# whitespace, case and the order of atoms, objects and actions. Every track leaves them out.
+# Each maps to the problem it copies, which stays.
+DUPLICATES = {
+    ("genome-edit-distance", "d-1-4.pddl"): ("genome-edit-distance", "d-1-2.pddl"),
+    ("genome-edit-distance", "d-2-1.pddl"): ("genome-edit-distance", "d-1-2.pddl"),
+    ("genome-edit-distance", "d-4-1.pddl"): ("genome-edit-distance", "d-1-2.pddl"),
+    ("genome-edit-distance-positional", "d-1-4.pddl"): ("genome-edit-distance-positional", "d-1-2.pddl"),
+    ("genome-edit-distance-positional", "d-2-1.pddl"): ("genome-edit-distance-positional", "d-1-2.pddl"),
+    ("genome-edit-distance-positional", "d-4-1.pddl"): ("genome-edit-distance-positional", "d-1-2.pddl"),
+    ("genome-edit-distance-split", "d-1-4.pddl"): ("genome-edit-distance-split", "d-1-2.pddl"),
+    ("genome-edit-distance-split", "d-2-1.pddl"): ("genome-edit-distance-split", "d-1-2.pddl"),
+    ("genome-edit-distance-split", "d-4-1.pddl"): ("genome-edit-distance-split", "d-1-2.pddl"),
+}

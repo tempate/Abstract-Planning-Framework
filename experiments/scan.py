@@ -99,7 +99,7 @@ def main():
         tasks = sorted(track.runnable())
         output, script, write = track.classes_file, RANK, _write_classes
     else:
-        tasks = sorted(_suite_problems(track.benchmarks_dir, track.suite))
+        tasks = sorted(_suite_problems(track.benchmarks_dir, track.suite, track.duplicates))
         output, script, write = track.runnable_file, DISCOVER, _write_problems
     log_file = output.with_suffix(".log")
 
@@ -127,7 +127,7 @@ def _submit(track_name, track, domains, keep_classes=False):
             raise SystemExit(f"Not in this track's suite: {', '.join(unknown)}")
         suite = [domain_name for domain_name in suite if domain_name in domains]
 
-    tasks = sorted(_suite_problems(track.benchmarks_dir, suite))
+    tasks = sorted(_suite_problems(track.benchmarks_dir, suite, track.duplicates))
     directory = _task_dir(track_name)
 
     if keep_classes:
@@ -168,7 +168,7 @@ def _collect(track_name, track):
 
     # A problem another track scanned over the same benchmarks has the same classes,
     # so a track whose suite overlaps another's submits only the problems it adds.
-    suite = {_name(task) for task in _suite_problems(track.benchmarks_dir, track.suite)}
+    suite = {_name(task) for task in _suite_problems(track.benchmarks_dir, track.suite, track.duplicates)}
     source = track.source
     for other_name, other in TRACKS.items():
         if other.benchmarks_dir == track.benchmarks_dir and other.source == source:
@@ -190,11 +190,14 @@ def _task_dir(track_name):
     return RESULTS_DIR / "scan" / track_name.replace("/", "-")
 
 
-def _suite_problems(benchmarks_dir, suite):
+def _suite_problems(benchmarks_dir, suite, duplicates):
     for domain_name in suite:
         directory = Path(benchmarks_dir) / domain_name
         for problem in sorted(directory.glob("*.pddl")):
-            if not is_domain_file(problem.name) and not has_other_status(problem.name):
+            if is_domain_file(problem.name) or has_other_status(problem.name):
+                continue
+            # A copy of an earlier problem would count twice in every table.
+            if (domain_name, problem.name) not in duplicates:
                 yield domain_name, problem.name
 
 
