@@ -67,10 +67,8 @@ bag-transport/prob21.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDD
 bag-transport/prob22.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 bag-transport/prob23.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 bag-transport/prob24.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-bag-transport/prob25.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 bag-transport/prob26.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 bag-transport/prob27.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-bag-transport/prob28.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 bag-transport/prob29.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 bottleneck/prob01.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 bottleneck/prob02.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes

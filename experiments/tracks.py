@@ -2,7 +2,7 @@
 
 import re
 from collections import defaultdict
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from pathlib import Path
 
 from experiments.htg.opt import suite as htg_opt
@@ -36,8 +36,9 @@ class Track:
     driver: str = "scripts.planner"
     # The track whose proofs pick each mode's problems, for a track that grows them.
     base_track: str | None = None
-    # The (domain, problem) pairs that copy an earlier problem of the suite, which the track never runs.
-    duplicates: frozenset[tuple[str, str]] = frozenset()
+    # Each (domain, problem) pair that copies an earlier problem of the suite, which the track never runs, to the copy
+    # it keeps.
+    duplicates: dict[tuple[str, str], tuple[str, str]] = field(default_factory=dict)
 
     @property
     def kind(self):
@@ -89,7 +90,7 @@ class Track:
                 domain, _, problem = line.rpartition("/")
                 problems.add((domain, problem))
 
-        return frozenset(problems - self.duplicates)
+        return frozenset(problems - self.duplicates.keys())
 
 
 # Keyed by the question a track asks, then, for sat, by what it abstracts to answer it.
@@ -120,6 +121,7 @@ TRACKS = {
             name="sat-htg/symmetries",
             directory=EXPERIMENTS / "htg" / "sat",
             suite=htg.SUITE,
+            duplicates=htg.DUPLICATES,
             benchmarks_dir=BENCHMARKS / "htg-domains",
             modes=(
                 "abs-asp",
@@ -138,6 +140,7 @@ TRACKS = {
             name="opt-htg/symmetries",
             directory=EXPERIMENTS / "htg" / "opt",
             suite=htg_opt.SUITE,
+            duplicates=htg_opt.DUPLICATES,
             benchmarks_dir=BENCHMARKS / "htg-domains",
             modes=(
                 "abs-asp",
