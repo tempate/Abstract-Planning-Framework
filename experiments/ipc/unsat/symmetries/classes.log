@@ -224,7 +224,6 @@ over-rovers/prob16.pddl	[["camera", ["camera13", "camera15", "camera17"]], ["cam
 over-rovers/prob17.pddl	[["camera", ["camera15", "camera17", "camera18"]], ["camera", ["camera4", "camera6", "camera7"]], ["camera", ["camera0", "camera2"]], ["camera", ["camera1", "camera5"]], ["camera", ["camera11", "camera13"]], ["camera", ["camera12", "camera16"]], ["camera", ["camera14", "camera20"]], ["camera", ["camera3", "camera9"]]]
 over-rovers/prob18.pddl	[["camera", ["camera0", "camera10", "camera6"]], ["camera", ["camera1", "camera2", "camera7"]], ["camera", ["camera11", "camera17", "camera21"]], ["camera", ["camera12", "camera13", "camera18"]], ["camera", ["camera15", "camera19"]], ["camera", ["camera16", "camera20"]], ["camera", ["camera4", "camera8"]], ["camera", ["camera5", "camera9"]]]
 over-rovers/prob19.pddl	[["camera", ["camera0", "camera10", "camera6"]], ["camera", ["camera1", "camera2", "camera7"]], ["camera", ["camera12", "camera18", "camera22"]], ["camera", ["camera13", "camera14", "camera19"]], ["camera", ["camera16", "camera20"]], ["camera", ["camera17", "camera21"]], ["camera", ["camera4", "camera8"]], ["camera", ["camera5", "camera9"]]]
-over-rovers/prob20.pddl	[["camera", ["camera0", "camera10", "camera6"]], ["camera", ["camera1", "camera2", "camera7"]], ["camera", ["camera12", "camera18", "camera22"]], ["camera", ["camera13", "camera14", "camera19"]], ["camera", ["camera16", "camera20"]], ["camera", ["camera17", "camera21"]], ["camera", ["camera4", "camera8"]], ["camera", ["camera5", "camera9"]]]
 over-tpp/prob01.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 over-tpp/prob02.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 over-tpp/prob03.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
@@ -271,29 +270,17 @@ pegsol-row5/prob13.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL 
 pegsol-row5/prob14.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 pegsol-row5/prob15.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 pegsol/prob05.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-pegsol/prob06.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 pegsol/prob09.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-pegsol/prob10.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 pegsol/prob11.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-pegsol/prob12.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 pegsol/prob13.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-pegsol/prob14.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 pegsol/prob15.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-pegsol/prob16.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 pegsol/prob17.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-pegsol/prob18.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 pegsol/prob19.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-pegsol/prob20.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 pegsol/prob21.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-pegsol/prob22.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 pegsol/prob23.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-pegsol/prob24.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 pegsol/prob25.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-pegsol/prob26.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 pegsol/prob27.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-pegsol/prob28.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 pegsol/prob29.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-pegsol/prob30.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 sliding-tiles/prob01.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 sliding-tiles/prob02.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 sliding-tiles/prob03.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes

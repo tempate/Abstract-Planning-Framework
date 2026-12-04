@@ -371,9 +371,7 @@ freecell/probfreecell-9-4.pddl	[["object", ["n0", "n1", "n10", "n11", "n12", "n1
 freecell/probfreecell-9-5.pddl	[["object", ["n0", "n1", "n10", "n11", "n12", "n13", "n2", "n3", "n4", "n5", "n6", "n7", "n8", "n9"]]]
 ged-opt14-strips/d-1-2.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
 ged-opt14-strips/d-1-3.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-ged-opt14-strips/d-1-4.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
 ged-opt14-strips/d-1-8.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-ged-opt14-strips/d-2-1.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
 ged-opt14-strips/d-2-3.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
 ged-opt14-strips/d-2-4.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
 ged-opt14-strips/d-2-8.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
@@ -499,9 +497,6 @@ logistics98/prob34.pddl	failed: core.utilities.outcomes.NoResourcesError: Resour
 logistics98/prob35.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
 miconic/s1-0.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
 miconic/s1-1.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-miconic/s1-2.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-miconic/s1-3.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-miconic/s1-4.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
 miconic/s10-0.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
 miconic/s10-1.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
 miconic/s10-2.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
@@ -1235,8 +1230,6 @@ scanalyzer-08-strips/p19.pddl	failed: Peak memory: 8388516 KB
 scanalyzer-08-strips/p20.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
 scanalyzer-08-strips/p21.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
 scanalyzer-08-strips/p22.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-scanalyzer-08-strips/p23.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-scanalyzer-08-strips/p24.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
 scanalyzer-08-strips/p25.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
 scanalyzer-08-strips/p26.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
 scanalyzer-08-strips/p27.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
@@ -1505,8 +1498,6 @@ visitall-opt14-strips/p-05-6.pddl	failed: core.utilities.outcomes.NoResourcesErr
 visitall-opt14-strips/p-05-7.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
 visitall-opt14-strips/p-05-8.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
 visitall-opt14-strips/p-05-9.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-visitall-opt14-strips/p-1-10.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-visitall-opt14-strips/p-1-11.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
 visitall-opt14-strips/p-1-12.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
 visitall-opt14-strips/p-1-13.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
 visitall-opt14-strips/p-1-14.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
@@ -1514,11 +1505,6 @@ visitall-opt14-strips/p-1-15.pddl	failed: core.utilities.outcomes.NoResourcesErr
 visitall-opt14-strips/p-1-16.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
 visitall-opt14-strips/p-1-17.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
 visitall-opt14-strips/p-1-18.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-visitall-opt14-strips/p-1-5.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-visitall-opt14-strips/p-1-6.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-visitall-opt14-strips/p-1-7.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-visitall-opt14-strips/p-1-8.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
-visitall-opt14-strips/p-1-9.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
 woodworking-opt08-strips/p01.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
 woodworking-opt08-strips/p02.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes
 woodworking-opt08-strips/p03.pddl	failed: core.utilities.outcomes.NoResourcesError: Resource detection found no abstractable object classes

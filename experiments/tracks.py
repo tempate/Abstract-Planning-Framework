@@ -74,7 +74,10 @@ class Track:
         return dict(ids)
 
     def runnable(self):
-        """The (domain, problem) pairs worth submitting: those the runnable file lists but duplicates, or None without one."""
+        """The (domain, problem) pairs worth submitting, or None without a runnable file.
+
+        They are the pairs the runnable file lists, less the suite's duplicates.
+        """
         # The scaled track runs every problem generate.py wrote.
         if not self.runnable_file.is_file():
             return None

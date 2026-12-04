@@ -80,7 +80,8 @@ SUITE = [
     "zenotravel",
 ]
 
-# Problems identical to an earlier one of SUITE, domain file included, which every track leaves out.
+# Problems that state the same task as an earlier one of SUITE, domain included, up to names, comments,
+# whitespace and case. Every track leaves them out.
 # IPC 2011 reused many IPC 2008 instances. Each comment names the copy that stays.
 DUPLICATES = frozenset(
     {
@@ -94,6 +95,9 @@ DUPLICATES = frozenset(
         ("elevators-sat11-strips", "p08.pddl"),  # elevators-sat08-strips/p28.pddl
         ("elevators-sat11-strips", "p09.pddl"),  # elevators-sat08-strips/p29.pddl
         ("elevators-sat11-strips", "p10.pddl"),  # elevators-sat08-strips/p30.pddl
+        ("miconic", "s1-2.pddl"),  # miconic/s1-0.pddl
+        ("miconic", "s1-3.pddl"),  # miconic/s1-0.pddl
+        ("miconic", "s1-4.pddl"),  # miconic/s1-0.pddl
         ("openstacks-sat11-strips", "p01.pddl"),  # openstacks-sat08-strips/p21.pddl
         ("openstacks-sat11-strips", "p02.pddl"),  # openstacks-sat08-strips/p22.pddl
         ("openstacks-sat11-strips", "p03.pddl"),  # openstacks-sat08-strips/p24.pddl
@@ -129,6 +133,8 @@ DUPLICATES = frozenset(
         ("pegsol-sat11-strips", "p18.pddl"),  # pegsol-08-strips/p28.pddl
         ("pegsol-sat11-strips", "p19.pddl"),  # pegsol-08-strips/p29.pddl
         ("pegsol-sat11-strips", "p20.pddl"),  # pegsol-08-strips/p30.pddl
+        ("scanalyzer-08-strips", "p23.pddl"),  # scanalyzer-08-strips/p22.pddl
+        ("scanalyzer-08-strips", "p24.pddl"),  # scanalyzer-08-strips/p22.pddl
         ("scanalyzer-sat11-strips", "p01.pddl"),  # scanalyzer-08-strips/p25.pddl
         ("scanalyzer-sat11-strips", "p02.pddl"),  # scanalyzer-08-strips/p10.pddl
         ("scanalyzer-sat11-strips", "p03.pddl"),  # scanalyzer-08-strips/p06.pddl
@@ -181,6 +187,9 @@ DUPLICATES = frozenset(
         ("transport-sat11-strips", "p10.pddl"),  # transport-sat08-strips/p30.pddl
         ("transport-sat14-strips", "p06.pddl"),  # transport-sat14-strips/p04.pddl
         ("transport-sat14-strips", "p09.pddl"),  # transport-sat14-strips/p07.pddl
+        ("visitall-sat14-strips", "pfile30.pddl"),  # visitall-sat11-strips/problem30.pddl
+        ("visitall-sat14-strips", "pfile32.pddl"),  # visitall-sat11-strips/problem32.pddl
+        ("visitall-sat14-strips", "pfile50.pddl"),  # visitall-sat11-strips/problem50.pddl
         ("woodworking-sat11-strips", "p01.pddl"),  # woodworking-sat08-strips/p07.pddl
         ("woodworking-sat11-strips", "p02.pddl"),  # woodworking-sat08-strips/p08.pddl
         ("woodworking-sat11-strips", "p03.pddl"),  # woodworking-sat08-strips/p19.pddl

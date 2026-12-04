@@ -373,11 +373,3 @@ over-rovers/prob19.pddl	camera-3-94c5d7	camera	3	camera1 camera2 camera7
 over-rovers/prob19.pddl	camera-3-cb48b9	camera	3	camera13 camera14 camera19
 over-rovers/prob19.pddl	camera-3-e26a51	camera	3	camera12 camera18 camera22
 over-rovers/prob19.pddl	camera-3-e42e39	camera	3	camera0 camera10 camera6
-over-rovers/prob20.pddl	camera-2-560b72	camera	2	camera16 camera20
-over-rovers/prob20.pddl	camera-2-b891aa	camera	2	camera5 camera9
-over-rovers/prob20.pddl	camera-2-d0bc34	camera	2	camera4 camera8
-over-rovers/prob20.pddl	camera-2-d292c5	camera	2	camera17 camera21
-over-rovers/prob20.pddl	camera-3-94c5d7	camera	3	camera1 camera2 camera7
-over-rovers/prob20.pddl	camera-3-cb48b9	camera	3	camera13 camera14 camera19
-over-rovers/prob20.pddl	camera-3-e26a51	camera	3	camera12 camera18 camera22
-over-rovers/prob20.pddl	camera-3-e42e39	camera	3	camera0 camera10 camera6

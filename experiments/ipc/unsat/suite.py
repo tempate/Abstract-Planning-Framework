@@ -25,7 +25,8 @@ SUITE = [
     "tetris",
 ]
 
-# Problems identical to an earlier one of SUITE, domain file included, which every track leaves out.
+# Problems that state the same task as an earlier one of SUITE, domain included, up to names, comments,
+# whitespace and case. Every track leaves them out.
 # Each comment names the copy that stays.
 DUPLICATES = frozenset(
     {
@@ -33,5 +34,18 @@ DUPLICATES = frozenset(
         ("diagnosis", "prob20.pddl"),  # diagnosis/prob18.pddl
         ("over-nomystery", "prob17.pddl"),  # over-nomystery/prob12.pddl
         ("over-rovers", "prob02.pddl"),  # over-rovers/prob01.pddl
+        ("over-rovers", "prob20.pddl"),  # over-rovers/prob19.pddl
+        ("pegsol", "prob06.pddl"),  # pegsol/prob05.pddl
+        ("pegsol", "prob10.pddl"),  # pegsol/prob09.pddl
+        ("pegsol", "prob12.pddl"),  # pegsol/prob11.pddl
+        ("pegsol", "prob14.pddl"),  # pegsol/prob13.pddl
+        ("pegsol", "prob16.pddl"),  # pegsol/prob15.pddl
+        ("pegsol", "prob18.pddl"),  # pegsol/prob17.pddl
+        ("pegsol", "prob20.pddl"),  # pegsol/prob19.pddl
+        ("pegsol", "prob22.pddl"),  # pegsol/prob21.pddl
+        ("pegsol", "prob24.pddl"),  # pegsol/prob23.pddl
+        ("pegsol", "prob26.pddl"),  # pegsol/prob25.pddl
+        ("pegsol", "prob28.pddl"),  # pegsol/prob27.pddl
+        ("pegsol", "prob30.pddl"),  # pegsol/prob29.pddl
     }
 )

@@ -1,6 +1,6 @@
 # What ran where
 
-`results.csv` records no commit, so each row below goes back to the PR whose merge last changed its status or runtime. State of main at #257 on 2026-12-02. #257 grows each scaled mode from the problems it proves, not from those every mode of its track proves.
+`results.csv` records no commit, so each row below goes back to the PR whose merge last changed its status or runtime. State of main at #261 on 2026-12-04, which drops the IPC problems that copy an earlier one. #257 grows each scaled mode from the problems it proves, not from those every mode of its track proves.
 
 On the 177 HTG problems Fast Downward cannot ground, the ASP, LAMA with symmetry pruning and LMcut with symmetry pruning rows are copies of LAMA's and LMcut's, not runs. Fast Downward has not moved since #12, so its rows hold on any commit. Broadwell is the default partition since 2026-11-25, so every row that ran on sunnycove is stale.
 
@@ -81,11 +81,11 @@ On the 177 HTG problems Fast Downward cannot ground, the ASP, LAMA with symmetry
 
 | Track | Mode | Status | Jobs | Classes (all / best) | Code | Partition | Lacks |
 |---|---|---|---|---|---|---|---|
-| unsat | M&Sᵅ | ✅ **current** | 380 | all | #253 | broadwell | |
-| | M&S | ✅ **current** | 108 | | #253 | broadwell | |
-| | Blindᵅ | ✅ **current** | 380 | all | #256 | broadwell | |
-| | Blind | ✅ **current** | 108 | | #256 | broadwell | |
-| | Blind+ | ✅ **current** | 108 | | #256 | broadwell | |
+| unsat | M&Sᵅ | ✅ **current** | 372 | all | #253 | broadwell | |
+| | M&S | ✅ **current** | 107 | | #253 | broadwell | |
+| | Blindᵅ | ✅ **current** | 372 | all | #256 | broadwell | |
+| | Blind | ✅ **current** | 107 | | #256 | broadwell | |
+| | Blind+ | ✅ **current** | 107 | | #256 | broadwell | |
 | scaled | M&Sᵅ | ✅ **current** | 354 | largest | #253, #257 | broadwell | |
 | | M&S | ✅ **current** | 425 | | #253, #257 | broadwell | |
 | scaled-blind | Blindᵅ | ✅ **current** | 147 | largest | #256, #257 | broadwell | |

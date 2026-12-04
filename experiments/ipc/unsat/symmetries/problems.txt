@@ -108,4 +108,3 @@ over-rovers/prob16.pddl
 over-rovers/prob17.pddl
 over-rovers/prob18.pddl
 over-rovers/prob19.pddl
-over-rovers/prob20.pddl

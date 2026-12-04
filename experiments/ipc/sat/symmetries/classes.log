@@ -515,9 +515,6 @@ logistics98/prob34.pddl	[["object", ["truck2", "truck8", "truck9"]], ["object", 
 logistics98/prob35.pddl	[["object", ["truck10", "truck6"]], ["object", ["truck13", "truck7"]], ["object", ["truck3", "truck5"]]]
 miconic/s1-0.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 miconic/s1-1.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-miconic/s1-2.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-miconic/s1-3.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-miconic/s1-4.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 miconic/s10-0.pddl	[["object", ["p0", "p7"]]]
 miconic/s10-1.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 miconic/s10-2.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
@@ -1251,8 +1248,6 @@ scanalyzer-08-strips/p19.pddl	failed: core.utilities.outcomes.NoSymmetriesError:
 scanalyzer-08-strips/p20.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 scanalyzer-08-strips/p21.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 scanalyzer-08-strips/p22.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-scanalyzer-08-strips/p23.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-scanalyzer-08-strips/p24.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 scanalyzer-08-strips/p25.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 scanalyzer-08-strips/p26.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 scanalyzer-08-strips/p27.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
@@ -1527,11 +1522,8 @@ visitall-sat11-strips/problem44.pddl	failed: core.utilities.outcomes.NoSymmetrie
 visitall-sat11-strips/problem46.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 visitall-sat11-strips/problem48.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 visitall-sat11-strips/problem50.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-visitall-sat14-strips/pfile30.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 visitall-sat14-strips/pfile31.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-visitall-sat14-strips/pfile32.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 visitall-sat14-strips/pfile33.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
-visitall-sat14-strips/pfile50.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 visitall-sat14-strips/pfile51.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 visitall-sat14-strips/pfile52.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes
 visitall-sat14-strips/pfile53.pddl	failed: core.utilities.outcomes.NoSymmetriesError: PDDL Symmetries found no abstractable object classes

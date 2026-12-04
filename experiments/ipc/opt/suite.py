@@ -79,7 +79,8 @@ SUITE = [
     "zenotravel",
 ]
 
-# Problems identical to an earlier one of SUITE, domain file included, which every track leaves out.
+# Problems that state the same task as an earlier one of SUITE, domain included, up to names, comments,
+# whitespace and case. Every track leaves them out.
 # IPC 2011 reused many IPC 2008 instances. Each comment names the copy that stays.
 DUPLICATES = frozenset(
     {
@@ -103,6 +104,11 @@ DUPLICATES = frozenset(
         ("elevators-opt11-strips", "p18.pddl"),  # elevators-opt08-strips/p18.pddl
         ("elevators-opt11-strips", "p19.pddl"),  # elevators-opt08-strips/p23.pddl
         ("elevators-opt11-strips", "p20.pddl"),  # elevators-opt08-strips/p24.pddl
+        ("ged-opt14-strips", "d-1-4.pddl"),  # ged-opt14-strips/d-1-2.pddl
+        ("ged-opt14-strips", "d-2-1.pddl"),  # ged-opt14-strips/d-1-2.pddl
+        ("miconic", "s1-2.pddl"),  # miconic/s1-0.pddl
+        ("miconic", "s1-3.pddl"),  # miconic/s1-0.pddl
+        ("miconic", "s1-4.pddl"),  # miconic/s1-0.pddl
         ("openstacks-opt11-strips", "p01.pddl"),  # openstacks-opt08-strips/p06.pddl
         ("openstacks-opt11-strips", "p02.pddl"),  # openstacks-opt08-strips/p07.pddl
         ("openstacks-opt11-strips", "p03.pddl"),  # openstacks-opt08-strips/p08.pddl
@@ -157,7 +163,9 @@ DUPLICATES = frozenset(
         ("pegsol-opt11-strips", "p18.pddl"),  # pegsol-08-strips/p28.pddl
         ("pegsol-opt11-strips", "p19.pddl"),  # pegsol-08-strips/p29.pddl
         ("pegsol-opt11-strips", "p20.pddl"),  # pegsol-08-strips/p30.pddl
-        ("scanalyzer-opt11-strips", "p01.pddl"),  # scanalyzer-08-strips/p23.pddl
+        ("scanalyzer-08-strips", "p23.pddl"),  # scanalyzer-08-strips/p22.pddl
+        ("scanalyzer-08-strips", "p24.pddl"),  # scanalyzer-08-strips/p22.pddl
+        ("scanalyzer-opt11-strips", "p01.pddl"),  # scanalyzer-08-strips/p22.pddl
         ("scanalyzer-opt11-strips", "p02.pddl"),  # scanalyzer-08-strips/p02.pddl
         ("scanalyzer-opt11-strips", "p03.pddl"),  # scanalyzer-08-strips/p03.pddl
         ("scanalyzer-opt11-strips", "p04.pddl"),  # scanalyzer-08-strips/p04.pddl
@@ -218,6 +226,13 @@ DUPLICATES = frozenset(
         ("transport-opt11-strips", "p19.pddl"),  # transport-opt08-strips/p25.pddl
         ("transport-opt11-strips", "p20.pddl"),  # transport-opt08-strips/p06.pddl
         ("transport-opt14-strips", "p20.pddl"),  # transport-opt14-strips/p19.pddl
+        ("visitall-opt14-strips", "p-1-10.pddl"),  # visitall-opt11-strips/problem10-full.pddl
+        ("visitall-opt14-strips", "p-1-11.pddl"),  # visitall-opt11-strips/problem11-full.pddl
+        ("visitall-opt14-strips", "p-1-5.pddl"),  # visitall-opt11-strips/problem05-full.pddl
+        ("visitall-opt14-strips", "p-1-6.pddl"),  # visitall-opt11-strips/problem06-full.pddl
+        ("visitall-opt14-strips", "p-1-7.pddl"),  # visitall-opt11-strips/problem07-full.pddl
+        ("visitall-opt14-strips", "p-1-8.pddl"),  # visitall-opt11-strips/problem08-full.pddl
+        ("visitall-opt14-strips", "p-1-9.pddl"),  # visitall-opt11-strips/problem09-full.pddl
         ("woodworking-opt11-strips", "p01.pddl"),  # woodworking-opt08-strips/p23.pddl
         ("woodworking-opt11-strips", "p02.pddl"),  # woodworking-opt08-strips/p12.pddl
         ("woodworking-opt11-strips", "p03.pddl"),  # woodworking-opt08-strips/p13.pddl
