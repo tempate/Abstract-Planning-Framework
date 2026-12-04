@@ -68,6 +68,7 @@ def main():
             tex = update_htg_table(tex, counts)
             continue
 
+        counts = _without_lone_years(counts)
         appendix_tex, changed = update_table(appendix_tex, section, counts)
         for kind, track in counts.items():
             totals[section, kind] = _total(track)
@@ -106,17 +107,18 @@ def domain_counts(problems, kind, htg=False):
             if mode in ran:
                 row[index] += solved(problem[mode])
 
-    if htg:
-        return dict(rows)
+    return dict(rows)
 
-    # A domain from a single IPC edition goes without its year, such as agricola.
-    editions = Counter(_without_year(name) for name in rows)
-    counts = {}
-    for name, row in rows.items():
-        short = _without_year(name)
-        counts[short if editions[short] == 1 else name] = row
 
-    return counts
+def _without_lone_years(counts):
+    """Each track's rows, a domain from a single IPC edition across the tracks named without its year, such as
+    agricola."""
+    # Across the tracks, since dropping duplicates can leave one track a single edition the other has two of.
+    editions = Counter(_without_year(name) for name in set().union(*counts.values()))
+    return {
+        kind: {(_without_year(name) if editions[_without_year(name)] == 1 else name): row for name, row in rows.items()}
+        for kind, rows in counts.items()
+    }
 
 
 def update_table(tex, section, counts):
