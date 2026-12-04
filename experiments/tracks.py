@@ -36,6 +36,8 @@ class Track:
     driver: str = "scripts.planner"
     # The track whose proofs pick each mode's problems, for a track that grows them.
     base_track: str | None = None
+    # The (domain, problem) pairs that copy an earlier problem of the suite, which the track never runs.
+    duplicates: frozenset[tuple[str, str]] = frozenset()
 
     @property
     def kind(self):
@@ -72,7 +74,7 @@ class Track:
         return dict(ids)
 
     def runnable(self):
-        """The (domain, problem) pairs worth submitting: those the runnable file lists, or None without one."""
+        """The (domain, problem) pairs worth submitting: those the runnable file lists but duplicates, or None without one."""
         # The scaled track runs every problem generate.py wrote.
         if not self.runnable_file.is_file():
             return None
@@ -84,7 +86,7 @@ class Track:
                 domain, _, problem = line.rpartition("/")
                 problems.add((domain, problem))
 
-        return frozenset(problems)
+        return frozenset(problems - self.duplicates)
 
 
 # Keyed by the question a track asks, then, for sat, by what it abstracts to answer it.
@@ -95,6 +97,7 @@ TRACKS = {
             name="sat/symmetries",
             directory=EXPERIMENTS / "ipc" / "sat" / "symmetries",
             suite=sat.SUITE,
+            duplicates=sat.DUPLICATES,
             benchmarks_dir=BENCHMARKS / "downward-benchmarks",
             modes=("abs-asp", "abs-lama", "asp", "lama", "lama-symmetry-pruning", "abs-lama-symmetry-pruning", "rnd-g"),
         ),
@@ -104,6 +107,7 @@ TRACKS = {
             name="sat/resources",
             directory=EXPERIMENTS / "ipc" / "sat" / "resources",
             suite=sat.SUITE,
+            duplicates=sat.DUPLICATES,
             benchmarks_dir=BENCHMARKS / "downward-benchmarks",
             modes=("abs-asp", "abs-lama", "asp", "lama", "lama-symmetry-pruning", "abs-lama-symmetry-pruning", "rnd-g"),
             abstract_arguments=("--abstraction-source", "resources"),
@@ -151,6 +155,7 @@ TRACKS = {
             name="opt/symmetries",
             directory=EXPERIMENTS / "ipc" / "opt" / "symmetries",
             suite=opt.SUITE,
+            duplicates=opt.DUPLICATES,
             benchmarks_dir=BENCHMARKS / "downward-benchmarks",
             modes=(
                 "abs-asp",
@@ -167,6 +172,7 @@ TRACKS = {
             name="opt/resources",
             directory=EXPERIMENTS / "ipc" / "opt" / "resources",
             suite=opt.SUITE,
+            duplicates=opt.DUPLICATES,
             benchmarks_dir=BENCHMARKS / "downward-benchmarks",
             modes=(
                 "abs-asp",
@@ -186,6 +192,7 @@ TRACKS = {
             name="unsat/symmetries",
             directory=EXPERIMENTS / "ipc" / "unsat" / "symmetries",
             suite=unsat.SUITE,
+            duplicates=unsat.DUPLICATES,
             benchmarks_dir=BENCHMARKS / "unsolve-ipc-2016",
             modes=("abs-ms", "ms", "abs-blind", "blind", "blind-symmetry-pruning"),
             driver="scripts.unsolvability",

@@ -24,3 +24,14 @@ SUITE = [
     "sliding-tiles",
     "tetris",
 ]
+
+# Problems identical to an earlier one of SUITE, domain file included, which every track leaves out.
+# Each comment names the copy that stays.
+DUPLICATES = frozenset(
+    {
+        ("diagnosis", "prob19.pddl"),  # diagnosis/prob17.pddl
+        ("diagnosis", "prob20.pddl"),  # diagnosis/prob18.pddl
+        ("over-nomystery", "prob17.pddl"),  # over-nomystery/prob12.pddl
+        ("over-rovers", "prob02.pddl"),  # over-rovers/prob01.pddl
+    }
+)
